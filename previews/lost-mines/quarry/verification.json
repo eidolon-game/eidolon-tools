@@ -1,0 +1,63 @@
+{
+  "authored_with": "4.3.2",
+  "source": "Original EIDOLON geometry and materials.",
+  "artwork_context": "Art study using the 20 m gallery and two recesses of Abyss floor 21.",
+  "borer_glb_sha256": "6e19f9339f68cda01977c32df5e01d87d324a4773726450655e063716bd88351",
+  "models": [
+    {
+      "asset": "QuarryCutWall",
+      "path": "QuarryCutWall.glb",
+      "sha256": "02eb3e7588dec55c778aba6b19a83f4a1d8c0e572b339c712fac7ea71318ae1a",
+      "bounds_min_m": [
+        0.02500000037252903,
+        -0.001500000013038516,
+        -0.06582961231470108
+      ],
+      "bounds_max_m": [
+        0.9433954954147339,
+        4.0,
+        4.7083024978637695
+      ],
+      "meshes": 40,
+      "triangles": 62756,
+      "normal_mapped_primitives": 79
+    },
+    {
+      "asset": "QuarryTimberSet",
+      "path": "QuarryTimberSet.glb",
+      "sha256": "b5601651283d81c266b1ea4f31c24283105bc59117c6b7db5c4abd06b8367f77",
+      "bounds_min_m": [
+        -4.977365493774414,
+        -0.28682494163513184,
+        0.00992930494248867
+      ],
+      "bounds_max_m": [
+        4.98560094833374,
+        0.34353598952293396,
+        4.700507640838623
+      ],
+      "meshes": 15,
+      "triangles": 31752,
+      "normal_mapped_primitives": 15
+    },
+    {
+      "asset": "QuarryRailSection",
+      "path": "QuarryRailSection.glb",
+      "sha256": "296d948fe5a3d23b3f5aa6bf24331023e6d8decc48bee3b78adbd474688f3129",
+      "bounds_min_m": [
+        -1.242843508720398,
+        0.0,
+        -0.09245624393224716
+      ],
+      "bounds_max_m": [
+        1.2529021501541138,
+        4.0,
+        0.08679913729429245
+      ],
+      "meshes": 32,
+      "triangles": 64448,
+      "normal_mapped_primitives": 34
+    }
+  ],
+  "authored_floor_sha256": "62a590f1edaf9f36f7d96fd0b238d4c9ae46301b7e74e42cf4c6eaef892bf765"
+}

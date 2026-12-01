@@ -1,5 +1,21 @@
 # Lost Mines previews
 
+## Quarry Threshold
+
+The floor-21 art study places the reviewed Mine Borer in the authored 20 × 10 m gallery. The two recesses and creature placement come from the Game layout record. The setting uses original meshes and materials with a dressed ground surface, loose shale and practical lantern lighting. [Gallery render](quarry/quarry_threshold.png) · [Blender reimport and source checksums](quarry/verification.json)
+
+| Module | Material and geometry | Files |
+| --- | --- | --- |
+| Quarry cut wall | Four-meter face with 13 layers, staggered fractures, recessed tool marks and dark bedding behind the cuts | [Close-up](quarry/QuarryCutWall_detail.png) · [GLB](quarry/QuarryCutWall.glb) |
+| Timber support | Hewn posts, diagonal braces, canopy beam, collars and driven pins | [Close-up](quarry/QuarryTimberSet_detail.png) · [GLB](quarry/QuarryTimberSet.glb) |
+| Rail section | Forged sides, wheel-polished heads, oak sleepers and rail spikes | [Close-up](quarry/QuarryRailSection_detail.png) · [GLB](quarry/QuarryRailSection.glb) |
+
+The three modules reimported into Blender 4.3.2 at their intended dimensions. Their normal-mapped primitives have UVs and tangent data. The gallery is a Blender assembly. Unreal import, gameplay collision, level dressing and performance remain pending.
+
+```sh
+blender -b -t 4 --python-exit-code 1 -P environment/build_quarry_threshold_kit.py -- /path/to/output --samples 56 --layout ../eidolon-game/Content/Eidolon/Data/Dungeons/abyss_021_authored.json
+```
+
 ## Mine Borer
 
 The floor-21 creature has a low digging wedge, broad forelimbs and articulated rear armor panels. Iron-rich shale and layered chitin use original embedded base color, normal and roughness maps. The hinged rear plates reveal ochre cuticle during the recovery pose. [Four-view sheet](mine-borer/perforatore.png) · [Whole model](mine-borer/front.png) · [Head and digging claws](mine-borer/front_detail.png) · [Rear plates closed](mine-borer/rear_closed.png) · [Rear plates lifted](mine-borer/rear_open.png) · [GLB](mine-borer/MineBorer.glb) · [Verification](mine-borer/verification.json)
