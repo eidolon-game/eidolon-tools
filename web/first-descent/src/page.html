@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090f10">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EIDOLON · Prima Discesa — Prototipo web</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23111c1d' d='M0 0h32v32H0z'/%3E%3Cpath stroke='%23e3c18b' stroke-width='2' fill='none' d='m16 2 11 14-11 14L5 16z M16 6v20'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="sword" viewBox="0 0 32 32"><path d="M11 18 24 5l5-2-2 5-13 13M12 20l-7 7m2-12 10 10M3 25l4 4M26 6 13 19"/></symbol>
+<symbol id="item" viewBox="0 0 32 32"><path d="m16 3 10 13-10 13L6 16z M16 10v12M11 16h10"/></symbol>
+<symbol id="dash" viewBox="0 0 32 32"><path d="m5 7 11 9L5 25l6-9zM16 7l11 9-11 9 6-9z"/></symbol>
+<symbol id="keys" viewBox="0 0 32 32"><rect x="2" y="7" width="28" height="18" rx="2"/><path d="M6 12h2m3 0h2m3 0h2m3 0h2M6 16h2m3 0h2m3 0h2m3 0h2M10 20h12"/></symbol>
+<symbol id="vol" viewBox="0 0 32 32"><path d="M5 12h5l7-6v20l-7-6H5z"/><path id="waves" d="M21 11q5 5 0 10M24 7q9 9 0 18"/></symbol>
+</defs></svg>
+<img id="cover" alt="" src="data:image/webp;base64,@@title@@">
+<img id="depth" hidden alt="" src="data:image/webp;base64,@@depth@@">
+<img id="stone" hidden alt="" src="data:image/webp;base64,@@stone@@">
+<canvas id="scene" role="img" aria-label="Le Catacombe"></canvas>
+<header>
+<span id="label">Prototipo web</span>
+<nav>
+<button class="circle" id="lang" aria-label="English">EN</button>
+<button class="circle" id="audio" aria-pressed="false" aria-label="Audio"><svg><use href="#vol"/><path id="muted" d="m5 4 22 24"/></svg></button>
+<button class="circle" id="pause" aria-label="Pausa" hidden><svg viewBox="0 0 32 32"><path stroke-width="4" d="M11 7v18M21 7v18"/></svg></button>
+</nav>
+</header>
+<main id="title">
+<svg class="crest" viewBox="0 0 114 116" aria-hidden="true">
+<g stroke-width="1"><circle cx="57" cy="58" r="37" stroke-dasharray="48 6 1 4"/><circle cx="57" cy="58" r="33" opacity=".55"/>
+<path d="M57 1v114M7 58h100M18 45l39 57 39-57M28 34 57 8l29 26" opacity=".75"/>
+<path d="M57 9 77 58 57 106 37 58z M46 58l11-31 11 31-11 30z" stroke-width="2"/>
+<path d="m57 39 5 19-5 19-5-19zM27 58l7 6-7-17zM87 58l-7 6 7-17z" fill="currentColor"/></g>
+</svg>
+<h1>EIDOLON</h1>
+<div class="subtitle">Beyond the Last Wall</div>
+<h2 data-t="chapter">Prima Discesa</h2>
+<button class="primary" id="begin" disabled><span data-t="begin">Inizia la discesa</span><i></i></button>
+<button class="flat" id="help"><svg><use href="#keys"/></svg><span data-t="help">Comandi</span></button>
+</main>
+<section id="hud" hidden>
+<div id="status"><span>Kael Veyr</span><div id="hp" role="meter" aria-valuemin="0" aria-valuemax="4"><b></b><b></b><b></b><b></b></div></div>
+<div id="objective" role="status"></div>
+<div id="cue" role="status"></div>
+<div id="controls"></div>
+<button id="use" class="primary" hidden></button>
+<div id="touch">
+<div id="stick" aria-hidden="true"><div></div></div>
+<button id="dodge" class="circle"><svg><use href="#dash"/></svg><small data-t="dodge">Schiva</small></button>
+<button id="hit" class="circle"><svg><use href="#sword"/></svg><small data-t="hit">Colpisci</small></button>
+</div>
+</section>
+<dialog id="panel" aria-labelledby="heading">
+<div id="overline"></div>
+<h2 id="heading"></h2>
+<p id="story"></p>
+<div id="options">
+<dl id="guide"></dl>
+<label><input type="checkbox" id="reduced"><span data-t="reduced">Movimento ridotto</span></label>
+</div>
+<button id="next" class="primary"></button>
+<button id="retry" class="flat" data-t="retry">Dal checkpoint</button>
+<button id="quit" class="flat" data-t="quit">Titolo</button>
+</dialog>
+<noscript>Attiva JavaScript per giocare a EIDOLON.</noscript>
+<script>/*WORLD*/
+/*ART*/
+/*UI*/</script>
+</body>
+</html>
