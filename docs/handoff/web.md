@@ -65,3 +65,21 @@ Lo [script](../../web/first-descent/publish.py) crea soltanto il nuovo repositor
 - Area limitata a `web/first-descent/publish.py`, test dell’esportazione, istruzioni di consegna e questo handoff. Confermati i riferimenti di integrazione precedenti, nessuna collisione. L’HTML approvato rimane identico.
 - Obiettivo — consegnare un pacchetto amministrativo verificabile senza checkout preesistente, seguire il workflow fino alla verifica del sito e riportare solo l’URL effettivo. Il pacchetto è per l’amministratore e resta fuori da Pages.
 - Dipendenza e rischio — l’integrazione vede i repository ma non possiede i permessi di amministrazione o Pages. Nessun tentativo di riusare un sito o cambiare i permessi. Nessun cambiamento alle licenze.
+
+## Esito · Kit Pages · 2026-12-17
+
+**Consegna.** Codex Web, Tools `feature/web-prima-discesa` [PR #18](https://github.com/eidolon-game/eidolon-tools/pull/18). Claim `fca7dc5da4ed7a494624058d65c5b9c9e409ed36`, codice `c9c0b2e2fd69886aba3f93ee93c4824342a9eed9`. [GitHub Actions](https://github.com/eidolon-game/eidolon-tools/actions/runs/50116078326) ha superato `verify`. Come previsto su PR, `publish` e `live-test` sono stati saltati. Ricontrollati rami, PR e handoff dei tre progetti. Nessuna interferenza con Game, Docs o Win64. Docs #21 ancora aperta.
+
+**Decisione.** Per eliminare la dipendenza dal checkout di Tools, è disponibile un kit privato autonomo. La [procedura di esportazione](../../web/first-descent/publish.py) è la stessa per entrambe le modalità. Solo i 16 file del prototipo elencati in `PATHS` sono destinati al nuovo repository pubblico. Il launcher, il manifesto del kit e i documenti di coordinamento ne restano esclusi. Solo `index.html` arriva su Pages. Licenze e requisiti invariati, vedi [guida](../../web/first-descent/README.md).
+
+- `Eidolon-Pages.pyz` di 1.513.990 byte, SHA-256 `975ff08caf805cce203c9a1098a1e86771802c5d56be4d9b929fdd930d72968c`. Due generazioni identiche con `python3 web/first-descent/publish.py --kit Eidolon-Pages.pyz` dalla radice di Tools, in destinazioni nuove. Il comando `python3 Eidolon-Pages.pyz` controlla il contenuto in locale senza pubblicare.
+- Verificati 5 test Node e 10 Python in Tools. Otto dei test Python coprono l’esportazione e scenari GitHub simulati, inclusi rifiuto 403, archivio alterato, sito diverso, SHA superato e job saltati. Copia estratta collaudata fino al riavvio su Chromium via HTTP locale, tastiera e mouse 1280×720 e touch emulato 390×844 e 844×390. Digest HTML invariato.
+- Stato remoto bloccato alla creazione del repository. GitHub ha risposto HTTP 403. All’ultimo controllo l’integrazione non ha permessi di amministrazione o Pages. Nessun rilascio, deploy o URL verificato. Nessuna modifica ad altri siti o rami condivisi.
+
+**Unico passaggio operativo.** Un amministratore abilitato alla creazione di repository pubblici in `eidolon-game`, alla scrittura dei workflow e a Pages esegue dalla cartella del kit con Python 3.12, Git e GitHub CLI autenticata il comando seguente. Su Windows si può usare `py` al posto di `python3`.
+
+```sh
+python3 Eidolon-Pages.pyz --publish
+```
+
+Lo script si arresta se il repository esiste già. Crea solo `eidolon-game/eidolon-web` con cronologia indipendente e ramo `release/web`. Configura Pages tramite Actions, invia la demo e attende l’esito per circa 15 minuti. Registra SHA di release, run e URL solo dopo il completamento dei controlli. Se interrotto dopo la stampa dello SHA, riprendi la sola verifica con `python3 Eidolon-Pages.pyz --verify SHA_COMPLETO`. Se la creazione è parziale, ispeziona il nuovo repository prima di altre operazioni. Nessun tentativo automatico di sovrascrittura. La sequenza remota richiede ancora una prova reale e la riapertura del link risultante.
