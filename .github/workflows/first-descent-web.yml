@@ -1,0 +1,116 @@
+name: Prima Discesa Web
+
+on:
+  pull_request:
+    paths:
+      - 'web/first-descent/**'
+      - '.github/workflows/first-descent-web.yml'
+  push:
+    branches: [release/web]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    outputs:
+      digest: ${{ steps.audit.outputs.digest }}
+    defaults:
+      run:
+        working-directory: web/first-descent
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Test rules and reproduce the reviewed file
+        run: |
+          node --test tests/*.test.cjs
+          python -m unittest discover -s tests
+          python build.py
+          git diff --exit-code -- dist/index.html
+          git ls-files --error-unmatch dist/index.html
+      - name: Play the bundle on desktop and emulated touch screens
+        run: |
+          python -m pip install --only-binary=:all: --require-hashes -r tests/requirements.txt
+          CHROME="$(command -v google-chrome)" python tests/play.py --recovery
+      - name: Check final file list
+        id: audit
+        run: |
+          test "$(find dist -mindepth 1 -printf '%y %P %n\n')" = 'f index.html 1'
+          echo "digest=$(sha256sum dist/index.html | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+          sha256sum dist/index.html
+          git diff --exit-code -- dist/index.html
+      - name: Upload the standalone HTML only
+        if: github.repository == 'eidolon-game/eidolon-web' && github.event_name != 'pull_request' && github.ref == 'refs/heads/release/web'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: web/first-descent/dist
+          retention-days: 1
+
+  publish:
+    needs: verify
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
+    if: github.repository == 'eidolon-game/eidolon-web' && github.event_name != 'pull_request' && github.ref == 'refs/heads/release/web'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: first-descent-pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy production
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Confirm the returned URL serves the reviewed build
+        env:
+          URL: ${{ steps.deployment.outputs.page_url }}
+          DIGEST: ${{ needs.verify.outputs.digest }}
+        run: |
+          for attempt in {1..15}; do
+            if curl -fsSL --max-time 12 --proto '=https' "$URL" -o deployed.html &&
+               echo "$DIGEST  deployed.html" | sha256sum --check; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
+
+  live-test:
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Play the deployed site
+        working-directory: web/first-descent
+        env:
+          URL: ${{ needs.publish.outputs.url }}
+        run: |
+          test "$URL" = 'https://eidolon-game.github.io/eidolon-web/'
+          python -m pip install --only-binary=:all: --require-hashes -r tests/requirements.txt
+          CHROME="$(command -v google-chrome)" python tests/play.py "$URL" --recovery
+          echo "Verified desktop and emulated touch at $URL" >> "$GITHUB_STEP_SUMMARY"
