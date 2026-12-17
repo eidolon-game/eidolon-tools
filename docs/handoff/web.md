@@ -58,3 +58,10 @@ python3 web/first-descent/publish.py --publish
 ```
 
 Lo [script](../../web/first-descent/publish.py) crea soltanto il nuovo repository pubblico, inizializza `release/web`, attiva Pages in modalità Actions e invia il progetto isolato. Si ferma se la creazione viene rifiutata. Non può riutilizzare un repository già presente. La parte remota resta da provare con i permessi necessari. A pubblicazione riuscita registrare SHA di release, URL della run e URL effettivo restituito da Pages. Verificare il digest e l’esito di `live-test`, quindi riaprire l’URL e riprovare la partita.
+
+## Claim · Consegna a chi gestisce Pages · 2026-12-17
+
+- Owner Codex Web, stessa [PR #18](https://github.com/eidolon-game/eidolon-tools/pull/18), ramo `feature/web-prima-discesa` da `d63d3a40c32b505a7c75530cfdb6292fdf139761`. [CI di partenza](https://github.com/eidolon-game/eidolon-tools/actions/runs/50114947187) superata.
+- Area limitata a `web/first-descent/publish.py`, test dell’esportazione, istruzioni di consegna e questo handoff. Confermati i riferimenti di integrazione precedenti, nessuna collisione. L’HTML approvato rimane identico.
+- Obiettivo — consegnare un pacchetto amministrativo verificabile senza checkout preesistente, seguire il workflow fino alla verifica del sito e riportare solo l’URL effettivo. Il pacchetto è per l’amministratore e resta fuori da Pages.
+- Dipendenza e rischio — l’integrazione vede i repository ma non possiede i permessi di amministrazione o Pages. Nessun tentativo di riusare un sito o cambiare i permessi. Nessun cambiamento alle licenze.
