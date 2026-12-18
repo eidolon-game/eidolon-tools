@@ -2,7 +2,7 @@
 set -euo pipefail
 
 usage() {
-    echo "Usage: ${0##*/} [--require-ue] [--with-cmake]"
+    echo "Usage: ${0##*/} [--require-ue] [--with-cmake] [--verify]"
     echo "Set EIDOLON_GAME_ROOT to override the sibling eidolon-game checkout."
     echo "Set EIDOLON_CLOUD_DIR to override /workspace/.eidolon-cloud for optional tools."
     echo "Set UE_ROOT to an authorized Unreal Engine 5.6 Linux installation."
@@ -10,9 +10,11 @@ usage() {
 
 require_ue=0
 with_cmake=0
+verify=0
 for argument in "$@"; do
     case "$argument" in
         --require-ue) require_ue=1 ;;
+        --verify) verify=1 ;;
         --with-cmake) with_cmake=1 ;;
         -h|--help) usage; exit 0 ;;
         *) usage >&2; exit 2 ;;
@@ -57,7 +59,11 @@ for tool in c++ clang++ cmake ninja blender ffmpeg magick; do
     fi
 done
 python3 "$tools_root/scripts/validate_project.py" "$game_root"
-python3 "$game_root/scripts/validate_source.py"
+if ((verify)); then
+    python3 -B "$game_root/scripts/verify_portable.py"
+else
+    python3 -B "$game_root/scripts/validate_source.py"
+fi
 
 if [[ -z "${UE_ROOT:-}" ]]; then
     if ((require_ue)); then

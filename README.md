@@ -24,3 +24,9 @@ With an authorized Unreal Engine 5.6 Linux installation, set `UE_ROOT` to
 the directory containing `Engine` and use `--require-ue`. This checks the
 engine version, the editor executable and the UBT/UAT commands. Editor
 compilation, packaging and playtests are separate release gates.
+
+Use `./eidolon-tools/scripts/init-cloud.sh --verify` from the directory above
+the three checkouts to include the game portable pipeline (Python 3.10+ and
+a C++17 compiler). Add `--require-ue` for the separate Linux toolchain probe.
+See the [First Descent studio bundle](previews/first-descent/studio/README.md)
+for exact reproduction commands and Blender review frames.

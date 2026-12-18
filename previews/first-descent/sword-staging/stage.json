@@ -1,0 +1,21 @@
+{
+  "reference": "30bb84e7ba8c8fd640952e9d39c19cbc33a4c5479478943721146588945e4e4e",
+  "derivative": {
+    "asset": "valdris_recruit_sword.glb",
+    "sha256": "c1267649e07434af1fe9c56170647399fcfd7eddb2f2736541cd22288cda5518",
+    "mesh_objects": 23,
+    "triangles": 10410,
+    "dimensions_m": [
+      0.24571,
+      0.046,
+      1.022
+    ],
+    "pbr_materials": [
+      "sword_forged_steel",
+      "sword_honed_edge",
+      "sword_dark_bronze",
+      "sword_grip_leather"
+    ],
+    "separate_lid_pivot_m": null
+  }
+}

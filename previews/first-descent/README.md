@@ -15,3 +15,5 @@ blender -b --factory-startup --python scripts/creatures/make_catacomb_crawler.py
 blender -b --factory-startup --python equipment/build_valdris_sword.py -- /tmp/eidolon-sword
 python3 scripts/audio/render_abyss_floor01.py /tmp/eidolon-audio
 ```
+
+[Prima Discesa • revisione del lotto per il gioco](studio/README.md)
