@@ -1,0 +1,794 @@
+{
+  "blender": "4.3.2",
+  "models": {
+    "SM_Guild_Ledger.fbx": {
+      "bounds": [
+        [
+          -0.2485000044107437,
+          -0.1924407184123993,
+          -7.518359268487984e-09
+        ],
+        [
+          0.2485000044107437,
+          0.17249999940395355,
+          0.03321909159421921
+        ]
+      ],
+      "hulls": 1,
+      "inconsistent_edges": 24,
+      "nonmanifold_after_weld": 24,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "8799f547a3f994ea243e0a68bc5a8afba749818dd82659bf41eed4953cfd573d",
+      "size": [
+        0.4970000088214874,
+        0.36494071781635284,
+        0.033219099112578476
+      ],
+      "slots": 3,
+      "textures": [
+        "T_Leather_BC.jpg",
+        "T_Leather_N.jpg",
+        "T_Parchment_BC.jpg",
+        "T_Parchment_N.jpg",
+        "T_Wax_BC.jpg",
+        "T_Wax_N.jpg"
+      ],
+      "triangles": 1004
+    },
+    "SM_Guild_Ledger.glb": {
+      "bounds": [
+        [
+          -0.2485000044107437,
+          -0.1924407184123993,
+          0.0
+        ],
+        [
+          0.2485000044107437,
+          0.17249999940395355,
+          0.03321908414363861
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 24,
+      "nonmanifold_after_weld": 24,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "7c8c9ecb898765fea2ea8a4012e45ce447ba44f14c0434794c27bdd69bc5c4b4",
+      "size": [
+        0.4970000088214874,
+        0.36494071781635284,
+        0.03321908414363861
+      ],
+      "slots": 3,
+      "textures": [
+        "T_Leather_BC",
+        "T_Leather_ORM",
+        "T_Leather_N",
+        "T_Leather_ORM",
+        "T_Parchment_BC",
+        "T_Parchment_ORM",
+        "T_Parchment_N",
+        "T_Parchment_ORM",
+        "T_Wax_BC",
+        "T_Wax_ORM",
+        "T_Wax_N",
+        "T_Wax_ORM"
+      ],
+      "triangles": 1004
+    },
+    "SM_Guild_Ledger_S05.fbx": {
+      "bounds": [
+        [
+          -0.24899999797344208,
+          -0.19319003820419312,
+          -2.801616361125525e-08
+        ],
+        [
+          0.24899999797344208,
+          0.17299999296665192,
+          0.03509458154439926
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 0,
+      "max_position_delta_m": 3.14757926389575e-08,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "a9b7ebb8e9b58240542834994f78d08e72f1507441744642a89663672a97079c",
+      "size": [
+        0.49799999594688416,
+        0.36619003117084503,
+        0.03509460956056287
+      ],
+      "slots": 1,
+      "textures": [],
+      "triangles": 15680
+    },
+    "SM_Guild_Ledger_S05.glb": {
+      "bounds": [
+        [
+          -0.24899999797344208,
+          -0.19319003820419312,
+          0.0
+        ],
+        [
+          0.24899999797344208,
+          0.17299999296665192,
+          0.03509455546736717
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 0,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "c1fec78640d6de213f4b163a9a59976d27e7c8d025ba97c310605b5ef5710fb3",
+      "size": [
+        0.49799999594688416,
+        0.36619003117084503,
+        0.03509455546736717
+      ],
+      "slots": 1,
+      "textures": [
+        "T_S05_BC",
+        "T_S05_ORM",
+        "T_S05_N",
+        "T_S05_ORM"
+      ],
+      "triangles": 15680
+    },
+    "SM_Guild_Ledger_S05_LOD1.fbx": {
+      "bounds": [
+        [
+          -0.24899999797344208,
+          -0.1889999955892563,
+          -2.801616361125525e-08
+        ],
+        [
+          0.24899999797344208,
+          0.17299999296665192,
+          0.03494328632950783
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 0,
+      "max_position_delta_m": 3.0850060284137726e-08,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "cf678889f49c688cfd00ae06a28a4e0179f477cc5278cf923178b625d93abb6c",
+      "size": [
+        0.49799999594688416,
+        0.3619999885559082,
+        0.03494331434567144
+      ],
+      "slots": 1,
+      "textures": [],
+      "triangles": 1960
+    },
+    "SM_Guild_Ledger_S05_LOD1.glb": {
+      "bounds": [
+        [
+          -0.24899999797344208,
+          -0.1889999955892563,
+          0.0
+        ],
+        [
+          0.24899999797344208,
+          0.17299999296665192,
+          0.03494326025247574
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 0,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "3ee0dc89765c8f25d88fd479f51faa090bd89fac2fd535a920867cc631fe3004",
+      "size": [
+        0.49799999594688416,
+        0.3619999885559082,
+        0.03494326025247574
+      ],
+      "slots": 1,
+      "textures": [
+        "T_S05_BC.001",
+        "T_S05_ORM.001",
+        "T_S05_N.001",
+        "T_S05_ORM.001"
+      ],
+      "triangles": 1960
+    },
+    "SM_Guild_RecruitBed.fbx": {
+      "bounds": [
+        [
+          -1.0008556842803955,
+          -0.49999773502349854,
+          -2.0003787071232182e-08
+        ],
+        [
+          1.0008889436721802,
+          0.49999988079071045,
+          0.949999988079071
+        ]
+      ],
+      "hulls": 2,
+      "inconsistent_edges": 0,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "393c0845ffdb291176e61c39096b44d0c1e3dfa1e24dc6335c3db46f2a226916",
+      "size": [
+        2.0017446279525757,
+        0.999997615814209,
+        0.9500000080828581
+      ],
+      "slots": 4,
+      "textures": [
+        "T_OakWorn_BC.jpg",
+        "T_OakWorn_N.jpg",
+        "T_StrawTicking_BC.jpg",
+        "T_StrawTicking_N.jpg",
+        "T_Wool_BC.jpg",
+        "T_Wool_N.jpg",
+        "T_Linen_BC.jpg",
+        "T_Linen_N.jpg"
+      ],
+      "triangles": 12688
+    },
+    "SM_Guild_RecruitBed.glb": {
+      "bounds": [
+        [
+          -1.0008556842803955,
+          -0.49999773502349854,
+          0.0
+        ],
+        [
+          1.0008889436721802,
+          0.49999988079071045,
+          0.949999988079071
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 0,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "c92e0cd8f56f6e9a38337ddb5d0df664d1eabe9ceab7a5bfa0a530b2dc953fd4",
+      "size": [
+        2.0017446279525757,
+        0.999997615814209,
+        0.949999988079071
+      ],
+      "slots": 4,
+      "textures": [
+        "T_OakWorn_BC",
+        "T_OakWorn_ORM",
+        "T_OakWorn_N",
+        "T_OakWorn_ORM",
+        "T_StrawTicking_BC",
+        "T_StrawTicking_ORM",
+        "T_StrawTicking_N",
+        "T_StrawTicking_ORM",
+        "T_Wool_BC",
+        "T_Wool_ORM",
+        "T_Wool_N",
+        "T_Wool_ORM",
+        "T_Linen_BC",
+        "T_Linen_ORM",
+        "T_Linen_N",
+        "T_Linen_ORM"
+      ],
+      "triangles": 12688
+    },
+    "SM_Guild_RegistrationDesk.fbx": {
+      "bounds": [
+        [
+          -1.2040001153945923,
+          -0.40800002217292786,
+          1.518886172391376e-08
+        ],
+        [
+          1.2039999961853027,
+          0.4004935920238495,
+          1.3427952527999878
+        ]
+      ],
+      "hulls": 1,
+      "inconsistent_edges": 0,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "b1b7ece3f8a9ba082272e9a3d2dd2733fb64dbb4a00fc16ae5d34a507da1f587",
+      "size": [
+        2.408000111579895,
+        0.8084936141967773,
+        1.342795237611126
+      ],
+      "slots": 6,
+      "textures": [
+        "T_OakPolished_BC.jpg",
+        "T_OakPolished_N.jpg",
+        "T_IronForged_BC.jpg",
+        "T_IronForged_N.jpg",
+        "T_Bronze_BC.jpg",
+        "T_Bronze_N.jpg",
+        "T_Ceramic_BC.jpg",
+        "T_Ceramic_N.jpg",
+        "T_Feather_BC.jpg",
+        "T_Feather_N.jpg",
+        "T_Wax_BC.jpg.001",
+        "T_Wax_N.jpg.001"
+      ],
+      "triangles": 6216
+    },
+    "SM_Guild_RegistrationDesk.glb": {
+      "bounds": [
+        [
+          -1.2040001153945923,
+          -0.40800005197525024,
+          0.0
+        ],
+        [
+          1.2039999961853027,
+          0.4004935324192047,
+          1.3427952527999878
+        ]
+      ],
+      "hulls": 0,
+      "inconsistent_edges": 0,
+      "nonmanifold_after_weld": 0,
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "f12324141ae1ba4ee0343115bdcf3c98a15aac9e27e2f15de376096eecc71bc4",
+      "size": [
+        2.408000111579895,
+        0.808493584394455,
+        1.3427952527999878
+      ],
+      "slots": 6,
+      "textures": [
+        "T_OakPolished_BC",
+        "T_OakPolished_ORM",
+        "T_OakPolished_N",
+        "T_OakPolished_ORM",
+        "T_IronForged_BC",
+        "T_IronForged_ORM",
+        "T_IronForged_N",
+        "T_IronForged_ORM",
+        "T_Bronze_BC",
+        "T_Bronze_ORM",
+        "T_Bronze_N",
+        "T_Bronze_ORM",
+        "T_Ceramic_BC",
+        "T_Ceramic_ORM",
+        "T_Ceramic_N",
+        "T_Ceramic_ORM",
+        "T_Feather_BC",
+        "T_Feather_ORM",
+        "T_Feather_N",
+        "T_Feather_ORM",
+        "T_Wax_BC.001",
+        "T_Wax_ORM.001",
+        "T_Wax_N.001",
+        "T_Wax_ORM.001"
+      ],
+      "triangles": 6216
+    }
+  },
+  "proxy": {
+    "anchor": [
+      -1.5,
+      3.9000000953674316,
+      1.100000023841858
+    ],
+    "anchor_to_desk_m": 0.016999852657318293,
+    "gap_capsule_m": 0.16700002431869526,
+    "gap_facade_m": 0.02450646758079511,
+    "origin_m": [
+      -1.5,
+      4.325,
+      0
+    ],
+    "player": [
+      -1.8300000429153442,
+      3.3299999237060547,
+      0.9599999785423279
+    ],
+    "range_m": 0.6733500194264772
+  },
+  "sites": {
+    "seated_SM_Guild_Ledger": {
+      "back_edge_margin_m": 0.25874499380588534,
+      "central_90": [
+        1.049147129058838,
+        1.0511243343353271
+      ],
+      "clearance_cover": 0.0,
+      "contact_samples": 3,
+      "cover_top_obstacle": 1.0513319969177246,
+      "front_edge_margin_m": 0.13874500393867495,
+      "gap_above_highest": 3.504753112792969e-05,
+      "median": 1.0507397651672363,
+      "nearest_raised_vertex_xy_m": 0.2645736038684845,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 1.0512969493865967,
+      "table_min": 0.4541323184967041,
+      "xyz_m": [
+        -0.33,
+        -0.06,
+        1.0513319969177246
+      ],
+      "yaw_deg": 7
+    },
+    "seated_SM_Guild_Ledger_S05": {
+      "back_edge_margin_m": 0.25916274785995486,
+      "central_90": [
+        1.049147129058838,
+        1.0511243343353271
+      ],
+      "clearance_cover": 0.0,
+      "contact_samples": 3,
+      "cover_top_obstacle": 1.0513319969177246,
+      "front_edge_margin_m": 0.13916274309158327,
+      "gap_above_highest": 3.504753112792969e-05,
+      "median": 1.0507397651672363,
+      "nearest_raised_vertex_xy_m": 0.2649913430213928,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 1.0512969493865967,
+      "table_min": 0.4541323184967041,
+      "xyz_m": [
+        -0.33,
+        -0.06,
+        1.0513319969177246
+      ],
+      "yaw_deg": 7
+    },
+    "seated_SM_Guild_Ledger_S05_LOD1": {
+      "back_edge_margin_m": 0.25916274785995486,
+      "central_90": [
+        1.049147129058838,
+        1.0511243343353271
+      ],
+      "clearance_cover": 0.0,
+      "contact_samples": 3,
+      "cover_top_obstacle": 1.0513319969177246,
+      "front_edge_margin_m": 0.13916274309158327,
+      "gap_above_highest": 3.504753112792969e-05,
+      "median": 1.0507397651672363,
+      "nearest_raised_vertex_xy_m": 0.2649913430213928,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 1.0512969493865967,
+      "table_min": 0.4541323184967041,
+      "xyz_m": [
+        -0.33,
+        -0.06,
+        1.0513319969177246
+      ],
+      "yaw_deg": 7
+    },
+    "tools_SM_Guild_Ledger": {
+      "back_edge_margin_m": 0.25874499380588534,
+      "central_90": [
+        1.049147129058838,
+        1.0511243343353271
+      ],
+      "clearance_cover": -0.0013320446014404297,
+      "contact_samples": 0,
+      "cover_top_obstacle": 1.0513319969177246,
+      "front_edge_margin_m": 0.13874500393867495,
+      "gap_above_highest": -0.0012969970703125,
+      "median": 1.0507397651672363,
+      "nearest_raised_vertex_xy_m": 0.2645736038684845,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 1.0512969493865967,
+      "table_min": 0.4541323184967041,
+      "xyz_m": [
+        -0.33,
+        -0.06,
+        1.05
+      ],
+      "yaw_deg": 7
+    },
+    "tools_SM_Guild_Ledger_S05": {
+      "back_edge_margin_m": 0.25916274785995486,
+      "central_90": [
+        1.049147129058838,
+        1.0511243343353271
+      ],
+      "clearance_cover": -0.0013320446014404297,
+      "contact_samples": 0,
+      "cover_top_obstacle": 1.0513319969177246,
+      "front_edge_margin_m": 0.13916274309158327,
+      "gap_above_highest": -0.0012969970703125,
+      "median": 1.0507397651672363,
+      "nearest_raised_vertex_xy_m": 0.2649913430213928,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 1.0512969493865967,
+      "table_min": 0.4541323184967041,
+      "xyz_m": [
+        -0.33,
+        -0.06,
+        1.05
+      ],
+      "yaw_deg": 7
+    },
+    "tools_SM_Guild_Ledger_S05_LOD1": {
+      "back_edge_margin_m": 0.25916274785995486,
+      "central_90": [
+        1.049147129058838,
+        1.0511243343353271
+      ],
+      "clearance_cover": -0.0013320446014404297,
+      "contact_samples": 0,
+      "cover_top_obstacle": 1.0513319969177246,
+      "front_edge_margin_m": 0.13916274309158327,
+      "gap_above_highest": -0.0012969970703125,
+      "median": 1.0507397651672363,
+      "nearest_raised_vertex_xy_m": 0.2649913430213928,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 1.0512969493865967,
+      "table_min": 0.4541323184967041,
+      "xyz_m": [
+        -0.33,
+        -0.06,
+        1.05
+      ],
+      "yaw_deg": 7
+    },
+    "union_nominal_SM_Guild_Ledger": {
+      "back_edge_margin_m": 0.027316393852233944,
+      "central_90": [
+        0.8920801877975464,
+        0.8930306434631348
+      ],
+      "clearance_cover": -0.09689992666244507,
+      "contact_samples": 75,
+      "cover_top_obstacle": 0.9893999099731445,
+      "front_edge_margin_m": 0.4273163998126984,
+      "gap_above_highest": -0.012893259525299072,
+      "median": 0.8924800157546997,
+      "nearest_raised_vertex_xy_m": 0.0,
+      "raised_crossings": 139,
+      "rays": 247,
+      "table_max": 0.9053932428359985,
+      "table_min": 0.3871394395828247,
+      "xyz_m": [
+        0.61,
+        0.2,
+        0.8925
+      ],
+      "yaw_deg": -10
+    },
+    "union_nominal_SM_Guild_Ledger_S05": {
+      "back_edge_margin_m": 0.02807176351547247,
+      "central_90": [
+        0.8920801877975464,
+        0.8930306434631348
+      ],
+      "clearance_cover": -0.09689992666244507,
+      "contact_samples": 75,
+      "cover_top_obstacle": 0.9893999099731445,
+      "front_edge_margin_m": 0.42807175457477575,
+      "gap_above_highest": -0.012893259525299072,
+      "median": 0.8924800157546997,
+      "nearest_raised_vertex_xy_m": 0.0,
+      "raised_crossings": 445,
+      "rays": 247,
+      "table_max": 0.9053932428359985,
+      "table_min": 0.3871394395828247,
+      "xyz_m": [
+        0.61,
+        0.2,
+        0.8925
+      ],
+      "yaw_deg": -10
+    },
+    "union_nominal_SM_Guild_Ledger_S05_LOD1": {
+      "back_edge_margin_m": 0.028126361370086728,
+      "central_90": [
+        0.8920801877975464,
+        0.8930306434631348
+      ],
+      "clearance_cover": -0.09689992666244507,
+      "contact_samples": 75,
+      "cover_top_obstacle": 0.9893999099731445,
+      "front_edge_margin_m": 0.4281263673305512,
+      "gap_above_highest": -0.012893259525299072,
+      "median": 0.8924800157546997,
+      "nearest_raised_vertex_xy_m": 0.0,
+      "raised_crossings": 167,
+      "rays": 247,
+      "table_max": 0.9053932428359985,
+      "table_min": 0.3871394395828247,
+      "xyz_m": [
+        0.61,
+        0.2,
+        0.8925
+      ],
+      "yaw_deg": -10
+    },
+    "union_reference_SM_Guild_Ledger": {
+      "back_edge_margin_m": 0.027316393852233944,
+      "central_90": [
+        0.8920801877975464,
+        0.8930306434631348
+      ],
+      "clearance_cover": 0.14960014820098877,
+      "contact_samples": 0,
+      "cover_top_obstacle": 0.9893999099731445,
+      "front_edge_margin_m": 0.4273163998126984,
+      "gap_above_highest": 0.23360681533813477,
+      "median": 0.8924800157546997,
+      "nearest_raised_vertex_xy_m": 0.0,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 0.9053932428359985,
+      "table_min": 0.3871394395828247,
+      "xyz_m": [
+        0.61,
+        0.2,
+        1.139
+      ],
+      "yaw_deg": -10
+    },
+    "union_reference_SM_Guild_Ledger_S05": {
+      "back_edge_margin_m": 0.02807176351547247,
+      "central_90": [
+        0.8920801877975464,
+        0.8930306434631348
+      ],
+      "clearance_cover": 0.14960014820098877,
+      "contact_samples": 0,
+      "cover_top_obstacle": 0.9893999099731445,
+      "front_edge_margin_m": 0.42807175457477575,
+      "gap_above_highest": 0.23360681533813477,
+      "median": 0.8924800157546997,
+      "nearest_raised_vertex_xy_m": 0.0,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 0.9053932428359985,
+      "table_min": 0.3871394395828247,
+      "xyz_m": [
+        0.61,
+        0.2,
+        1.139
+      ],
+      "yaw_deg": -10
+    },
+    "union_reference_SM_Guild_Ledger_S05_LOD1": {
+      "back_edge_margin_m": 0.028126361370086728,
+      "central_90": [
+        0.8920801877975464,
+        0.8930306434631348
+      ],
+      "clearance_cover": 0.14960014820098877,
+      "contact_samples": 0,
+      "cover_top_obstacle": 0.9893999099731445,
+      "front_edge_margin_m": 0.4281263673305512,
+      "gap_above_highest": 0.23360681533813477,
+      "median": 0.8924800157546997,
+      "nearest_raised_vertex_xy_m": 0.0,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 0.9053932428359985,
+      "table_min": 0.3871394395828247,
+      "xyz_m": [
+        0.61,
+        0.2,
+        1.139
+      ],
+      "yaw_deg": -10
+    },
+    "union_seated_SM_Guild_Ledger": {
+      "back_edge_margin_m": 0.18731639027595526,
+      "central_90": [
+        0.8920799493789673,
+        0.893769383430481
+      ],
+      "clearance_cover": 0.0,
+      "contact_samples": 4,
+      "cover_top_obstacle": 0.8939685821533203,
+      "front_edge_margin_m": 0.2673164033889771,
+      "gap_above_highest": 5.2094459533691406e-05,
+      "median": 0.8924769163131714,
+      "nearest_raised_vertex_xy_m": 0.00698515772819519,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 0.8939164876937866,
+      "table_min": 0.8872110843658447,
+      "xyz_m": [
+        0.76,
+        0.04,
+        0.8939685821533203
+      ],
+      "yaw_deg": -10
+    },
+    "union_seated_SM_Guild_Ledger_S05": {
+      "back_edge_margin_m": 0.18807175993919378,
+      "central_90": [
+        0.8920799493789673,
+        0.893769383430481
+      ],
+      "clearance_cover": 0.0,
+      "contact_samples": 4,
+      "cover_top_obstacle": 0.8939685821533203,
+      "front_edge_margin_m": 0.26807174324989325,
+      "gap_above_highest": 5.2094459533691406e-05,
+      "median": 0.8924769163131714,
+      "nearest_raised_vertex_xy_m": 0.007740497589111328,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 0.8939164876937866,
+      "table_min": 0.8872110843658447,
+      "xyz_m": [
+        0.76,
+        0.04,
+        0.8939685821533203
+      ],
+      "yaw_deg": -10
+    },
+    "union_seated_SM_Guild_Ledger_S05_LOD1": {
+      "back_edge_margin_m": 0.18812635779380804,
+      "central_90": [
+        0.8920799493789673,
+        0.893769383430481
+      ],
+      "clearance_cover": 0.0,
+      "contact_samples": 4,
+      "cover_top_obstacle": 0.8939685821533203,
+      "front_edge_margin_m": 0.2681263709068299,
+      "gap_above_highest": 5.2094459533691406e-05,
+      "median": 0.8924769163131714,
+      "nearest_raised_vertex_xy_m": 0.007795095443725586,
+      "raised_crossings": 0,
+      "rays": 247,
+      "table_max": 0.8939164876937866,
+      "table_min": 0.8872110843658447,
+      "xyz_m": [
+        0.76,
+        0.04,
+        0.8939685821533203
+      ],
+      "yaw_deg": -10
+    }
+  }
+}

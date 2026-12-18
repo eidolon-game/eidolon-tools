@@ -1,0 +1,144 @@
+{
+  "SK_OssuaryTick_S06.glb": {
+    "sha256": "3b734ec28da25dce1c810d82b9f4d538e4b17eca5a81edf08ccd8f1114003e6e",
+    "bytes": 16785772,
+    "triangles": 38888,
+    "vertices": 25265,
+    "closed_shells": 165,
+    "material_slots": 1,
+    "dimensions_cm": [
+      82.83115029335022,
+      74.26129579544067,
+      42.60556697845459
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "z_min": 0.0,
+    "min_area_mm2": 0.012958572976826122,
+    "min_uv_area": 5.133756459940747e-06,
+    "max_abs_n_dot_t": 1.8190132866635622e-07,
+    "uv_range": [
+      0.010999977588653564,
+      0.9890000224113464
+    ],
+    "maps": {
+      "BC": {
+        "sha256": "6dc86b2cc0373f8aea8a28b26b288889c02ebb952ed039c9e37e727134165efb",
+        "min": [
+          5,
+          7,
+          7
+        ],
+        "max": [
+          255,
+          255,
+          208
+        ]
+      },
+      "N": {
+        "sha256": "9dc957f5eda8acd55d849df66651140f8097cea815c54c1bd6ab0de06c80de7a",
+        "min": [
+          78,
+          40,
+          220
+        ],
+        "max": [
+          182,
+          210,
+          255
+        ]
+      },
+      "ORM": {
+        "sha256": "0d2b14c6969bdc947a8c095b5e3241cb8d26ebdf082454bf473529a8bc658353",
+        "min": [
+          178,
+          26,
+          0
+        ],
+        "max": [
+          248,
+          224,
+          0
+        ]
+      }
+    },
+    "joints": 29,
+    "weighted_elbows": 808,
+    "clip": "S06_Approach_15s",
+    "channels": 31
+  },
+  "SK_OssuaryTick_S06_LOD1.glb": {
+    "sha256": "a620257ba04b67c3e64589df4752fc526f0c138030cb1028dc7083f76acc1f59",
+    "bytes": 15304776,
+    "triangles": 12054,
+    "vertices": 9168,
+    "closed_shells": 135,
+    "material_slots": 1,
+    "dimensions_cm": [
+      82.83115029335022,
+      74.22957420349121,
+      42.5857275724411
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "z_min": 0.0,
+    "min_area_mm2": 0.02294094700241206,
+    "min_uv_area": 4.071022266494141e-05,
+    "max_abs_n_dot_t": 1.6289461701735064e-07,
+    "uv_range": [
+      0.010999977588653564,
+      0.9890000224113464
+    ],
+    "maps": {
+      "BC": {
+        "sha256": "6dc86b2cc0373f8aea8a28b26b288889c02ebb952ed039c9e37e727134165efb",
+        "min": [
+          5,
+          7,
+          7
+        ],
+        "max": [
+          255,
+          255,
+          208
+        ]
+      },
+      "N": {
+        "sha256": "9dc957f5eda8acd55d849df66651140f8097cea815c54c1bd6ab0de06c80de7a",
+        "min": [
+          78,
+          40,
+          220
+        ],
+        "max": [
+          182,
+          210,
+          255
+        ]
+      },
+      "ORM": {
+        "sha256": "0d2b14c6969bdc947a8c095b5e3241cb8d26ebdf082454bf473529a8bc658353",
+        "min": [
+          178,
+          26,
+          0
+        ],
+        "max": [
+          248,
+          224,
+          0
+        ]
+      }
+    },
+    "joints": 29,
+    "weighted_elbows": 424,
+    "clip": "S06_Approach_15s",
+    "channels": 31
+  }
+}

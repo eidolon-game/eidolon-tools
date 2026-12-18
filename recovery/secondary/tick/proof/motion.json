@@ -1,0 +1,46 @@
+{
+  "imported_samples": 721,
+  "fps_sampled": 48,
+  "stance_intervals": 132,
+  "active_feet": [
+    4.0,
+    8.0
+  ],
+  "slip_max_mm": 0.301782144038241,
+  "slip_p95_mm": 0.12524984865381272,
+  "min_z_mm": -0.12536440044641495,
+  "min_z_keys_mm": -0.00024295971456922416,
+  "max_tip_z_mm": 51.726227551698685,
+  "max_lift_error_at_keys_mm": 0.0002727040918559451,
+  "shield_support_margin_mm": 125.13503584785374,
+  "sway_mm": [
+    -7.998879800429428,
+    7.998351181693136
+  ],
+  "hip_height_R_minus_L_mm": [
+    -10.004714131355286,
+    10.004714131355286
+  ],
+  "max_link_length_error_mm": 0.00028843637073228123,
+  "knee_deg": [
+    61.814447896926815,
+    121.02384593076054
+  ],
+  "leg_triangle_crossing_samples": 61,
+  "leg_triangle_crossings": 0,
+  "rest_dimensions_cm": [
+    82.83115923404704,
+    74.2613013148037,
+    42.605571766212606
+  ],
+  "max_dimensions_cm": [
+    83.66205767335148,
+    87.46474753952118,
+    42.89471021933503
+  ],
+  "niche_side_margin_min_cm": 12.956398114737901,
+  "headroom_min_cm": 67.10529384328265,
+  "root_path_m": 2.356191121964121,
+  "peak_speed_m_s": 0.2380066251797107,
+  "yaw_deg": 76.7764006642469
+}

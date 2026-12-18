@@ -1,0 +1,12 @@
+{
+  "SM_RecruitWool_S06.glb": {
+    "identical": false,
+    "repacked_sha256": "4dcb88890becf21b053fca4c7b7fd4da66a86300db45cd423c796c9528219bf6",
+    "max_tangent_delta": 1.1920928955078125e-07
+  },
+  "SM_RecruitWool_S06_LOD1.glb": {
+    "identical": true,
+    "repacked_sha256": "73a174c374ef58cf9d9f771a8ead9b14e2a6bb79cecfbab07d7f5e4935bfe12b",
+    "max_tangent_delta": 0.0
+  }
+}

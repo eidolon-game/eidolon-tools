@@ -1,0 +1,12 @@
+{
+  "SK_OssuaryTick_S06.glb": {
+    "identical": false,
+    "repacked_sha256": "7dfa7fc8fb1d83af214de6404a0769d15c8b11eca0f1decb62074c8dab9f5a83",
+    "max_tangent_delta": 1.1920928955078125e-07
+  },
+  "SK_OssuaryTick_S06_LOD1.glb": {
+    "identical": false,
+    "repacked_sha256": "a35f14dd059593b0bf9991602dd57252e5c4f272c6408d784527551952ffffde",
+    "max_tangent_delta": 1.1920928955078125e-07
+  }
+}

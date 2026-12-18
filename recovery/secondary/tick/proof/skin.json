@@ -1,0 +1,30 @@
+{
+  "SK_OssuaryTick_S06.glb": {
+    "frames": 361,
+    "blend_faces": 1392,
+    "min_area_ratio": 0.6864691481504062,
+    "max_area_ratio": 1.308074363594339,
+    "p01_p50_p99": [
+      0.8393052074865166,
+      0.9998906918443837,
+      1.149284500277302
+    ],
+    "collapsed": 0,
+    "opposed_to_avg_blend_normal": 0,
+    "min_normal_dot": 0.9948224768341106
+  },
+  "SK_OssuaryTick_S06_LOD1.glb": {
+    "frames": 361,
+    "blend_faces": 688,
+    "min_area_ratio": 0.6865428846696904,
+    "max_area_ratio": 1.3082596153036665,
+    "p01_p50_p99": [
+      0.837973706396528,
+      0.9998820406835701,
+      1.1483032624515557
+    ],
+    "collapsed": 0,
+    "opposed_to_avg_blend_normal": 0,
+    "min_normal_dot": 0.9951557868687806
+  }
+}
