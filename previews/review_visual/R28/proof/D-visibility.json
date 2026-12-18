@@ -1,0 +1,2515 @@
+{
+  "band": "Filament vulnerability band",
+  "frames": {
+    "0": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 506,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80952,
+        "isolated": 483,
+        "pixels": 391
+      },
+      "other": {
+        "fraction": 0.82136,
+        "isolated": 487,
+        "pixels": 400
+      }
+    },
+    "1": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 506,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.81148,
+        "isolated": 488,
+        "pixels": 396
+      },
+      "other": {
+        "fraction": 0.83434,
+        "isolated": 495,
+        "pixels": 413
+      }
+    },
+    "2": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 509,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80364,
+        "isolated": 494,
+        "pixels": 397
+      },
+      "other": {
+        "fraction": 0.82294,
+        "isolated": 497,
+        "pixels": 409
+      }
+    },
+    "3": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 509,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.818,
+        "isolated": 489,
+        "pixels": 400
+      },
+      "other": {
+        "fraction": 0.8303,
+        "isolated": 495,
+        "pixels": 411
+      }
+    },
+    "4": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 519,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.82626,
+        "isolated": 495,
+        "pixels": 409
+      },
+      "other": {
+        "fraction": 0.84095,
+        "isolated": 503,
+        "pixels": 423
+      }
+    },
+    "5": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 523,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.81238,
+        "isolated": 501,
+        "pixels": 407
+      },
+      "other": {
+        "fraction": 0.84118,
+        "isolated": 510,
+        "pixels": 429
+      }
+    },
+    "6": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 527,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.81746,
+        "isolated": 504,
+        "pixels": 412
+      },
+      "other": {
+        "fraction": 0.86355,
+        "isolated": 513,
+        "pixels": 443
+      }
+    },
+    "7": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 536,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.8419,
+        "isolated": 506,
+        "pixels": 426
+      },
+      "other": {
+        "fraction": 0.846,
+        "isolated": 513,
+        "pixels": 434
+      }
+    },
+    "8": {
+      "control": {
+        "fraction": 0.01642,
+        "isolated": 548,
+        "pixels": 9
+      },
+      "game": {
+        "fraction": 0.83431,
+        "isolated": 513,
+        "pixels": 428
+      },
+      "other": {
+        "fraction": 0.85441,
+        "isolated": 522,
+        "pixels": 446
+      }
+    },
+    "9": {
+      "control": {
+        "fraction": 0.08152,
+        "isolated": 552,
+        "pixels": 45
+      },
+      "game": {
+        "fraction": 0.83397,
+        "isolated": 524,
+        "pixels": 437
+      },
+      "other": {
+        "fraction": 0.85958,
+        "isolated": 527,
+        "pixels": 453
+      }
+    },
+    "10": {
+      "control": {
+        "fraction": 0.18761,
+        "isolated": 565,
+        "pixels": 106
+      },
+      "game": {
+        "fraction": 0.84673,
+        "isolated": 535,
+        "pixels": 453
+      },
+      "other": {
+        "fraction": 0.8622,
+        "isolated": 537,
+        "pixels": 463
+      }
+    },
+    "11": {
+      "control": {
+        "fraction": 0.30849,
+        "isolated": 577,
+        "pixels": 178
+      },
+      "game": {
+        "fraction": 0.84191,
+        "isolated": 544,
+        "pixels": 458
+      },
+      "other": {
+        "fraction": 0.86581,
+        "isolated": 544,
+        "pixels": 471
+      }
+    },
+    "12": {
+      "control": {
+        "fraction": 0.47288,
+        "isolated": 590,
+        "pixels": 279
+      },
+      "game": {
+        "fraction": 0.84685,
+        "isolated": 555,
+        "pixels": 470
+      },
+      "other": {
+        "fraction": 0.86751,
+        "isolated": 551,
+        "pixels": 478
+      }
+    },
+    "13": {
+      "control": {
+        "fraction": 0.6634,
+        "isolated": 612,
+        "pixels": 406
+      },
+      "game": {
+        "fraction": 0.84859,
+        "isolated": 568,
+        "pixels": 482
+      },
+      "other": {
+        "fraction": 0.86355,
+        "isolated": 557,
+        "pixels": 481
+      }
+    },
+    "14": {
+      "control": {
+        "fraction": 0.84738,
+        "isolated": 629,
+        "pixels": 533
+      },
+      "game": {
+        "fraction": 0.84589,
+        "isolated": 584,
+        "pixels": 494
+      },
+      "other": {
+        "fraction": 0.86121,
+        "isolated": 562,
+        "pixels": 484
+      }
+    },
+    "15": {
+      "control": {
+        "fraction": 0.83746,
+        "isolated": 646,
+        "pixels": 541
+      },
+      "game": {
+        "fraction": 0.8402,
+        "isolated": 607,
+        "pixels": 510
+      },
+      "other": {
+        "fraction": 0.85965,
+        "isolated": 570,
+        "pixels": 490
+      }
+    },
+    "16": {
+      "control": {
+        "fraction": 0.84018,
+        "isolated": 657,
+        "pixels": 552
+      },
+      "game": {
+        "fraction": 0.83016,
+        "isolated": 630,
+        "pixels": 523
+      },
+      "other": {
+        "fraction": 0.85962,
+        "isolated": 577,
+        "pixels": 496
+      }
+    },
+    "17": {
+      "control": {
+        "fraction": 0.82456,
+        "isolated": 684,
+        "pixels": 564
+      },
+      "game": {
+        "fraction": 0.83153,
+        "isolated": 647,
+        "pixels": 538
+      },
+      "other": {
+        "fraction": 0.86979,
+        "isolated": 576,
+        "pixels": 501
+      }
+    },
+    "18": {
+      "control": {
+        "fraction": 0.82209,
+        "isolated": 697,
+        "pixels": 573
+      },
+      "game": {
+        "fraction": 0.82212,
+        "isolated": 669,
+        "pixels": 550
+      },
+      "other": {
+        "fraction": 0.8586,
+        "isolated": 587,
+        "pixels": 504
+      }
+    },
+    "19": {
+      "control": {
+        "fraction": 0.81172,
+        "isolated": 717,
+        "pixels": 582
+      },
+      "game": {
+        "fraction": 0.82018,
+        "isolated": 684,
+        "pixels": 561
+      },
+      "other": {
+        "fraction": 0.86301,
+        "isolated": 584,
+        "pixels": 504
+      }
+    },
+    "20": {
+      "control": {
+        "fraction": 0.80027,
+        "isolated": 736,
+        "pixels": 589
+      },
+      "game": {
+        "fraction": 0.81161,
+        "isolated": 706,
+        "pixels": 573
+      },
+      "other": {
+        "fraction": 0.86325,
+        "isolated": 585,
+        "pixels": 505
+      }
+    },
+    "21": {
+      "control": {
+        "fraction": 0.79625,
+        "isolated": 746,
+        "pixels": 594
+      },
+      "game": {
+        "fraction": 0.8132,
+        "isolated": 712,
+        "pixels": 579
+      },
+      "other": {
+        "fraction": 0.86054,
+        "isolated": 588,
+        "pixels": 506
+      }
+    },
+    "22": {
+      "control": {
+        "fraction": 0.79178,
+        "isolated": 754,
+        "pixels": 597
+      },
+      "game": {
+        "fraction": 0.80276,
+        "isolated": 725,
+        "pixels": 582
+      },
+      "other": {
+        "fraction": 0.8569,
+        "isolated": 594,
+        "pixels": 509
+      }
+    },
+    "23": {
+      "control": {
+        "fraction": 0.79338,
+        "isolated": 755,
+        "pixels": 599
+      },
+      "game": {
+        "fraction": 0.80721,
+        "isolated": 721,
+        "pixels": 582
+      },
+      "other": {
+        "fraction": 0.8521,
+        "isolated": 595,
+        "pixels": 507
+      }
+    },
+    "24": {
+      "control": {
+        "fraction": 0.796,
+        "isolated": 750,
+        "pixels": 597
+      },
+      "game": {
+        "fraction": 0.80833,
+        "isolated": 720,
+        "pixels": 582
+      },
+      "other": {
+        "fraction": 0.85092,
+        "isolated": 597,
+        "pixels": 508
+      }
+    },
+    "25": {
+      "control": {
+        "fraction": 0.7915,
+        "isolated": 753,
+        "pixels": 596
+      },
+      "game": {
+        "fraction": 0.81058,
+        "isolated": 718,
+        "pixels": 582
+      },
+      "other": {
+        "fraction": 0.85835,
+        "isolated": 593,
+        "pixels": 509
+      }
+    },
+    "26": {
+      "control": {
+        "fraction": 0.8,
+        "isolated": 740,
+        "pixels": 592
+      },
+      "game": {
+        "fraction": 0.81508,
+        "isolated": 703,
+        "pixels": 573
+      },
+      "other": {
+        "fraction": 0.85403,
+        "isolated": 596,
+        "pixels": 509
+      }
+    },
+    "27": {
+      "control": {
+        "fraction": 0.79835,
+        "isolated": 729,
+        "pixels": 582
+      },
+      "game": {
+        "fraction": 0.81268,
+        "isolated": 694,
+        "pixels": 564
+      },
+      "other": {
+        "fraction": 0.84859,
+        "isolated": 601,
+        "pixels": 510
+      }
+    },
+    "28": {
+      "control": {
+        "fraction": 0.81399,
+        "isolated": 715,
+        "pixels": 582
+      },
+      "game": {
+        "fraction": 0.82212,
+        "isolated": 669,
+        "pixels": 550
+      },
+      "other": {
+        "fraction": 0.84333,
+        "isolated": 600,
+        "pixels": 506
+      }
+    },
+    "29": {
+      "control": {
+        "fraction": 0.81081,
+        "isolated": 703,
+        "pixels": 570
+      },
+      "game": {
+        "fraction": 0.84555,
+        "isolated": 641,
+        "pixels": 542
+      },
+      "other": {
+        "fraction": 0.84422,
+        "isolated": 597,
+        "pixels": 504
+      }
+    },
+    "30": {
+      "control": {
+        "fraction": 0.81871,
+        "isolated": 684,
+        "pixels": 560
+      },
+      "game": {
+        "fraction": 0.84185,
+        "isolated": 626,
+        "pixels": 527
+      },
+      "other": {
+        "fraction": 0.85836,
+        "isolated": 586,
+        "pixels": 503
+      }
+    },
+    "31": {
+      "control": {
+        "fraction": 0.83283,
+        "isolated": 658,
+        "pixels": 548
+      },
+      "game": {
+        "fraction": 0.84793,
+        "isolated": 605,
+        "pixels": 513
+      },
+      "other": {
+        "fraction": 0.84983,
+        "isolated": 586,
+        "pixels": 498
+      }
+    },
+    "32": {
+      "control": {
+        "fraction": 0.83912,
+        "isolated": 634,
+        "pixels": 532
+      },
+      "game": {
+        "fraction": 0.84722,
+        "isolated": 576,
+        "pixels": 488
+      },
+      "other": {
+        "fraction": 0.85592,
+        "isolated": 583,
+        "pixels": 499
+      }
+    },
+    "33": {
+      "control": {
+        "fraction": 0.83003,
+        "isolated": 606,
+        "pixels": 503
+      },
+      "game": {
+        "fraction": 0.85252,
+        "isolated": 556,
+        "pixels": 474
+      },
+      "other": {
+        "fraction": 0.85417,
+        "isolated": 576,
+        "pixels": 492
+      }
+    },
+    "34": {
+      "control": {
+        "fraction": 0.55786,
+        "isolated": 579,
+        "pixels": 323
+      },
+      "game": {
+        "fraction": 0.83829,
+        "isolated": 538,
+        "pixels": 451
+      },
+      "other": {
+        "fraction": 0.86275,
+        "isolated": 561,
+        "pixels": 484
+      }
+    },
+    "35": {
+      "control": {
+        "fraction": 0.27125,
+        "isolated": 553,
+        "pixels": 150
+      },
+      "game": {
+        "fraction": 0.8314,
+        "isolated": 516,
+        "pixels": 429
+      },
+      "other": {
+        "fraction": 0.87156,
+        "isolated": 545,
+        "pixels": 475
+      }
+    },
+    "36": {
+      "control": {
+        "fraction": 0.02052,
+        "isolated": 536,
+        "pixels": 11
+      },
+      "game": {
+        "fraction": 0.82236,
+        "isolated": 501,
+        "pixels": 412
+      },
+      "other": {
+        "fraction": 0.86304,
+        "isolated": 533,
+        "pixels": 460
+      }
+    },
+    "37": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 516,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.7834,
+        "isolated": 494,
+        "pixels": 387
+      },
+      "other": {
+        "fraction": 0.85878,
+        "isolated": 524,
+        "pixels": 450
+      }
+    },
+    "38": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 506,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.74898,
+        "isolated": 490,
+        "pixels": 367
+      },
+      "other": {
+        "fraction": 0.85185,
+        "isolated": 513,
+        "pixels": 437
+      }
+    },
+    "39": {
+      "control": {
+        "fraction": 0.02811,
+        "isolated": 498,
+        "pixels": 14
+      },
+      "game": {
+        "fraction": 0.71967,
+        "isolated": 478,
+        "pixels": 344
+      },
+      "other": {
+        "fraction": 0.83929,
+        "isolated": 504,
+        "pixels": 423
+      }
+    },
+    "40": {
+      "control": {
+        "fraction": 0.12373,
+        "isolated": 493,
+        "pixels": 61
+      },
+      "game": {
+        "fraction": 0.68958,
+        "isolated": 480,
+        "pixels": 331
+      },
+      "other": {
+        "fraction": 0.82759,
+        "isolated": 493,
+        "pixels": 408
+      }
+    },
+    "41": {
+      "control": {
+        "fraction": 0.20859,
+        "isolated": 489,
+        "pixels": 102
+      },
+      "game": {
+        "fraction": 0.66038,
+        "isolated": 477,
+        "pixels": 315
+      },
+      "other": {
+        "fraction": 0.80527,
+        "isolated": 493,
+        "pixels": 397
+      }
+    },
+    "42": {
+      "control": {
+        "fraction": 0.25826,
+        "isolated": 484,
+        "pixels": 125
+      },
+      "game": {
+        "fraction": 0.63636,
+        "isolated": 473,
+        "pixels": 301
+      },
+      "other": {
+        "fraction": 0.7556,
+        "isolated": 491,
+        "pixels": 371
+      }
+    },
+    "43": {
+      "control": {
+        "fraction": 0.28926,
+        "isolated": 484,
+        "pixels": 140
+      },
+      "game": {
+        "fraction": 0.61538,
+        "isolated": 468,
+        "pixels": 288
+      },
+      "other": {
+        "fraction": 0.6078,
+        "isolated": 487,
+        "pixels": 296
+      }
+    },
+    "44": {
+      "control": {
+        "fraction": 0.32165,
+        "isolated": 485,
+        "pixels": 156
+      },
+      "game": {
+        "fraction": 0.59448,
+        "isolated": 471,
+        "pixels": 280
+      },
+      "other": {
+        "fraction": 0.4919,
+        "isolated": 494,
+        "pixels": 243
+      }
+    },
+    "45": {
+      "control": {
+        "fraction": 0.3431,
+        "isolated": 478,
+        "pixels": 164
+      },
+      "game": {
+        "fraction": 0.58298,
+        "isolated": 470,
+        "pixels": 274
+      },
+      "other": {
+        "fraction": 0.39757,
+        "isolated": 493,
+        "pixels": 196
+      }
+    },
+    "46": {
+      "control": {
+        "fraction": 0.35611,
+        "isolated": 483,
+        "pixels": 172
+      },
+      "game": {
+        "fraction": 0.57962,
+        "isolated": 471,
+        "pixels": 273
+      },
+      "other": {
+        "fraction": 0.34008,
+        "isolated": 494,
+        "pixels": 168
+      }
+    },
+    "47": {
+      "control": {
+        "fraction": 0.37603,
+        "isolated": 484,
+        "pixels": 182
+      },
+      "game": {
+        "fraction": 0.57356,
+        "isolated": 469,
+        "pixels": 269
+      },
+      "other": {
+        "fraction": 0.3004,
+        "isolated": 496,
+        "pixels": 149
+      }
+    },
+    "48": {
+      "control": {
+        "fraction": 0.39712,
+        "isolated": 486,
+        "pixels": 193
+      },
+      "game": {
+        "fraction": 0.5671,
+        "isolated": 462,
+        "pixels": 262
+      },
+      "other": {
+        "fraction": 0.27745,
+        "isolated": 501,
+        "pixels": 139
+      }
+    },
+    "49": {
+      "control": {
+        "fraction": 0.41684,
+        "isolated": 487,
+        "pixels": 203
+      },
+      "game": {
+        "fraction": 0.569,
+        "isolated": 471,
+        "pixels": 268
+      },
+      "other": {
+        "fraction": 0.27545,
+        "isolated": 501,
+        "pixels": 138
+      }
+    },
+    "50": {
+      "control": {
+        "fraction": 0.42562,
+        "isolated": 484,
+        "pixels": 206
+      },
+      "game": {
+        "fraction": 0.57356,
+        "isolated": 469,
+        "pixels": 269
+      },
+      "other": {
+        "fraction": 0.28514,
+        "isolated": 498,
+        "pixels": 142
+      }
+    },
+    "51": {
+      "control": {
+        "fraction": 0.45155,
+        "isolated": 485,
+        "pixels": 219
+      },
+      "game": {
+        "fraction": 0.57543,
+        "isolated": 464,
+        "pixels": 267
+      },
+      "other": {
+        "fraction": 0.31727,
+        "isolated": 498,
+        "pixels": 158
+      }
+    },
+    "52": {
+      "control": {
+        "fraction": 0.46791,
+        "isolated": 483,
+        "pixels": 226
+      },
+      "game": {
+        "fraction": 0.58849,
+        "isolated": 469,
+        "pixels": 276
+      },
+      "other": {
+        "fraction": 0.36217,
+        "isolated": 497,
+        "pixels": 180
+      }
+    },
+    "53": {
+      "control": {
+        "fraction": 0.48975,
+        "isolated": 488,
+        "pixels": 239
+      },
+      "game": {
+        "fraction": 0.60385,
+        "isolated": 467,
+        "pixels": 282
+      },
+      "other": {
+        "fraction": 0.448,
+        "isolated": 500,
+        "pixels": 224
+      }
+    },
+    "54": {
+      "control": {
+        "fraction": 0.52556,
+        "isolated": 489,
+        "pixels": 257
+      },
+      "game": {
+        "fraction": 0.63291,
+        "isolated": 474,
+        "pixels": 300
+      },
+      "other": {
+        "fraction": 0.56539,
+        "isolated": 497,
+        "pixels": 281
+      }
+    },
+    "55": {
+      "control": {
+        "fraction": 0.55668,
+        "isolated": 494,
+        "pixels": 275
+      },
+      "game": {
+        "fraction": 0.66311,
+        "isolated": 469,
+        "pixels": 311
+      },
+      "other": {
+        "fraction": 0.72581,
+        "isolated": 496,
+        "pixels": 360
+      }
+    },
+    "56": {
+      "control": {
+        "fraction": 0.5898,
+        "isolated": 490,
+        "pixels": 289
+      },
+      "game": {
+        "fraction": 0.71186,
+        "isolated": 472,
+        "pixels": 336
+      },
+      "other": {
+        "fraction": 0.74494,
+        "isolated": 494,
+        "pixels": 368
+      }
+    },
+    "57": {
+      "control": {
+        "fraction": 0.57831,
+        "isolated": 498,
+        "pixels": 288
+      },
+      "game": {
+        "fraction": 0.76618,
+        "isolated": 479,
+        "pixels": 367
+      },
+      "other": {
+        "fraction": 0.78947,
+        "isolated": 494,
+        "pixels": 390
+      }
+    },
+    "58": {
+      "control": {
+        "fraction": 0.48323,
+        "isolated": 507,
+        "pixels": 245
+      },
+      "game": {
+        "fraction": 0.8215,
+        "isolated": 493,
+        "pixels": 405
+      },
+      "other": {
+        "fraction": 0.83534,
+        "isolated": 498,
+        "pixels": 416
+      }
+    },
+    "59": {
+      "control": {
+        "fraction": 0.30443,
+        "isolated": 542,
+        "pixels": 165
+      },
+      "game": {
+        "fraction": 0.85632,
+        "isolated": 522,
+        "pixels": 447
+      },
+      "other": {
+        "fraction": 0.84479,
+        "isolated": 509,
+        "pixels": 430
+      }
+    },
+    "60": {
+      "control": {
+        "fraction": 0.74155,
+        "isolated": 592,
+        "pixels": 439
+      },
+      "game": {
+        "fraction": 0.82689,
+        "isolated": 595,
+        "pixels": 492
+      },
+      "other": {
+        "fraction": 0.85962,
+        "isolated": 520,
+        "pixels": 447
+      }
+    },
+    "61": {
+      "control": {
+        "fraction": 0.80236,
+        "isolated": 678,
+        "pixels": 544
+      },
+      "game": {
+        "fraction": 0.7808,
+        "isolated": 698,
+        "pixels": 545
+      },
+      "other": {
+        "fraction": 0.8674,
+        "isolated": 543,
+        "pixels": 471
+      }
+    },
+    "62": {
+      "control": {
+        "fraction": 0.75809,
+        "isolated": 773,
+        "pixels": 586
+      },
+      "game": {
+        "fraction": 0.71744,
+        "isolated": 814,
+        "pixels": 584
+      },
+      "other": {
+        "fraction": 0.86323,
+        "isolated": 563,
+        "pixels": 486
+      }
+    },
+    "63": {
+      "control": {
+        "fraction": 0.71948,
+        "isolated": 852,
+        "pixels": 613
+      },
+      "game": {
+        "fraction": 0.67387,
+        "isolated": 926,
+        "pixels": 624
+      },
+      "other": {
+        "fraction": 0.8554,
+        "isolated": 574,
+        "pixels": 491
+      }
+    },
+    "64": {
+      "control": {
+        "fraction": 0.70078,
+        "isolated": 899,
+        "pixels": 630
+      },
+      "game": {
+        "fraction": 0.64925,
+        "isolated": 995,
+        "pixels": 646
+      },
+      "other": {
+        "fraction": 0.85198,
+        "isolated": 581,
+        "pixels": 495
+      }
+    },
+    "65": {
+      "control": {
+        "fraction": 0.69316,
+        "isolated": 906,
+        "pixels": 628
+      },
+      "game": {
+        "fraction": 0.64201,
+        "isolated": 1014,
+        "pixels": 651
+      },
+      "other": {
+        "fraction": 0.84483,
+        "isolated": 580,
+        "pixels": 490
+      }
+    },
+    "66": {
+      "control": {
+        "fraction": 0.70046,
+        "isolated": 878,
+        "pixels": 615
+      },
+      "game": {
+        "fraction": 0.65213,
+        "isolated": 963,
+        "pixels": 628
+      },
+      "other": {
+        "fraction": 0.84669,
+        "isolated": 574,
+        "pixels": 486
+      }
+    },
+    "67": {
+      "control": {
+        "fraction": 0.7238,
+        "isolated": 811,
+        "pixels": 587
+      },
+      "game": {
+        "fraction": 0.68078,
+        "isolated": 874,
+        "pixels": 595
+      },
+      "other": {
+        "fraction": 0.85,
+        "isolated": 560,
+        "pixels": 476
+      }
+    },
+    "68": {
+      "control": {
+        "fraction": 0.75069,
+        "isolated": 726,
+        "pixels": 545
+      },
+      "game": {
+        "fraction": 0.7249,
+        "isolated": 767,
+        "pixels": 556
+      },
+      "other": {
+        "fraction": 0.85505,
+        "isolated": 545,
+        "pixels": 466
+      }
+    },
+    "69": {
+      "control": {
+        "fraction": 0.79444,
+        "isolated": 647,
+        "pixels": 514
+      },
+      "game": {
+        "fraction": 0.77964,
+        "isolated": 658,
+        "pixels": 513
+      },
+      "other": {
+        "fraction": 0.86486,
+        "isolated": 518,
+        "pixels": 448
+      }
+    },
+    "70": {
+      "control": {
+        "fraction": 0.6067,
+        "isolated": 567,
+        "pixels": 344
+      },
+      "game": {
+        "fraction": 0.82435,
+        "isolated": 575,
+        "pixels": 474
+      },
+      "other": {
+        "fraction": 0.85972,
+        "isolated": 499,
+        "pixels": 429
+      }
+    },
+    "71": {
+      "control": {
+        "fraction": 0.34915,
+        "isolated": 527,
+        "pixels": 184
+      },
+      "game": {
+        "fraction": 0.85798,
+        "isolated": 514,
+        "pixels": 441
+      },
+      "other": {
+        "fraction": 0.86957,
+        "isolated": 483,
+        "pixels": 420
+      }
+    },
+    "72": {
+      "control": {
+        "fraction": 0.094,
+        "isolated": 500,
+        "pixels": 47
+      },
+      "game": {
+        "fraction": 0.84189,
+        "isolated": 487,
+        "pixels": 410
+      },
+      "other": {
+        "fraction": 0.84948,
+        "isolated": 485,
+        "pixels": 412
+      }
+    },
+    "73": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 491,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.81211,
+        "isolated": 479,
+        "pixels": 389
+      },
+      "other": {
+        "fraction": 0.8278,
+        "isolated": 482,
+        "pixels": 399
+      }
+    },
+    "74": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 491,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.78298,
+        "isolated": 470,
+        "pixels": 368
+      },
+      "other": {
+        "fraction": 0.82341,
+        "isolated": 487,
+        "pixels": 401
+      }
+    },
+    "75": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 485,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.75264,
+        "isolated": 473,
+        "pixels": 356
+      },
+      "other": {
+        "fraction": 0.8193,
+        "isolated": 487,
+        "pixels": 399
+      }
+    },
+    "76": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 497,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.74322,
+        "isolated": 479,
+        "pixels": 356
+      },
+      "other": {
+        "fraction": 0.82485,
+        "isolated": 491,
+        "pixels": 405
+      }
+    },
+    "77": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 498,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.7205,
+        "isolated": 483,
+        "pixels": 348
+      },
+      "other": {
+        "fraction": 0.81212,
+        "isolated": 495,
+        "pixels": 402
+      }
+    },
+    "78": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 497,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.72131,
+        "isolated": 488,
+        "pixels": 352
+      },
+      "other": {
+        "fraction": 0.81548,
+        "isolated": 504,
+        "pixels": 411
+      }
+    },
+    "79": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 497,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.71753,
+        "isolated": 485,
+        "pixels": 348
+      },
+      "other": {
+        "fraction": 0.82677,
+        "isolated": 508,
+        "pixels": 420
+      }
+    },
+    "80": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 507,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.71984,
+        "isolated": 489,
+        "pixels": 352
+      },
+      "other": {
+        "fraction": 0.84024,
+        "isolated": 507,
+        "pixels": 426
+      }
+    },
+    "81": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 508,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.71748,
+        "isolated": 492,
+        "pixels": 353
+      },
+      "other": {
+        "fraction": 0.8499,
+        "isolated": 513,
+        "pixels": 436
+      }
+    },
+    "82": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 509,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.72245,
+        "isolated": 490,
+        "pixels": 354
+      },
+      "other": {
+        "fraction": 0.85769,
+        "isolated": 520,
+        "pixels": 446
+      }
+    },
+    "83": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 521,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.72874,
+        "isolated": 494,
+        "pixels": 360
+      },
+      "other": {
+        "fraction": 0.85338,
+        "isolated": 532,
+        "pixels": 454
+      }
+    },
+    "84": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 521,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.73494,
+        "isolated": 498,
+        "pixels": 366
+      },
+      "other": {
+        "fraction": 0.86642,
+        "isolated": 539,
+        "pixels": 467
+      }
+    },
+    "85": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 529,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.74648,
+        "isolated": 497,
+        "pixels": 371
+      },
+      "other": {
+        "fraction": 0.86232,
+        "isolated": 552,
+        "pixels": 476
+      }
+    },
+    "86": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 533,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.76305,
+        "isolated": 498,
+        "pixels": 380
+      },
+      "other": {
+        "fraction": 0.86477,
+        "isolated": 562,
+        "pixels": 486
+      }
+    },
+    "87": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 537,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.77183,
+        "isolated": 504,
+        "pixels": 389
+      },
+      "other": {
+        "fraction": 0.85492,
+        "isolated": 579,
+        "pixels": 495
+      }
+    },
+    "88": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 546,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.78131,
+        "isolated": 503,
+        "pixels": 393
+      },
+      "other": {
+        "fraction": 0.84628,
+        "isolated": 592,
+        "pixels": 501
+      }
+    },
+    "89": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 559,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.79559,
+        "isolated": 499,
+        "pixels": 397
+      },
+      "other": {
+        "fraction": 0.83908,
+        "isolated": 609,
+        "pixels": 511
+      }
+    },
+    "90": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 565,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.79722,
+        "isolated": 503,
+        "pixels": 401
+      },
+      "other": {
+        "fraction": 0.84455,
+        "isolated": 624,
+        "pixels": 527
+      }
+    },
+    "91": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 571,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80276,
+        "isolated": 507,
+        "pixels": 407
+      },
+      "other": {
+        "fraction": 0.82893,
+        "isolated": 643,
+        "pixels": 533
+      }
+    },
+    "92": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 576,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.8055,
+        "isolated": 509,
+        "pixels": 410
+      },
+      "other": {
+        "fraction": 0.81776,
+        "isolated": 653,
+        "pixels": 534
+      }
+    },
+    "93": {
+      "control": {
+        "fraction": 0.01709,
+        "isolated": 585,
+        "pixels": 10
+      },
+      "game": {
+        "fraction": 0.80315,
+        "isolated": 508,
+        "pixels": 408
+      },
+      "other": {
+        "fraction": 0.80502,
+        "isolated": 677,
+        "pixels": 545
+      }
+    },
+    "94": {
+      "control": {
+        "fraction": 0.09492,
+        "isolated": 590,
+        "pixels": 56
+      },
+      "game": {
+        "fraction": 0.80431,
+        "isolated": 511,
+        "pixels": 411
+      },
+      "other": {
+        "fraction": 0.80259,
+        "isolated": 694,
+        "pixels": 557
+      }
+    },
+    "95": {
+      "control": {
+        "fraction": 0.21536,
+        "isolated": 599,
+        "pixels": 129
+      },
+      "game": {
+        "fraction": 0.81065,
+        "isolated": 507,
+        "pixels": 411
+      },
+      "other": {
+        "fraction": 0.7886,
+        "isolated": 719,
+        "pixels": 567
+      }
+    },
+    "96": {
+      "control": {
+        "fraction": 0.3543,
+        "isolated": 604,
+        "pixels": 214
+      },
+      "game": {
+        "fraction": 0.79608,
+        "isolated": 510,
+        "pixels": 406
+      },
+      "other": {
+        "fraction": 0.78279,
+        "isolated": 732,
+        "pixels": 573
+      }
+    },
+    "97": {
+      "control": {
+        "fraction": 0.51078,
+        "isolated": 603,
+        "pixels": 308
+      },
+      "game": {
+        "fraction": 0.7929,
+        "isolated": 507,
+        "pixels": 402
+      },
+      "other": {
+        "fraction": 0.77045,
+        "isolated": 758,
+        "pixels": 584
+      }
+    },
+    "98": {
+      "control": {
+        "fraction": 0.68361,
+        "isolated": 610,
+        "pixels": 417
+      },
+      "game": {
+        "fraction": 0.78389,
+        "isolated": 509,
+        "pixels": 399
+      },
+      "other": {
+        "fraction": 0.76117,
+        "isolated": 783,
+        "pixels": 596
+      }
+    },
+    "99": {
+      "control": {
+        "fraction": 0.83444,
+        "isolated": 604,
+        "pixels": 504
+      },
+      "game": {
+        "fraction": 0.78218,
+        "isolated": 505,
+        "pixels": 395
+      },
+      "other": {
+        "fraction": 0.73859,
+        "isolated": 811,
+        "pixels": 599
+      }
+    },
+    "100": {
+      "control": {
+        "fraction": 0.84628,
+        "isolated": 605,
+        "pixels": 512
+      },
+      "game": {
+        "fraction": 0.76923,
+        "isolated": 507,
+        "pixels": 390
+      },
+      "other": {
+        "fraction": 0.73767,
+        "isolated": 831,
+        "pixels": 613
+      }
+    },
+    "101": {
+      "control": {
+        "fraction": 0.84959,
+        "isolated": 605,
+        "pixels": 514
+      },
+      "game": {
+        "fraction": 0.7604,
+        "isolated": 505,
+        "pixels": 384
+      },
+      "other": {
+        "fraction": 0.73286,
+        "isolated": 846,
+        "pixels": 620
+      }
+    },
+    "102": {
+      "control": {
+        "fraction": 0.84551,
+        "isolated": 602,
+        "pixels": 509
+      },
+      "game": {
+        "fraction": 0.74802,
+        "isolated": 504,
+        "pixels": 377
+      },
+      "other": {
+        "fraction": 0.7259,
+        "isolated": 861,
+        "pixels": 625
+      }
+    },
+    "103": {
+      "control": {
+        "fraction": 0.85025,
+        "isolated": 601,
+        "pixels": 511
+      },
+      "game": {
+        "fraction": 0.74118,
+        "isolated": 510,
+        "pixels": 378
+      },
+      "other": {
+        "fraction": 0.72082,
+        "isolated": 874,
+        "pixels": 630
+      }
+    },
+    "104": {
+      "control": {
+        "fraction": 0.85399,
+        "isolated": 589,
+        "pixels": 503
+      },
+      "game": {
+        "fraction": 0.72745,
+        "isolated": 510,
+        "pixels": 371
+      },
+      "other": {
+        "fraction": 0.71932,
+        "isolated": 880,
+        "pixels": 633
+      }
+    },
+    "105": {
+      "control": {
+        "fraction": 0.85085,
+        "isolated": 590,
+        "pixels": 502
+      },
+      "game": {
+        "fraction": 0.72332,
+        "isolated": 506,
+        "pixels": 366
+      },
+      "other": {
+        "fraction": 0.72222,
+        "isolated": 882,
+        "pixels": 637
+      }
+    },
+    "106": {
+      "control": {
+        "fraction": 0.84906,
+        "isolated": 583,
+        "pixels": 495
+      },
+      "game": {
+        "fraction": 0.71146,
+        "isolated": 506,
+        "pixels": 360
+      },
+      "other": {
+        "fraction": 0.72241,
+        "isolated": 879,
+        "pixels": 635
+      }
+    },
+    "107": {
+      "control": {
+        "fraction": 0.84854,
+        "isolated": 581,
+        "pixels": 493
+      },
+      "game": {
+        "fraction": 0.70495,
+        "isolated": 505,
+        "pixels": 356
+      },
+      "other": {
+        "fraction": 0.72957,
+        "isolated": 869,
+        "pixels": 634
+      }
+    },
+    "108": {
+      "control": {
+        "fraction": 0.84722,
+        "isolated": 576,
+        "pixels": 488
+      },
+      "game": {
+        "fraction": 0.69444,
+        "isolated": 504,
+        "pixels": 350
+      },
+      "other": {
+        "fraction": 0.7314,
+        "isolated": 860,
+        "pixels": 629
+      }
+    },
+    "109": {
+      "control": {
+        "fraction": 0.84359,
+        "isolated": 569,
+        "pixels": 480
+      },
+      "game": {
+        "fraction": 0.69625,
+        "isolated": 507,
+        "pixels": 353
+      },
+      "other": {
+        "fraction": 0.7338,
+        "isolated": 849,
+        "pixels": 623
+      }
+    },
+    "110": {
+      "control": {
+        "fraction": 0.84973,
+        "isolated": 559,
+        "pixels": 475
+      },
+      "game": {
+        "fraction": 0.68898,
+        "isolated": 508,
+        "pixels": 350
+      },
+      "other": {
+        "fraction": 0.74458,
+        "isolated": 830,
+        "pixels": 618
+      }
+    },
+    "111": {
+      "control": {
+        "fraction": 0.84615,
+        "isolated": 559,
+        "pixels": 473
+      },
+      "game": {
+        "fraction": 0.68972,
+        "isolated": 506,
+        "pixels": 349
+      },
+      "other": {
+        "fraction": 0.75031,
+        "isolated": 805,
+        "pixels": 604
+      }
+    },
+    "112": {
+      "control": {
+        "fraction": 0.84601,
+        "isolated": 552,
+        "pixels": 467
+      },
+      "game": {
+        "fraction": 0.68327,
+        "isolated": 502,
+        "pixels": 343
+      },
+      "other": {
+        "fraction": 0.71338,
+        "isolated": 785,
+        "pixels": 560
+      }
+    },
+    "113": {
+      "control": {
+        "fraction": 0.84799,
+        "isolated": 546,
+        "pixels": 463
+      },
+      "game": {
+        "fraction": 0.68347,
+        "isolated": 496,
+        "pixels": 339
+      },
+      "other": {
+        "fraction": 0.65841,
+        "isolated": 767,
+        "pixels": 505
+      }
+    },
+    "114": {
+      "control": {
+        "fraction": 0.85213,
+        "isolated": 541,
+        "pixels": 461
+      },
+      "game": {
+        "fraction": 0.688,
+        "isolated": 500,
+        "pixels": 344
+      },
+      "other": {
+        "fraction": 0.61976,
+        "isolated": 739,
+        "pixels": 458
+      }
+    },
+    "115": {
+      "control": {
+        "fraction": 0.83799,
+        "isolated": 537,
+        "pixels": 450
+      },
+      "game": {
+        "fraction": 0.68839,
+        "isolated": 491,
+        "pixels": 338
+      },
+      "other": {
+        "fraction": 0.5983,
+        "isolated": 707,
+        "pixels": 423
+      }
+    },
+    "116": {
+      "control": {
+        "fraction": 0.83708,
+        "isolated": 534,
+        "pixels": 447
+      },
+      "game": {
+        "fraction": 0.69857,
+        "isolated": 491,
+        "pixels": 343
+      },
+      "other": {
+        "fraction": 0.57849,
+        "isolated": 688,
+        "pixels": 398
+      }
+    },
+    "117": {
+      "control": {
+        "fraction": 0.83743,
+        "isolated": 529,
+        "pixels": 443
+      },
+      "game": {
+        "fraction": 0.70612,
+        "isolated": 490,
+        "pixels": 346
+      },
+      "other": {
+        "fraction": 0.56336,
+        "isolated": 655,
+        "pixels": 369
+      }
+    },
+    "118": {
+      "control": {
+        "fraction": 0.83525,
+        "isolated": 522,
+        "pixels": 436
+      },
+      "game": {
+        "fraction": 0.70954,
+        "isolated": 482,
+        "pixels": 342
+      },
+      "other": {
+        "fraction": 0.57098,
+        "isolated": 634,
+        "pixels": 362
+      }
+    },
+    "119": {
+      "control": {
+        "fraction": 0.83301,
+        "isolated": 515,
+        "pixels": 429
+      },
+      "game": {
+        "fraction": 0.71488,
+        "isolated": 477,
+        "pixels": 341
+      },
+      "other": {
+        "fraction": 0.57426,
+        "isolated": 606,
+        "pixels": 348
+      }
+    },
+    "120": {
+      "control": {
+        "fraction": 0.83137,
+        "isolated": 510,
+        "pixels": 424
+      },
+      "game": {
+        "fraction": 0.72117,
+        "isolated": 477,
+        "pixels": 344
+      },
+      "other": {
+        "fraction": 0.59386,
+        "isolated": 586,
+        "pixels": 348
+      }
+    },
+    "121": {
+      "control": {
+        "fraction": 0.83037,
+        "isolated": 507,
+        "pixels": 421
+      },
+      "game": {
+        "fraction": 0.72881,
+        "isolated": 472,
+        "pixels": 344
+      },
+      "other": {
+        "fraction": 0.63167,
+        "isolated": 562,
+        "pixels": 355
+      }
+    },
+    "122": {
+      "control": {
+        "fraction": 0.75348,
+        "isolated": 503,
+        "pixels": 379
+      },
+      "game": {
+        "fraction": 0.74098,
+        "isolated": 471,
+        "pixels": 349
+      },
+      "other": {
+        "fraction": 0.67459,
+        "isolated": 547,
+        "pixels": 369
+      }
+    },
+    "123": {
+      "control": {
+        "fraction": 0.65,
+        "isolated": 500,
+        "pixels": 325
+      },
+      "game": {
+        "fraction": 0.74153,
+        "isolated": 472,
+        "pixels": 350
+      },
+      "other": {
+        "fraction": 0.69981,
+        "isolated": 533,
+        "pixels": 373
+      }
+    },
+    "124": {
+      "control": {
+        "fraction": 0.54747,
+        "isolated": 495,
+        "pixels": 271
+      },
+      "game": {
+        "fraction": 0.74737,
+        "isolated": 475,
+        "pixels": 355
+      },
+      "other": {
+        "fraction": 0.72447,
+        "isolated": 519,
+        "pixels": 376
+      }
+    },
+    "125": {
+      "control": {
+        "fraction": 0.4404,
+        "isolated": 495,
+        "pixels": 218
+      },
+      "game": {
+        "fraction": 0.75472,
+        "isolated": 477,
+        "pixels": 360
+      },
+      "other": {
+        "fraction": 0.74303,
+        "isolated": 502,
+        "pixels": 373
+      }
+    },
+    "126": {
+      "control": {
+        "fraction": 0.35497,
+        "isolated": 493,
+        "pixels": 175
+      },
+      "game": {
+        "fraction": 0.75847,
+        "isolated": 472,
+        "pixels": 358
+      },
+      "other": {
+        "fraction": 0.7525,
+        "isolated": 501,
+        "pixels": 377
+      }
+    },
+    "127": {
+      "control": {
+        "fraction": 0.28862,
+        "isolated": 492,
+        "pixels": 142
+      },
+      "game": {
+        "fraction": 0.7707,
+        "isolated": 471,
+        "pixels": 363
+      },
+      "other": {
+        "fraction": 0.76939,
+        "isolated": 490,
+        "pixels": 377
+      }
+    },
+    "128": {
+      "control": {
+        "fraction": 0.21992,
+        "isolated": 482,
+        "pixels": 106
+      },
+      "game": {
+        "fraction": 0.76759,
+        "isolated": 469,
+        "pixels": 360
+      },
+      "other": {
+        "fraction": 0.77664,
+        "isolated": 488,
+        "pixels": 379
+      }
+    },
+    "129": {
+      "control": {
+        "fraction": 0.17284,
+        "isolated": 486,
+        "pixels": 84
+      },
+      "game": {
+        "fraction": 0.76221,
+        "isolated": 471,
+        "pixels": 359
+      },
+      "other": {
+        "fraction": 0.77686,
+        "isolated": 484,
+        "pixels": 376
+      }
+    },
+    "130": {
+      "control": {
+        "fraction": 0.11728,
+        "isolated": 486,
+        "pixels": 57
+      },
+      "game": {
+        "fraction": 0.76907,
+        "isolated": 472,
+        "pixels": 363
+      },
+      "other": {
+        "fraction": 0.77593,
+        "isolated": 482,
+        "pixels": 374
+      }
+    },
+    "131": {
+      "control": {
+        "fraction": 0.07039,
+        "isolated": 483,
+        "pixels": 34
+      },
+      "game": {
+        "fraction": 0.78647,
+        "isolated": 473,
+        "pixels": 372
+      },
+      "other": {
+        "fraction": 0.7817,
+        "isolated": 481,
+        "pixels": 376
+      }
+    },
+    "132": {
+      "control": {
+        "fraction": 0.03711,
+        "isolated": 485,
+        "pixels": 18
+      },
+      "game": {
+        "fraction": 0.76793,
+        "isolated": 474,
+        "pixels": 364
+      },
+      "other": {
+        "fraction": 0.78616,
+        "isolated": 477,
+        "pixels": 375
+      }
+    },
+    "133": {
+      "control": {
+        "fraction": 0.01443,
+        "isolated": 485,
+        "pixels": 7
+      },
+      "game": {
+        "fraction": 0.79237,
+        "isolated": 472,
+        "pixels": 374
+      },
+      "other": {
+        "fraction": 0.78794,
+        "isolated": 481,
+        "pixels": 379
+      }
+    },
+    "134": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 482,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.78013,
+        "isolated": 473,
+        "pixels": 369
+      },
+      "other": {
+        "fraction": 0.77433,
+        "isolated": 483,
+        "pixels": 374
+      }
+    },
+    "135": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 486,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.78316,
+        "isolated": 475,
+        "pixels": 372
+      },
+      "other": {
+        "fraction": 0.77526,
+        "isolated": 485,
+        "pixels": 376
+      }
+    },
+    "136": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 491,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.79747,
+        "isolated": 474,
+        "pixels": 378
+      },
+      "other": {
+        "fraction": 0.78054,
+        "isolated": 483,
+        "pixels": 377
+      }
+    },
+    "137": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 489,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.78151,
+        "isolated": 476,
+        "pixels": 372
+      },
+      "other": {
+        "fraction": 0.79245,
+        "isolated": 477,
+        "pixels": 378
+      }
+    },
+    "138": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 491,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.79202,
+        "isolated": 476,
+        "pixels": 377
+      },
+      "other": {
+        "fraction": 0.77207,
+        "isolated": 487,
+        "pixels": 376
+      }
+    },
+    "139": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 491,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.79541,
+        "isolated": 479,
+        "pixels": 381
+      },
+      "other": {
+        "fraction": 0.79545,
+        "isolated": 484,
+        "pixels": 385
+      }
+    },
+    "140": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 496,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80331,
+        "isolated": 483,
+        "pixels": 388
+      },
+      "other": {
+        "fraction": 0.78484,
+        "isolated": 488,
+        "pixels": 383
+      }
+    },
+    "141": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 495,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.8029,
+        "isolated": 482,
+        "pixels": 387
+      },
+      "other": {
+        "fraction": 0.79959,
+        "isolated": 484,
+        "pixels": 387
+      }
+    },
+    "142": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 503,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80785,
+        "isolated": 484,
+        "pixels": 391
+      },
+      "other": {
+        "fraction": 0.81466,
+        "isolated": 491,
+        "pixels": 400
+      }
+    },
+    "143": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 498,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80864,
+        "isolated": 486,
+        "pixels": 393
+      },
+      "other": {
+        "fraction": 0.80488,
+        "isolated": 492,
+        "pixels": 396
+      }
+    },
+    "144": {
+      "control": {
+        "fraction": 0.0,
+        "isolated": 506,
+        "pixels": 0
+      },
+      "game": {
+        "fraction": 0.80952,
+        "isolated": 483,
+        "pixels": 391
+      },
+      "other": {
+        "fraction": 0.82136,
+        "isolated": 487,
+        "pixels": 400
+      }
+    }
+  },
+  "resolution": [
+    1920,
+    1080
+  ],
+  "views": {
+    "control": [
+      [
+        0,
+        -2.97,
+        1.56
+      ],
+      [
+        0,
+        -0.055,
+        1.18
+      ],
+      18
+    ],
+    "game": [
+      [
+        1.57,
+        -2.52,
+        1.56
+      ],
+      [
+        0,
+        -0.055,
+        1.18
+      ],
+      18
+    ],
+    "other": [
+      [
+        -1.57,
+        -2.52,
+        1.56
+      ],
+      [
+        0,
+        -0.055,
+        1.18
+      ],
+      18
+    ]
+  }
+}

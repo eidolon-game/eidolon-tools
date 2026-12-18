@@ -1,0 +1,497 @@
+{
+  "blender": "4.3.2",
+  "frames": [
+    {
+      "file": "036.png",
+      "frame": 36,
+      "lighting": 0.08961827939636186,
+      "view": "detail"
+    },
+    {
+      "file": "037.png",
+      "frame": 37,
+      "lighting": 0.12062093865360457,
+      "view": "detail"
+    },
+    {
+      "file": "038.png",
+      "frame": 38,
+      "lighting": 0.15551654046215668,
+      "view": "detail"
+    },
+    {
+      "file": "039.png",
+      "frame": 39,
+      "lighting": 0.19394700872616855,
+      "view": "detail"
+    },
+    {
+      "file": "040.png",
+      "frame": 40,
+      "lighting": 0.2355179948365188,
+      "view": "detail"
+    },
+    {
+      "file": "041.png",
+      "frame": 41,
+      "lighting": 0.27980292422118275,
+      "view": "detail"
+    },
+    {
+      "file": "042.png",
+      "frame": 42,
+      "lighting": 0.32634737357758986,
+      "view": "detail"
+    },
+    {
+      "file": "043.png",
+      "frame": 43,
+      "lighting": 0.37467373387063974,
+      "view": "detail"
+    },
+    {
+      "file": "044.png",
+      "frame": 44,
+      "lighting": 0.42428611124771165,
+      "view": "detail"
+    },
+    {
+      "file": "045.png",
+      "frame": 45,
+      "lighting": 0.4746754155806435,
+      "view": "detail"
+    },
+    {
+      "file": "046.png",
+      "frame": 46,
+      "lighting": 0.5253245844193564,
+      "view": "detail"
+    },
+    {
+      "file": "047.png",
+      "frame": 47,
+      "lighting": 0.5757138887522883,
+      "view": "detail"
+    },
+    {
+      "file": "048.png",
+      "frame": 48,
+      "lighting": 0.6253262661293602,
+      "view": "detail"
+    },
+    {
+      "file": "049.png",
+      "frame": 49,
+      "lighting": 0.6736526264224101,
+      "view": "detail"
+    },
+    {
+      "file": "050.png",
+      "frame": 50,
+      "lighting": 0.7201970757788172,
+      "view": "detail"
+    },
+    {
+      "file": "051.png",
+      "frame": 51,
+      "lighting": 0.7644820051634813,
+      "view": "detail"
+    },
+    {
+      "file": "052.png",
+      "frame": 52,
+      "lighting": 0.8060529912738312,
+      "view": "detail"
+    },
+    {
+      "file": "053.png",
+      "frame": 53,
+      "lighting": 0.8444834595378432,
+      "view": "detail"
+    },
+    {
+      "file": "054.png",
+      "frame": 54,
+      "lighting": 0.8793790613463954,
+      "view": "detail"
+    },
+    {
+      "file": "055.png",
+      "frame": 55,
+      "lighting": 0.9103817206036382,
+      "view": "detail"
+    },
+    {
+      "file": "056.png",
+      "frame": 56,
+      "lighting": 0.937173308072291,
+      "view": "detail"
+    },
+    {
+      "file": "057.png",
+      "frame": 57,
+      "lighting": 0.9594789058101153,
+      "view": "detail"
+    },
+    {
+      "file": "058.png",
+      "frame": 58,
+      "lighting": 0.9770696282000244,
+      "view": "detail"
+    },
+    {
+      "file": "059.png",
+      "frame": 59,
+      "lighting": 0.9897649706262472,
+      "view": "detail"
+    },
+    {
+      "file": "060.png",
+      "frame": 60,
+      "lighting": 0.9974346616959475,
+      "view": "detail"
+    },
+    {
+      "file": "061.png",
+      "frame": 61,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "062.png",
+      "frame": 62,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "063.png",
+      "frame": 63,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "064.png",
+      "frame": 64,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "065.png",
+      "frame": 65,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "066.png",
+      "frame": 66,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "067.png",
+      "frame": 67,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "068.png",
+      "frame": 68,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "069.png",
+      "frame": 69,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "070.png",
+      "frame": 70,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "071.png",
+      "frame": 71,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "072.png",
+      "frame": 72,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "073.png",
+      "frame": 73,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "074.png",
+      "frame": 74,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "075.png",
+      "frame": 75,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "076.png",
+      "frame": 76,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "077.png",
+      "frame": 77,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "078.png",
+      "frame": 78,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "079.png",
+      "frame": 79,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "080.png",
+      "frame": 80,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "081.png",
+      "frame": 81,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "082.png",
+      "frame": 82,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "083.png",
+      "frame": 83,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "084.png",
+      "frame": 84,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "085.png",
+      "frame": 85,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "086.png",
+      "frame": 86,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "087.png",
+      "frame": 87,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "088.png",
+      "frame": 88,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "089.png",
+      "frame": 89,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "090.png",
+      "frame": 90,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "091.png",
+      "frame": 91,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "092.png",
+      "frame": 92,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "093.png",
+      "frame": 93,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "094.png",
+      "frame": 94,
+      "lighting": 1.0,
+      "view": "detail"
+    },
+    {
+      "file": "095.png",
+      "frame": 95,
+      "lighting": 1.0,
+      "view": "detail"
+    }
+  ],
+  "lights": [
+    [
+      "Soft key",
+      [
+        -1.25,
+        -2.3,
+        3.8
+      ],
+      [
+        1,
+        0.91,
+        0.81
+      ],
+      2.6,
+      [
+        295,
+        22
+      ]
+    ],
+    [
+      "Grazing",
+      [
+        -2.01,
+        0.26,
+        2.37
+      ],
+      [
+        1,
+        0.64,
+        0.4
+      ],
+      0.7,
+      [
+        0,
+        260
+      ]
+    ],
+    [
+      "Return",
+      [
+        1.13,
+        -1.62,
+        2.65
+      ],
+      [
+        0.64,
+        0.79,
+        1
+      ],
+      2.4,
+      [
+        72,
+        95
+      ]
+    ],
+    [
+      "Rim",
+      [
+        1.32,
+        1.71,
+        2.95
+      ],
+      [
+        0.58,
+        0.8,
+        1
+      ],
+      1.2,
+      [
+        172,
+        197
+      ]
+    ]
+  ],
+  "samples": 10,
+  "sha256": "a2224d2a236a670d53dd4da72f54414396353c42f35289f3f46d8feb4c0ae149",
+  "unreal": "NOT_RUN",
+  "views": {
+    "detail": [
+      [
+        0,
+        -2.97,
+        1.56
+      ],
+      [
+        0,
+        -0.33,
+        1.94
+      ],
+      42
+    ],
+    "front": [
+      [
+        0,
+        -2.97,
+        1.56
+      ],
+      [
+        0,
+        -0.055,
+        1.18
+      ],
+      18
+    ],
+    "game": [
+      [
+        1.57,
+        -2.52,
+        1.56
+      ],
+      [
+        0,
+        -0.055,
+        1.18
+      ],
+      18
+    ],
+    "other": [
+      [
+        -1.57,
+        -2.52,
+        1.56
+      ],
+      [
+        0,
+        -0.055,
+        1.18
+      ],
+      18
+    ]
+  },
+  "width": 704
+}

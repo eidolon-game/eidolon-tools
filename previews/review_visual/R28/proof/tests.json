@@ -1,0 +1,23 @@
+{
+  "arc_min": 189,
+  "arc_min_fraction": 0.32474,
+  "delta": {
+    "first": 44,
+    "keys": 44,
+    "largest_step_degrees": 3.0933420637458973,
+    "last": 87,
+    "peak_degrees": 37.00000068154359
+  },
+  "front_zero_full_cycle": 41,
+  "rejections": [
+    "outside",
+    "frames",
+    "angle",
+    "axis",
+    "visibility",
+    "visibility",
+    "arc",
+    "hinge",
+    "distal"
+  ]
+}

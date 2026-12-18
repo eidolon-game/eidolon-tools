@@ -1,0 +1,14 @@
+{
+    "blender": "4.3.2",
+    "bones": 12,
+    "fps": 24,
+    "material_slots": 6,
+    "max_mm": 0.001853,
+    "max_uv": 0.0,
+    "samples": 145,
+    "sidecar_images": 9,
+    "triangles": 122180,
+    "unreal": "NOT_RUN",
+    "vertices": 67964,
+    "worst_frame": 71
+}

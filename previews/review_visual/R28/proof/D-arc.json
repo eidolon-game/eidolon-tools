@@ -1,0 +1,1883 @@
+{
+  "below100": 0,
+  "minimum_by_angle": {
+    "-30": 440,
+    "-27": 445,
+    "-24": 447,
+    "-21": 455,
+    "-18": 458,
+    "-15": 461,
+    "-12": 468,
+    "-9": 467,
+    "-6": 479,
+    "-3": 475,
+    "0": 344,
+    "3": 203,
+    "6": 189,
+    "9": 279,
+    "12": 425,
+    "15": 481,
+    "18": 480,
+    "21": 477,
+    "24": 478,
+    "27": 480,
+    "30": 471
+  },
+  "resolution": [
+    1920,
+    1080
+  ],
+  "rows": [
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86502,
+      "frame": 60,
+      "isolated": 526,
+      "pixels": 455
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8622,
+      "frame": 60,
+      "isolated": 537,
+      "pixels": 463
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86667,
+      "frame": 60,
+      "isolated": 540,
+      "pixels": 468
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86101,
+      "frame": 60,
+      "isolated": 554,
+      "pixels": 477
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85971,
+      "frame": 60,
+      "isolated": 556,
+      "pixels": 478
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85062,
+      "frame": 60,
+      "isolated": 569,
+      "pixels": 484
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85095,
+      "frame": 60,
+      "isolated": 577,
+      "pixels": 491
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85345,
+      "frame": 60,
+      "isolated": 580,
+      "pixels": 495
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84957,
+      "frame": 60,
+      "isolated": 585,
+      "pixels": 497
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84007,
+      "frame": 60,
+      "isolated": 594,
+      "pixels": 499
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.74155,
+      "frame": 60,
+      "isolated": 592,
+      "pixels": 439
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.74419,
+      "frame": 60,
+      "isolated": 602,
+      "pixels": 448
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81095,
+      "frame": 60,
+      "isolated": 603,
+      "pixels": 489
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82867,
+      "frame": 60,
+      "isolated": 607,
+      "pixels": 503
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82623,
+      "frame": 60,
+      "isolated": 610,
+      "pixels": 504
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82488,
+      "frame": 60,
+      "isolated": 611,
+      "pixels": 504
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82895,
+      "frame": 60,
+      "isolated": 608,
+      "pixels": 504
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82566,
+      "frame": 60,
+      "isolated": 608,
+      "pixels": 502
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82226,
+      "frame": 60,
+      "isolated": 602,
+      "pixels": 495
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83082,
+      "frame": 60,
+      "isolated": 597,
+      "pixels": 496
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83221,
+      "frame": 60,
+      "isolated": 596,
+      "pixels": 496
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85507,
+      "frame": 61,
+      "isolated": 552,
+      "pixels": 472
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85409,
+      "frame": 61,
+      "isolated": 562,
+      "pixels": 480
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85147,
+      "frame": 61,
+      "isolated": 579,
+      "pixels": 493
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84864,
+      "frame": 61,
+      "isolated": 588,
+      "pixels": 499
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84245,
+      "frame": 61,
+      "isolated": 603,
+      "pixels": 508
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8336,
+      "frame": 61,
+      "isolated": 619,
+      "pixels": 516
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82306,
+      "frame": 61,
+      "isolated": 633,
+      "pixels": 521
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81481,
+      "frame": 61,
+      "isolated": 648,
+      "pixels": 528
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81024,
+      "frame": 61,
+      "isolated": 664,
+      "pixels": 538
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80867,
+      "frame": 61,
+      "isolated": 669,
+      "pixels": 541
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80236,
+      "frame": 61,
+      "isolated": 678,
+      "pixels": 544
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79624,
+      "frame": 61,
+      "isolated": 692,
+      "pixels": 551
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78684,
+      "frame": 61,
+      "isolated": 699,
+      "pixels": 550
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79286,
+      "frame": 61,
+      "isolated": 700,
+      "pixels": 555
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77451,
+      "frame": 61,
+      "isolated": 714,
+      "pixels": 553
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77949,
+      "frame": 61,
+      "isolated": 712,
+      "pixels": 555
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78322,
+      "frame": 61,
+      "isolated": 715,
+      "pixels": 560
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77528,
+      "frame": 61,
+      "isolated": 712,
+      "pixels": 552
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77496,
+      "frame": 61,
+      "isolated": 711,
+      "pixels": 551
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76836,
+      "frame": 61,
+      "isolated": 708,
+      "pixels": 544
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78063,
+      "frame": 61,
+      "isolated": 702,
+      "pixels": 548
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85814,
+      "frame": 62,
+      "isolated": 571,
+      "pixels": 490
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84823,
+      "frame": 62,
+      "isolated": 593,
+      "pixels": 503
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8377,
+      "frame": 62,
+      "isolated": 610,
+      "pixels": 511
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83043,
+      "frame": 62,
+      "isolated": 631,
+      "pixels": 524
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81818,
+      "frame": 62,
+      "isolated": 649,
+      "pixels": 531
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80448,
+      "frame": 62,
+      "isolated": 670,
+      "pixels": 539
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79827,
+      "frame": 62,
+      "isolated": 694,
+      "pixels": 554
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78462,
+      "frame": 62,
+      "isolated": 715,
+      "pixels": 561
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76996,
+      "frame": 62,
+      "isolated": 739,
+      "pixels": 569
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76486,
+      "frame": 62,
+      "isolated": 757,
+      "pixels": 579
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75809,
+      "frame": 62,
+      "isolated": 773,
+      "pixels": 586
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75064,
+      "frame": 62,
+      "isolated": 786,
+      "pixels": 590
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73973,
+      "frame": 62,
+      "isolated": 803,
+      "pixels": 594
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73807,
+      "frame": 62,
+      "isolated": 817,
+      "pixels": 603
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72539,
+      "frame": 62,
+      "isolated": 823,
+      "pixels": 597
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72269,
+      "frame": 62,
+      "isolated": 833,
+      "pixels": 602
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72356,
+      "frame": 62,
+      "isolated": 832,
+      "pixels": 602
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72282,
+      "frame": 62,
+      "isolated": 837,
+      "pixels": 605
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7211,
+      "frame": 62,
+      "isolated": 839,
+      "pixels": 605
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7136,
+      "frame": 62,
+      "isolated": 838,
+      "pixels": 598
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71584,
+      "frame": 62,
+      "isolated": 827,
+      "pixels": 592
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84317,
+      "frame": 63,
+      "isolated": 593,
+      "pixels": 500
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83633,
+      "frame": 63,
+      "isolated": 611,
+      "pixels": 511
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82344,
+      "frame": 63,
+      "isolated": 640,
+      "pixels": 527
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80631,
+      "frame": 63,
+      "isolated": 666,
+      "pixels": 537
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80145,
+      "frame": 63,
+      "isolated": 690,
+      "pixels": 553
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77716,
+      "frame": 63,
+      "isolated": 718,
+      "pixels": 558
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77285,
+      "frame": 63,
+      "isolated": 744,
+      "pixels": 575
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7555,
+      "frame": 63,
+      "isolated": 773,
+      "pixels": 584
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73973,
+      "frame": 63,
+      "isolated": 803,
+      "pixels": 594
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73012,
+      "frame": 63,
+      "isolated": 830,
+      "pixels": 606
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71948,
+      "frame": 63,
+      "isolated": 852,
+      "pixels": 613
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71266,
+      "frame": 63,
+      "isolated": 877,
+      "pixels": 625
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70391,
+      "frame": 63,
+      "isolated": 895,
+      "pixels": 630
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.69323,
+      "frame": 63,
+      "isolated": 916,
+      "pixels": 635
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.69048,
+      "frame": 63,
+      "isolated": 924,
+      "pixels": 638
+    },
+    {
+      "angle": 15,
+      "first": "Central rigid filament",
+      "fraction": 0.68264,
+      "frame": 63,
+      "isolated": 939,
+      "pixels": 641
+    },
+    {
+      "angle": 18,
+      "first": "Central rigid filament",
+      "fraction": 0.67793,
+      "frame": 63,
+      "isolated": 947,
+      "pixels": 642
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.67476,
+      "frame": 63,
+      "isolated": 947,
+      "pixels": 639
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.67087,
+      "frame": 63,
+      "isolated": 951,
+      "pixels": 638
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.67159,
+      "frame": 63,
+      "isolated": 947,
+      "pixels": 636
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.67559,
+      "frame": 63,
+      "isolated": 934,
+      "pixels": 631
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84228,
+      "frame": 64,
+      "isolated": 596,
+      "pixels": 502
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82637,
+      "frame": 64,
+      "isolated": 622,
+      "pixels": 514
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82181,
+      "frame": 64,
+      "isolated": 651,
+      "pixels": 535
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80088,
+      "frame": 64,
+      "isolated": 678,
+      "pixels": 543
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.782,
+      "frame": 64,
+      "isolated": 711,
+      "pixels": 556
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76613,
+      "frame": 64,
+      "isolated": 744,
+      "pixels": 570
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75291,
+      "frame": 64,
+      "isolated": 773,
+      "pixels": 582
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73918,
+      "frame": 64,
+      "isolated": 809,
+      "pixels": 598
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72328,
+      "frame": 64,
+      "isolated": 842,
+      "pixels": 609
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71231,
+      "frame": 64,
+      "isolated": 869,
+      "pixels": 619
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70078,
+      "frame": 64,
+      "isolated": 899,
+      "pixels": 630
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.6879,
+      "frame": 64,
+      "isolated": 926,
+      "pixels": 637
+    },
+    {
+      "angle": 6,
+      "first": "Central rigid filament",
+      "fraction": 0.67718,
+      "frame": 64,
+      "isolated": 951,
+      "pixels": 644
+    },
+    {
+      "angle": 9,
+      "first": "Central rigid filament",
+      "fraction": 0.6725,
+      "frame": 64,
+      "isolated": 971,
+      "pixels": 653
+    },
+    {
+      "angle": 12,
+      "first": "Central rigid filament",
+      "fraction": 0.66701,
+      "frame": 64,
+      "isolated": 985,
+      "pixels": 657
+    },
+    {
+      "angle": 15,
+      "first": "Central rigid filament",
+      "fraction": 0.66199,
+      "frame": 64,
+      "isolated": 997,
+      "pixels": 660
+    },
+    {
+      "angle": 18,
+      "first": "Central rigid filament",
+      "fraction": 0.65873,
+      "frame": 64,
+      "isolated": 1008,
+      "pixels": 664
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.64718,
+      "frame": 64,
+      "isolated": 1009,
+      "pixels": 653
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.64618,
+      "frame": 64,
+      "isolated": 1009,
+      "pixels": 652
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.65213,
+      "frame": 64,
+      "isolated": 1009,
+      "pixels": 658
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.65144,
+      "frame": 64,
+      "isolated": 1007,
+      "pixels": 656
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83389,
+      "frame": 65,
+      "isolated": 596,
+      "pixels": 497
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82748,
+      "frame": 65,
+      "isolated": 626,
+      "pixels": 518
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81011,
+      "frame": 65,
+      "isolated": 653,
+      "pixels": 529
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80029,
+      "frame": 65,
+      "isolated": 681,
+      "pixels": 545
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77871,
+      "frame": 65,
+      "isolated": 714,
+      "pixels": 556
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75766,
+      "frame": 65,
+      "isolated": 751,
+      "pixels": 569
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.74227,
+      "frame": 65,
+      "isolated": 776,
+      "pixels": 576
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7321,
+      "frame": 65,
+      "isolated": 810,
+      "pixels": 593
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71767,
+      "frame": 65,
+      "isolated": 843,
+      "pixels": 605
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70218,
+      "frame": 65,
+      "isolated": 873,
+      "pixels": 613
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.69316,
+      "frame": 65,
+      "isolated": 906,
+      "pixels": 628
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.68021,
+      "frame": 65,
+      "isolated": 935,
+      "pixels": 636
+    },
+    {
+      "angle": 6,
+      "first": "Central rigid filament",
+      "fraction": 0.67539,
+      "frame": 65,
+      "isolated": 955,
+      "pixels": 645
+    },
+    {
+      "angle": 9,
+      "first": "Central rigid filament",
+      "fraction": 0.66564,
+      "frame": 65,
+      "isolated": 978,
+      "pixels": 651
+    },
+    {
+      "angle": 12,
+      "first": "Central rigid filament",
+      "fraction": 0.66162,
+      "frame": 65,
+      "isolated": 990,
+      "pixels": 655
+    },
+    {
+      "angle": 15,
+      "first": "Central rigid filament",
+      "fraction": 0.65084,
+      "frame": 65,
+      "isolated": 1011,
+      "pixels": 658
+    },
+    {
+      "angle": 18,
+      "first": "Central rigid filament",
+      "fraction": 0.65294,
+      "frame": 65,
+      "isolated": 1020,
+      "pixels": 666
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.64809,
+      "frame": 65,
+      "isolated": 1023,
+      "pixels": 663
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.64809,
+      "frame": 65,
+      "isolated": 1023,
+      "pixels": 663
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.64545,
+      "frame": 65,
+      "isolated": 1021,
+      "pixels": 659
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.64032,
+      "frame": 65,
+      "isolated": 1012,
+      "pixels": 648
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84264,
+      "frame": 66,
+      "isolated": 591,
+      "pixels": 498
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82623,
+      "frame": 66,
+      "isolated": 610,
+      "pixels": 504
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81903,
+      "frame": 66,
+      "isolated": 641,
+      "pixels": 525
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79549,
+      "frame": 66,
+      "isolated": 665,
+      "pixels": 529
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78459,
+      "frame": 66,
+      "isolated": 701,
+      "pixels": 550
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76648,
+      "frame": 66,
+      "isolated": 728,
+      "pixels": 558
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75399,
+      "frame": 66,
+      "isolated": 752,
+      "pixels": 567
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73604,
+      "frame": 66,
+      "isolated": 788,
+      "pixels": 580
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72527,
+      "frame": 66,
+      "isolated": 819,
+      "pixels": 594
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71327,
+      "frame": 66,
+      "isolated": 844,
+      "pixels": 602
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70046,
+      "frame": 66,
+      "isolated": 878,
+      "pixels": 615
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.6929,
+      "frame": 66,
+      "isolated": 902,
+      "pixels": 625
+    },
+    {
+      "angle": 6,
+      "first": "Central rigid filament",
+      "fraction": 0.68723,
+      "frame": 66,
+      "isolated": 924,
+      "pixels": 635
+    },
+    {
+      "angle": 9,
+      "first": "Central rigid filament",
+      "fraction": 0.67271,
+      "frame": 66,
+      "isolated": 938,
+      "pixels": 631
+    },
+    {
+      "angle": 12,
+      "first": "Central rigid filament",
+      "fraction": 0.67539,
+      "frame": 66,
+      "isolated": 955,
+      "pixels": 645
+    },
+    {
+      "angle": 15,
+      "first": "Central rigid filament",
+      "fraction": 0.66082,
+      "frame": 66,
+      "isolated": 970,
+      "pixels": 641
+    },
+    {
+      "angle": 18,
+      "first": "Central rigid filament",
+      "fraction": 0.65231,
+      "frame": 66,
+      "isolated": 975,
+      "pixels": 636
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.65953,
+      "frame": 66,
+      "isolated": 981,
+      "pixels": 647
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.65538,
+      "frame": 66,
+      "isolated": 975,
+      "pixels": 639
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.65468,
+      "frame": 66,
+      "isolated": 973,
+      "pixels": 637
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.65186,
+      "frame": 66,
+      "isolated": 968,
+      "pixels": 631
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84183,
+      "frame": 67,
+      "isolated": 569,
+      "pixels": 479
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83193,
+      "frame": 67,
+      "isolated": 595,
+      "pixels": 495
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82055,
+      "frame": 67,
+      "isolated": 613,
+      "pixels": 503
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81034,
+      "frame": 67,
+      "isolated": 638,
+      "pixels": 517
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79491,
+      "frame": 67,
+      "isolated": 668,
+      "pixels": 531
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78035,
+      "frame": 67,
+      "isolated": 692,
+      "pixels": 540
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76891,
+      "frame": 67,
+      "isolated": 714,
+      "pixels": 549
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75908,
+      "frame": 67,
+      "isolated": 743,
+      "pixels": 564
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.74543,
+      "frame": 67,
+      "isolated": 766,
+      "pixels": 571
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73985,
+      "frame": 67,
+      "isolated": 788,
+      "pixels": 583
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7238,
+      "frame": 67,
+      "isolated": 811,
+      "pixels": 587
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71653,
+      "frame": 67,
+      "isolated": 829,
+      "pixels": 594
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70449,
+      "frame": 67,
+      "isolated": 846,
+      "pixels": 596
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70173,
+      "frame": 67,
+      "isolated": 865,
+      "pixels": 607
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.69213,
+      "frame": 67,
+      "isolated": 877,
+      "pixels": 607
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.6924,
+      "frame": 67,
+      "isolated": 881,
+      "pixels": 610
+    },
+    {
+      "angle": 18,
+      "first": "Central rigid filament",
+      "fraction": 0.68498,
+      "frame": 67,
+      "isolated": 892,
+      "pixels": 611
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.68197,
+      "frame": 67,
+      "isolated": 893,
+      "pixels": 609
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.67865,
+      "frame": 67,
+      "isolated": 890,
+      "pixels": 604
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.68427,
+      "frame": 67,
+      "isolated": 890,
+      "pixels": 609
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.67768,
+      "frame": 67,
+      "isolated": 878,
+      "pixels": 595
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84964,
+      "frame": 68,
+      "isolated": 552,
+      "pixels": 469
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84507,
+      "frame": 68,
+      "isolated": 568,
+      "pixels": 480
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8413,
+      "frame": 68,
+      "isolated": 586,
+      "pixels": 493
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82237,
+      "frame": 68,
+      "isolated": 608,
+      "pixels": 500
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8118,
+      "frame": 68,
+      "isolated": 627,
+      "pixels": 509
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80469,
+      "frame": 68,
+      "isolated": 640,
+      "pixels": 515
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.793,
+      "frame": 68,
+      "isolated": 657,
+      "pixels": 521
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78614,
+      "frame": 68,
+      "isolated": 678,
+      "pixels": 533
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7781,
+      "frame": 68,
+      "isolated": 694,
+      "pixels": 540
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76751,
+      "frame": 68,
+      "isolated": 714,
+      "pixels": 548
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75069,
+      "frame": 68,
+      "isolated": 726,
+      "pixels": 545
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75339,
+      "frame": 68,
+      "isolated": 738,
+      "pixels": 556
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72016,
+      "frame": 68,
+      "isolated": 754,
+      "pixels": 543
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70341,
+      "frame": 68,
+      "isolated": 762,
+      "pixels": 536
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72186,
+      "frame": 68,
+      "isolated": 773,
+      "pixels": 558
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73427,
+      "frame": 68,
+      "isolated": 779,
+      "pixels": 572
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72797,
+      "frame": 68,
+      "isolated": 783,
+      "pixels": 570
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72401,
+      "frame": 68,
+      "isolated": 779,
+      "pixels": 564
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72692,
+      "frame": 68,
+      "isolated": 780,
+      "pixels": 567
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72272,
+      "frame": 68,
+      "isolated": 779,
+      "pixels": 563
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72503,
+      "frame": 68,
+      "isolated": 771,
+      "pixels": 559
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85849,
+      "frame": 69,
+      "isolated": 530,
+      "pixels": 455
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85083,
+      "frame": 69,
+      "isolated": 543,
+      "pixels": 462
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85326,
+      "frame": 69,
+      "isolated": 552,
+      "pixels": 471
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85231,
+      "frame": 69,
+      "isolated": 562,
+      "pixels": 479
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83592,
+      "frame": 69,
+      "isolated": 579,
+      "pixels": 484
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83362,
+      "frame": 69,
+      "isolated": 589,
+      "pixels": 491
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82833,
+      "frame": 69,
+      "isolated": 600,
+      "pixels": 497
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81524,
+      "frame": 69,
+      "isolated": 617,
+      "pixels": 503
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81571,
+      "frame": 69,
+      "isolated": 624,
+      "pixels": 509
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81429,
+      "frame": 69,
+      "isolated": 630,
+      "pixels": 513
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79444,
+      "frame": 69,
+      "isolated": 647,
+      "pixels": 514
+    },
+    {
+      "angle": 3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.61883,
+      "frame": 69,
+      "isolated": 648,
+      "pixels": 401
+    },
+    {
+      "angle": 6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.51372,
+      "frame": 69,
+      "isolated": 656,
+      "pixels": 337
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook tip 3",
+      "fraction": 0.54148,
+      "frame": 69,
+      "isolated": 663,
+      "pixels": 359
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.64006,
+      "frame": 69,
+      "isolated": 664,
+      "pixels": 425
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78209,
+      "frame": 69,
+      "isolated": 670,
+      "pixels": 524
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77612,
+      "frame": 69,
+      "isolated": 670,
+      "pixels": 520
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77381,
+      "frame": 69,
+      "isolated": 672,
+      "pixels": 520
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77679,
+      "frame": 69,
+      "isolated": 672,
+      "pixels": 522
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77879,
+      "frame": 69,
+      "isolated": 660,
+      "pixels": 514
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77964,
+      "frame": 69,
+      "isolated": 658,
+      "pixels": 513
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86444,
+      "frame": 70,
+      "isolated": 509,
+      "pixels": 440
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8624,
+      "frame": 70,
+      "isolated": 516,
+      "pixels": 445
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86293,
+      "frame": 70,
+      "isolated": 518,
+      "pixels": 447
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85849,
+      "frame": 70,
+      "isolated": 530,
+      "pixels": 455
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84972,
+      "frame": 70,
+      "isolated": 539,
+      "pixels": 458
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84743,
+      "frame": 70,
+      "isolated": 544,
+      "pixels": 461
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85246,
+      "frame": 70,
+      "isolated": 549,
+      "pixels": 468
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83542,
+      "frame": 70,
+      "isolated": 559,
+      "pixels": 467
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85536,
+      "frame": 70,
+      "isolated": 560,
+      "pixels": 479
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82753,
+      "frame": 70,
+      "isolated": 574,
+      "pixels": 475
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.6067,
+      "frame": 70,
+      "isolated": 567,
+      "pixels": 344
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook tip 3",
+      "fraction": 0.35304,
+      "frame": 70,
+      "isolated": 575,
+      "pixels": 203
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook tip 3",
+      "fraction": 0.32474,
+      "frame": 70,
+      "isolated": 582,
+      "pixels": 189
+    },
+    {
+      "angle": 9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.47938,
+      "frame": 70,
+      "isolated": 582,
+      "pixels": 279
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76207,
+      "frame": 70,
+      "isolated": 580,
+      "pixels": 442
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82646,
+      "frame": 70,
+      "isolated": 582,
+      "pixels": 481
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82759,
+      "frame": 70,
+      "isolated": 580,
+      "pixels": 480
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82383,
+      "frame": 70,
+      "isolated": 579,
+      "pixels": 477
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82842,
+      "frame": 70,
+      "isolated": 577,
+      "pixels": 478
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82616,
+      "frame": 70,
+      "isolated": 581,
+      "pixels": 480
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82199,
+      "frame": 70,
+      "isolated": 573,
+      "pixels": 471
+    }
+  ],
+  "samples": 231,
+  "sha256": "8af56d47a8f41a92d46ea12cca4cf5e9a2339179c546656a65e63b0ed11e0610",
+  "zero": 0
+}

@@ -1,0 +1,1883 @@
+{
+  "below100": 37,
+  "minimum_by_angle": {
+    "-30": 440,
+    "-27": 445,
+    "-24": 447,
+    "-21": 446,
+    "-18": 397,
+    "-15": 331,
+    "-12": 267,
+    "-9": 197,
+    "-6": 112,
+    "-3": 22,
+    "0": 0,
+    "3": 0,
+    "6": 0,
+    "9": 0,
+    "12": 0,
+    "15": 65,
+    "18": 205,
+    "21": 305,
+    "24": 390,
+    "27": 471,
+    "30": 471
+  },
+  "resolution": [
+    1920,
+    1080
+  ],
+  "rows": [
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86502,
+      "frame": 60,
+      "isolated": 526,
+      "pixels": 455
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8622,
+      "frame": 60,
+      "isolated": 537,
+      "pixels": 463
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86667,
+      "frame": 60,
+      "isolated": 540,
+      "pixels": 468
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86101,
+      "frame": 60,
+      "isolated": 554,
+      "pixels": 477
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82014,
+      "frame": 60,
+      "isolated": 556,
+      "pixels": 456
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.66608,
+      "frame": 60,
+      "isolated": 569,
+      "pixels": 379
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.51127,
+      "frame": 60,
+      "isolated": 577,
+      "pixels": 295
+    },
+    {
+      "angle": -9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.35517,
+      "frame": 60,
+      "isolated": 580,
+      "pixels": 206
+    },
+    {
+      "angle": -6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.19145,
+      "frame": 60,
+      "isolated": 585,
+      "pixels": 112
+    },
+    {
+      "angle": -3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.03704,
+      "frame": 60,
+      "isolated": 594,
+      "pixels": 22
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 60,
+      "isolated": 592,
+      "pixels": 0
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 60,
+      "isolated": 602,
+      "pixels": 0
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.09453,
+      "frame": 60,
+      "isolated": 603,
+      "pixels": 57
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.26689,
+      "frame": 60,
+      "isolated": 607,
+      "pixels": 162
+    },
+    {
+      "angle": 12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.44262,
+      "frame": 60,
+      "isolated": 610,
+      "pixels": 270
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.61866,
+      "frame": 60,
+      "isolated": 611,
+      "pixels": 378
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78947,
+      "frame": 60,
+      "isolated": 608,
+      "pixels": 480
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82566,
+      "frame": 60,
+      "isolated": 608,
+      "pixels": 502
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82226,
+      "frame": 60,
+      "isolated": 602,
+      "pixels": 495
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83082,
+      "frame": 60,
+      "isolated": 597,
+      "pixels": 496
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83221,
+      "frame": 60,
+      "isolated": 596,
+      "pixels": 496
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85507,
+      "frame": 61,
+      "isolated": 552,
+      "pixels": 472
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85409,
+      "frame": 61,
+      "isolated": 562,
+      "pixels": 480
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85147,
+      "frame": 61,
+      "isolated": 579,
+      "pixels": 493
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84864,
+      "frame": 61,
+      "isolated": 588,
+      "pixels": 499
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84245,
+      "frame": 61,
+      "isolated": 603,
+      "pixels": 508
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8336,
+      "frame": 61,
+      "isolated": 619,
+      "pixels": 516
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75197,
+      "frame": 61,
+      "isolated": 633,
+      "pixels": 476
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.58951,
+      "frame": 61,
+      "isolated": 648,
+      "pixels": 382
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.42922,
+      "frame": 61,
+      "isolated": 664,
+      "pixels": 285
+    },
+    {
+      "angle": -3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.27055,
+      "frame": 61,
+      "isolated": 669,
+      "pixels": 181
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.09292,
+      "frame": 61,
+      "isolated": 678,
+      "pixels": 63
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 61,
+      "isolated": 692,
+      "pixels": 0
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 61,
+      "isolated": 699,
+      "pixels": 0
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.10857,
+      "frame": 61,
+      "isolated": 700,
+      "pixels": 76
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.27871,
+      "frame": 61,
+      "isolated": 714,
+      "pixels": 199
+    },
+    {
+      "angle": 15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.44803,
+      "frame": 61,
+      "isolated": 712,
+      "pixels": 319
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.63217,
+      "frame": 61,
+      "isolated": 715,
+      "pixels": 452
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77528,
+      "frame": 61,
+      "isolated": 712,
+      "pixels": 552
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77496,
+      "frame": 61,
+      "isolated": 711,
+      "pixels": 551
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76836,
+      "frame": 61,
+      "isolated": 708,
+      "pixels": 544
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78063,
+      "frame": 61,
+      "isolated": 702,
+      "pixels": 548
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85814,
+      "frame": 62,
+      "isolated": 571,
+      "pixels": 490
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84823,
+      "frame": 62,
+      "isolated": 593,
+      "pixels": 503
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8377,
+      "frame": 62,
+      "isolated": 610,
+      "pixels": 511
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83043,
+      "frame": 62,
+      "isolated": 631,
+      "pixels": 524
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81818,
+      "frame": 62,
+      "isolated": 649,
+      "pixels": 531
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80448,
+      "frame": 62,
+      "isolated": 670,
+      "pixels": 539
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79827,
+      "frame": 62,
+      "isolated": 694,
+      "pixels": 554
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75105,
+      "frame": 62,
+      "isolated": 715,
+      "pixels": 537
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.58999,
+      "frame": 62,
+      "isolated": 739,
+      "pixels": 436
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.44386,
+      "frame": 62,
+      "isolated": 757,
+      "pixels": 336
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.29495,
+      "frame": 62,
+      "isolated": 773,
+      "pixels": 228
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.1374,
+      "frame": 62,
+      "isolated": 786,
+      "pixels": 108
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.00374,
+      "frame": 62,
+      "isolated": 803,
+      "pixels": 3
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 62,
+      "isolated": 817,
+      "pixels": 0
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.12394,
+      "frame": 62,
+      "isolated": 823,
+      "pixels": 102
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook tip 3",
+      "fraction": 0.29292,
+      "frame": 62,
+      "isolated": 833,
+      "pixels": 244
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.45673,
+      "frame": 62,
+      "isolated": 832,
+      "pixels": 380
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.64397,
+      "frame": 62,
+      "isolated": 837,
+      "pixels": 539
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7211,
+      "frame": 62,
+      "isolated": 839,
+      "pixels": 605
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7136,
+      "frame": 62,
+      "isolated": 838,
+      "pixels": 598
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.71584,
+      "frame": 62,
+      "isolated": 827,
+      "pixels": 592
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84317,
+      "frame": 63,
+      "isolated": 593,
+      "pixels": 500
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83633,
+      "frame": 63,
+      "isolated": 611,
+      "pixels": 511
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82344,
+      "frame": 63,
+      "isolated": 640,
+      "pixels": 527
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80631,
+      "frame": 63,
+      "isolated": 666,
+      "pixels": 537
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80145,
+      "frame": 63,
+      "isolated": 690,
+      "pixels": 553
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77716,
+      "frame": 63,
+      "isolated": 718,
+      "pixels": 558
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77285,
+      "frame": 63,
+      "isolated": 744,
+      "pixels": 575
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7555,
+      "frame": 63,
+      "isolated": 773,
+      "pixels": 584
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.68867,
+      "frame": 63,
+      "isolated": 803,
+      "pixels": 553
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.53133,
+      "frame": 63,
+      "isolated": 830,
+      "pixels": 441
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.39319,
+      "frame": 63,
+      "isolated": 852,
+      "pixels": 335
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.26568,
+      "frame": 63,
+      "isolated": 877,
+      "pixels": 233
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.1352,
+      "frame": 63,
+      "isolated": 895,
+      "pixels": 121
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.00109,
+      "frame": 63,
+      "isolated": 916,
+      "pixels": 1
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook tip 3",
+      "fraction": 0.00541,
+      "frame": 63,
+      "isolated": 924,
+      "pixels": 5
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook tip 3",
+      "fraction": 0.17359,
+      "frame": 63,
+      "isolated": 939,
+      "pixels": 163
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook tip 3",
+      "fraction": 0.31785,
+      "frame": 63,
+      "isolated": 947,
+      "pixels": 301
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.47624,
+      "frame": 63,
+      "isolated": 947,
+      "pixels": 451
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.65615,
+      "frame": 63,
+      "isolated": 951,
+      "pixels": 624
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.67159,
+      "frame": 63,
+      "isolated": 947,
+      "pixels": 636
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.67559,
+      "frame": 63,
+      "isolated": 934,
+      "pixels": 631
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84228,
+      "frame": 64,
+      "isolated": 596,
+      "pixels": 502
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82637,
+      "frame": 64,
+      "isolated": 622,
+      "pixels": 514
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82181,
+      "frame": 64,
+      "isolated": 651,
+      "pixels": 535
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80088,
+      "frame": 64,
+      "isolated": 678,
+      "pixels": 543
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.782,
+      "frame": 64,
+      "isolated": 711,
+      "pixels": 556
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76613,
+      "frame": 64,
+      "isolated": 744,
+      "pixels": 570
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75291,
+      "frame": 64,
+      "isolated": 773,
+      "pixels": 582
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73918,
+      "frame": 64,
+      "isolated": 809,
+      "pixels": 598
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.69596,
+      "frame": 64,
+      "isolated": 842,
+      "pixels": 586
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.55581,
+      "frame": 64,
+      "isolated": 869,
+      "pixels": 483
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.4238,
+      "frame": 64,
+      "isolated": 899,
+      "pixels": 381
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.3013,
+      "frame": 64,
+      "isolated": 926,
+      "pixels": 279
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.18927,
+      "frame": 64,
+      "isolated": 951,
+      "pixels": 180
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.04222,
+      "frame": 64,
+      "isolated": 971,
+      "pixels": 41
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook tip 3",
+      "fraction": 0.0,
+      "frame": 64,
+      "isolated": 985,
+      "pixels": 0
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook tip 3",
+      "fraction": 0.10331,
+      "frame": 64,
+      "isolated": 997,
+      "pixels": 103
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook tip 3",
+      "fraction": 0.24802,
+      "frame": 64,
+      "isolated": 1008,
+      "pixels": 250
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.37859,
+      "frame": 64,
+      "isolated": 1009,
+      "pixels": 382
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.53816,
+      "frame": 64,
+      "isolated": 1009,
+      "pixels": 543
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.65213,
+      "frame": 64,
+      "isolated": 1009,
+      "pixels": 658
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.65144,
+      "frame": 64,
+      "isolated": 1007,
+      "pixels": 656
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83389,
+      "frame": 65,
+      "isolated": 596,
+      "pixels": 497
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82748,
+      "frame": 65,
+      "isolated": 626,
+      "pixels": 518
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81011,
+      "frame": 65,
+      "isolated": 653,
+      "pixels": 529
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.80029,
+      "frame": 65,
+      "isolated": 681,
+      "pixels": 545
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77871,
+      "frame": 65,
+      "isolated": 714,
+      "pixels": 556
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75766,
+      "frame": 65,
+      "isolated": 751,
+      "pixels": 569
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.74227,
+      "frame": 65,
+      "isolated": 776,
+      "pixels": 576
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.7321,
+      "frame": 65,
+      "isolated": 810,
+      "pixels": 593
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.65006,
+      "frame": 65,
+      "isolated": 843,
+      "pixels": 548
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.51317,
+      "frame": 65,
+      "isolated": 873,
+      "pixels": 448
+    },
+    {
+      "angle": 0,
+      "first": "Filament vulnerability band",
+      "fraction": 0.39845,
+      "frame": 65,
+      "isolated": 906,
+      "pixels": 361
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.28556,
+      "frame": 65,
+      "isolated": 935,
+      "pixels": 267
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.17382,
+      "frame": 65,
+      "isolated": 955,
+      "pixels": 166
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0409,
+      "frame": 65,
+      "isolated": 978,
+      "pixels": 40
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 65,
+      "isolated": 990,
+      "pixels": 0
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook crook 3",
+      "fraction": 0.06429,
+      "frame": 65,
+      "isolated": 1011,
+      "pixels": 65
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook tip 3",
+      "fraction": 0.2098,
+      "frame": 65,
+      "isolated": 1020,
+      "pixels": 214
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.32942,
+      "frame": 65,
+      "isolated": 1023,
+      "pixels": 337
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.4565,
+      "frame": 65,
+      "isolated": 1023,
+      "pixels": 467
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.61802,
+      "frame": 65,
+      "isolated": 1021,
+      "pixels": 631
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.64032,
+      "frame": 65,
+      "isolated": 1012,
+      "pixels": 648
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84264,
+      "frame": 66,
+      "isolated": 591,
+      "pixels": 498
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82623,
+      "frame": 66,
+      "isolated": 610,
+      "pixels": 504
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81903,
+      "frame": 66,
+      "isolated": 641,
+      "pixels": 525
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79549,
+      "frame": 66,
+      "isolated": 665,
+      "pixels": 529
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78459,
+      "frame": 66,
+      "isolated": 701,
+      "pixels": 550
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.76648,
+      "frame": 66,
+      "isolated": 728,
+      "pixels": 558
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.75399,
+      "frame": 66,
+      "isolated": 752,
+      "pixels": 567
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.68782,
+      "frame": 66,
+      "isolated": 788,
+      "pixels": 542
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.5641,
+      "frame": 66,
+      "isolated": 819,
+      "pixels": 462
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.45379,
+      "frame": 66,
+      "isolated": 844,
+      "pixels": 383
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.3451,
+      "frame": 66,
+      "isolated": 878,
+      "pixels": 303
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.22838,
+      "frame": 66,
+      "isolated": 902,
+      "pixels": 206
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.11688,
+      "frame": 66,
+      "isolated": 924,
+      "pixels": 108
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0032,
+      "frame": 66,
+      "isolated": 938,
+      "pixels": 3
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 66,
+      "isolated": 955,
+      "pixels": 0
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook crook 3",
+      "fraction": 0.07113,
+      "frame": 66,
+      "isolated": 970,
+      "pixels": 69
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook crook 3",
+      "fraction": 0.21026,
+      "frame": 66,
+      "isolated": 975,
+      "pixels": 205
+    },
+    {
+      "angle": 21,
+      "first": "Upper hook crook 3",
+      "fraction": 0.32518,
+      "frame": 66,
+      "isolated": 981,
+      "pixels": 319
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.42872,
+      "frame": 66,
+      "isolated": 975,
+      "pixels": 418
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.57348,
+      "frame": 66,
+      "isolated": 973,
+      "pixels": 558
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.65186,
+      "frame": 66,
+      "isolated": 968,
+      "pixels": 631
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84183,
+      "frame": 67,
+      "isolated": 569,
+      "pixels": 479
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.83193,
+      "frame": 67,
+      "isolated": 595,
+      "pixels": 495
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82055,
+      "frame": 67,
+      "isolated": 613,
+      "pixels": 503
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81034,
+      "frame": 67,
+      "isolated": 638,
+      "pixels": 517
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79491,
+      "frame": 67,
+      "isolated": 668,
+      "pixels": 531
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.78035,
+      "frame": 67,
+      "isolated": 692,
+      "pixels": 540
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72129,
+      "frame": 67,
+      "isolated": 714,
+      "pixels": 515
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.59489,
+      "frame": 67,
+      "isolated": 743,
+      "pixels": 442
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.48303,
+      "frame": 67,
+      "isolated": 766,
+      "pixels": 370
+    },
+    {
+      "angle": -3,
+      "first": "Filament vulnerability band",
+      "fraction": 0.37817,
+      "frame": 67,
+      "isolated": 788,
+      "pixels": 298
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.2651,
+      "frame": 67,
+      "isolated": 811,
+      "pixels": 215
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.15199,
+      "frame": 67,
+      "isolated": 829,
+      "pixels": 126
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.02128,
+      "frame": 67,
+      "isolated": 846,
+      "pixels": 18
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 67,
+      "isolated": 865,
+      "pixels": 0
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.00114,
+      "frame": 67,
+      "isolated": 877,
+      "pixels": 1
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook crook 3",
+      "fraction": 0.12032,
+      "frame": 67,
+      "isolated": 881,
+      "pixels": 106
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook crook 3",
+      "fraction": 0.2343,
+      "frame": 67,
+      "isolated": 892,
+      "pixels": 209
+    },
+    {
+      "angle": 21,
+      "first": "Central rigid filament",
+      "fraction": 0.34155,
+      "frame": 67,
+      "isolated": 893,
+      "pixels": 305
+    },
+    {
+      "angle": 24,
+      "first": "Central rigid filament",
+      "fraction": 0.44382,
+      "frame": 67,
+      "isolated": 890,
+      "pixels": 395
+    },
+    {
+      "angle": 27,
+      "first": "Central rigid filament",
+      "fraction": 0.58202,
+      "frame": 67,
+      "isolated": 890,
+      "pixels": 518
+    },
+    {
+      "angle": 30,
+      "first": "Central rigid filament",
+      "fraction": 0.6754,
+      "frame": 67,
+      "isolated": 878,
+      "pixels": 593
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84964,
+      "frame": 68,
+      "isolated": 552,
+      "pixels": 469
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84507,
+      "frame": 68,
+      "isolated": 568,
+      "pixels": 480
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8413,
+      "frame": 68,
+      "isolated": 586,
+      "pixels": 493
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82237,
+      "frame": 68,
+      "isolated": 608,
+      "pixels": 500
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8118,
+      "frame": 68,
+      "isolated": 627,
+      "pixels": 509
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.74844,
+      "frame": 68,
+      "isolated": 640,
+      "pixels": 479
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.63166,
+      "frame": 68,
+      "isolated": 657,
+      "pixels": 415
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.51622,
+      "frame": 68,
+      "isolated": 678,
+      "pixels": 350
+    },
+    {
+      "angle": -6,
+      "first": "Filament vulnerability band",
+      "fraction": 0.4049,
+      "frame": 68,
+      "isolated": 694,
+      "pixels": 281
+    },
+    {
+      "angle": -3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.29412,
+      "frame": 68,
+      "isolated": 714,
+      "pixels": 210
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.17906,
+      "frame": 68,
+      "isolated": 726,
+      "pixels": 130
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0542,
+      "frame": 68,
+      "isolated": 738,
+      "pixels": 40
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 68,
+      "isolated": 754,
+      "pixels": 0
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 68,
+      "isolated": 762,
+      "pixels": 0
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.04787,
+      "frame": 68,
+      "isolated": 773,
+      "pixels": 37
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook crook 3",
+      "fraction": 0.16431,
+      "frame": 68,
+      "isolated": 779,
+      "pixels": 128
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook crook 3",
+      "fraction": 0.27969,
+      "frame": 68,
+      "isolated": 783,
+      "pixels": 219
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.39153,
+      "frame": 68,
+      "isolated": 779,
+      "pixels": 305
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.5,
+      "frame": 68,
+      "isolated": 780,
+      "pixels": 390
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.62901,
+      "frame": 68,
+      "isolated": 779,
+      "pixels": 490
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72374,
+      "frame": 68,
+      "isolated": 771,
+      "pixels": 558
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85849,
+      "frame": 69,
+      "isolated": 530,
+      "pixels": 455
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85083,
+      "frame": 69,
+      "isolated": 543,
+      "pixels": 462
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85326,
+      "frame": 69,
+      "isolated": 552,
+      "pixels": 471
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.85231,
+      "frame": 69,
+      "isolated": 562,
+      "pixels": 479
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.79275,
+      "frame": 69,
+      "isolated": 579,
+      "pixels": 459
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.67742,
+      "frame": 69,
+      "isolated": 589,
+      "pixels": 399
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.56167,
+      "frame": 69,
+      "isolated": 600,
+      "pixels": 337
+    },
+    {
+      "angle": -9,
+      "first": "Filament vulnerability band",
+      "fraction": 0.4376,
+      "frame": 69,
+      "isolated": 617,
+      "pixels": 270
+    },
+    {
+      "angle": -6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.32051,
+      "frame": 69,
+      "isolated": 624,
+      "pixels": 200
+    },
+    {
+      "angle": -3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.20635,
+      "frame": 69,
+      "isolated": 630,
+      "pixels": 130
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.07883,
+      "frame": 69,
+      "isolated": 647,
+      "pixels": 51
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 69,
+      "isolated": 648,
+      "pixels": 0
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 69,
+      "isolated": 656,
+      "pixels": 0
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.00452,
+      "frame": 69,
+      "isolated": 663,
+      "pixels": 3
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.09639,
+      "frame": 69,
+      "isolated": 664,
+      "pixels": 64
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook crook 3",
+      "fraction": 0.22836,
+      "frame": 69,
+      "isolated": 670,
+      "pixels": 153
+    },
+    {
+      "angle": 18,
+      "first": "Upper hook crook 3",
+      "fraction": 0.34776,
+      "frame": 69,
+      "isolated": 670,
+      "pixels": 233
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.47024,
+      "frame": 69,
+      "isolated": 672,
+      "pixels": 316
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.5878,
+      "frame": 69,
+      "isolated": 672,
+      "pixels": 395
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.72424,
+      "frame": 69,
+      "isolated": 660,
+      "pixels": 478
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.77964,
+      "frame": 69,
+      "isolated": 658,
+      "pixels": 513
+    },
+    {
+      "angle": -30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86444,
+      "frame": 70,
+      "isolated": 509,
+      "pixels": 440
+    },
+    {
+      "angle": -27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.8624,
+      "frame": 70,
+      "isolated": 516,
+      "pixels": 445
+    },
+    {
+      "angle": -24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.86293,
+      "frame": 70,
+      "isolated": 518,
+      "pixels": 447
+    },
+    {
+      "angle": -21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.84151,
+      "frame": 70,
+      "isolated": 530,
+      "pixels": 446
+    },
+    {
+      "angle": -18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.73655,
+      "frame": 70,
+      "isolated": 539,
+      "pixels": 397
+    },
+    {
+      "angle": -15,
+      "first": "Filament vulnerability band",
+      "fraction": 0.60846,
+      "frame": 70,
+      "isolated": 544,
+      "pixels": 331
+    },
+    {
+      "angle": -12,
+      "first": "Filament vulnerability band",
+      "fraction": 0.48634,
+      "frame": 70,
+      "isolated": 549,
+      "pixels": 267
+    },
+    {
+      "angle": -9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.35242,
+      "frame": 70,
+      "isolated": 559,
+      "pixels": 197
+    },
+    {
+      "angle": -6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.23571,
+      "frame": 70,
+      "isolated": 560,
+      "pixels": 132
+    },
+    {
+      "angle": -3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.10279,
+      "frame": 70,
+      "isolated": 574,
+      "pixels": 59
+    },
+    {
+      "angle": 0,
+      "first": "Upper hook crook 3",
+      "fraction": 0.00353,
+      "frame": 70,
+      "isolated": 567,
+      "pixels": 2
+    },
+    {
+      "angle": 3,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 70,
+      "isolated": 575,
+      "pixels": 0
+    },
+    {
+      "angle": 6,
+      "first": "Upper hook crook 3",
+      "fraction": 0.0,
+      "frame": 70,
+      "isolated": 582,
+      "pixels": 0
+    },
+    {
+      "angle": 9,
+      "first": "Upper hook crook 3",
+      "fraction": 0.03436,
+      "frame": 70,
+      "isolated": 582,
+      "pixels": 20
+    },
+    {
+      "angle": 12,
+      "first": "Upper hook crook 3",
+      "fraction": 0.17241,
+      "frame": 70,
+      "isolated": 580,
+      "pixels": 100
+    },
+    {
+      "angle": 15,
+      "first": "Upper hook crook 3",
+      "fraction": 0.30584,
+      "frame": 70,
+      "isolated": 582,
+      "pixels": 178
+    },
+    {
+      "angle": 18,
+      "first": "Filament vulnerability band",
+      "fraction": 0.43966,
+      "frame": 70,
+      "isolated": 580,
+      "pixels": 255
+    },
+    {
+      "angle": 21,
+      "first": "Filament vulnerability band",
+      "fraction": 0.56477,
+      "frame": 70,
+      "isolated": 579,
+      "pixels": 327
+    },
+    {
+      "angle": 24,
+      "first": "Filament vulnerability band",
+      "fraction": 0.70191,
+      "frame": 70,
+      "isolated": 577,
+      "pixels": 405
+    },
+    {
+      "angle": 27,
+      "first": "Filament vulnerability band",
+      "fraction": 0.81067,
+      "frame": 70,
+      "isolated": 581,
+      "pixels": 471
+    },
+    {
+      "angle": 30,
+      "first": "Filament vulnerability band",
+      "fraction": 0.82199,
+      "frame": 70,
+      "isolated": 573,
+      "pixels": 471
+    }
+  ],
+  "samples": 231,
+  "sha256": "a2224d2a236a670d53dd4da72f54414396353c42f35289f3f46d8feb4c0ae149",
+  "zero": 15
+}

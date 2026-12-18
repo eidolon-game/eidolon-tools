@@ -1,0 +1,2328 @@
+{
+  "distal_frames": 0,
+  "frames": [
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 0,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 1,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 2,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 3,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 4,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 5,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 110
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 6,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 110
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 7,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 93,
+        "collar": 108
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 8,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 108
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 9,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 106
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 10,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 106
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 11,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 104
+      },
+      "shaft_hinge": 104
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 12,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 13,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 14,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 15,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 16,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 102
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 17,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 18,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 19,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 20,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 21,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 22,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 23,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 24,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 25,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 26,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 27,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 28,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 29,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 30,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 31,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 32,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 33,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 34,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 35,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 36,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 37,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 38,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 39,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 40,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 41,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 42,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 43,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 44,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 45,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 46,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 47,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 100
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 48,
+      "proximal": {
+        "Collar base": 61,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 98
+      },
+      "shaft_hinge": 91
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 49,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 96
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 50,
+      "proximal": {
+        "Collar base": 61,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 98
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 51,
+      "proximal": {
+        "Collar base": 57,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 52,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 53,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 54,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 55,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 56,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 57,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 58,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 59,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 100
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 60,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 61,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 62,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 63,
+      "proximal": {
+        "Collar base": 55,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 64,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 65,
+      "proximal": {
+        "Collar base": 61,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 98
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 66,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 96
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 67,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 96
+      },
+      "shaft_hinge": 91
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 68,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 96
+      },
+      "shaft_hinge": 91
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 69,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 96
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 70,
+      "proximal": {
+        "Collar base": 61,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 98
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 71,
+      "proximal": {
+        "Collar base": 57,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 72,
+      "proximal": {
+        "Collar base": 55,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 73,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 74,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 75,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 76,
+      "proximal": {
+        "Collar base": 53,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 77,
+      "proximal": {
+        "Collar base": 57,
+        "Filament socket": 0,
+        "Raised annular mantle": 83,
+        "collar": 102
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 78,
+      "proximal": {
+        "Collar base": 61,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 100
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 79,
+      "proximal": {
+        "Collar base": 59,
+        "Filament socket": 0,
+        "Raised annular mantle": 85,
+        "collar": 96
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 80,
+      "proximal": {
+        "Collar base": 61,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 98
+      },
+      "shaft_hinge": 91
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 81,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 100
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 82,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 83,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 84,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 85,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 86,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 87,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 88,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 89,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 90,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 91,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 92,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 93,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 94,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 95,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 96,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 97,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 103
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 98,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 99,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 100,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 101,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 102,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 103,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 104,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 105,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 106,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 107,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 108,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 109,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 92
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 110,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 111,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 93
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 112,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 113,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 95
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 114,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 87,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 115,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 116,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 117,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 118,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 102
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 119,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 99
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 120,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 104
+      },
+      "shaft_hinge": 101
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 121,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 97
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 122,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 89,
+        "collar": 102
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 123,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 104
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 124,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 104
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 125,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 106
+      },
+      "shaft_hinge": 100
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 126,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 91,
+        "collar": 108
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 127,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 93,
+        "collar": 108
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 128,
+      "proximal": {
+        "Collar base": 58,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 110
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 129,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 110
+      },
+      "shaft_hinge": 96
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 130,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 131,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 132,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 133,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 134,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 135,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 136,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 137,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 138,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 139,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 140,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 114
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 141,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 142,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 143,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 98
+    },
+    {
+      "distal": {
+        "Collar base": 0,
+        "Filament socket": 0,
+        "Raised annular mantle": 0,
+        "collar": 0
+      },
+      "frame": 144,
+      "proximal": {
+        "Collar base": 56,
+        "Filament socket": 0,
+        "Raised annular mantle": 95,
+        "collar": 112
+      },
+      "shaft_hinge": 94
+    }
+  ],
+  "hinge_min_pairs": 91,
+  "proximal_frames": 145,
+  "sha256": "8af56d47a8f41a92d46ea12cca4cf5e9a2339179c546656a65e63b0ed11e0610"
+}

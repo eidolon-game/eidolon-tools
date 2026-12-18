@@ -1,0 +1,105 @@
+{
+  "sha256": {
+    "T_bone_BC.jpg": "e34074f1f165eb32f4e3df432c8ea7299bd6bebd5bbf317e9632643a9677aed1",
+    "T_bone_MR.png": "8ea29b0647ed8a0efbceae3fcb181d67c19b1dc590473c3ca30a9b797916660a",
+    "T_bone_N.png": "e91c82839b62e31c334fdec0d6695c1815cd3fc56aa1770f7a89c11e799fb285",
+    "T_chitin_BC.jpg": "2201f22fb137584812f3123cd0cd2a8fb9a63e1b7573bb29ab06768203189817",
+    "T_chitin_MR.png": "64461e0a5acde92e224334c7556b025f872b62d2bf0294b1eab920bdf5a540a6",
+    "T_chitin_N.png": "2486f5498fe8a18f520924a8fcaacbbf9df654ff0b4e7c96a8d2a6107f042753",
+    "T_hide_BC.jpg": "a34cf6cd3e9f01700b5ac17629c767d274d751cc1497e48c19fba907c5562961",
+    "T_hide_MR.png": "2a5925d2d244d624d6e0c65909f4fdce6d28ca123b3146133695fe2e436127af",
+    "T_hide_N.png": "69882e27885067e8802ba7faa769b8a9a4e5426015bef85b8473847cbd378894"
+  },
+  "slots": {
+    "Bruised collar fascia": {
+      "BC": "T_hide_BC.jpg",
+      "MR": "T_hide_MR.png",
+      "N": "T_hide_N.png",
+      "base_color_factor": [
+        0.16500000655651093,
+        0.0430000014603138,
+        0.03400000184774399,
+        1
+      ],
+      "double_sided": true,
+      "metallic_factor": 1,
+      "normal_scale": 0.7799999713897705,
+      "roughness_factor": 1
+    },
+    "Calcified holdfast": {
+      "BC": "T_bone_BC.jpg",
+      "MR": "T_bone_MR.png",
+      "N": "T_bone_N.png",
+      "base_color_factor": [
+        0.22200000286102295,
+        0.1940000057220459,
+        0.14300000667572021,
+        1
+      ],
+      "double_sided": true,
+      "metallic_factor": 1,
+      "normal_scale": 0.7799999713897705,
+      "roughness_factor": 1
+    },
+    "Exposed rigid filament": {
+      "BC": "T_hide_BC.jpg",
+      "MR": "T_hide_MR.png",
+      "N": "T_hide_N.png",
+      "base_color_factor": [
+        0.5139999985694885,
+        0.3720000088214874,
+        0.16899999976158142,
+        1
+      ],
+      "double_sided": true,
+      "metallic_factor": 1,
+      "normal_scale": 0.7799999713897705,
+      "roughness_factor": 1
+    },
+    "Oxidized hook chitin": {
+      "BC": "T_chitin_BC.jpg",
+      "MR": "T_chitin_MR.png",
+      "N": "T_chitin_N.png",
+      "base_color_factor": [
+        0.041999999433755875,
+        0.06400000303983688,
+        0.052000001072883606,
+        1
+      ],
+      "double_sided": true,
+      "metallic_factor": 1,
+      "normal_scale": 0.7799999713897705,
+      "roughness_factor": 1
+    },
+    "Recessed feeding pore": {
+      "BC": "T_hide_BC.jpg",
+      "MR": "T_hide_MR.png",
+      "N": "T_hide_N.png",
+      "base_color_factor": [
+        0.013000000268220901,
+        0.007000000216066837,
+        0.00800000037997961,
+        1
+      ],
+      "double_sided": true,
+      "metallic_factor": 1,
+      "normal_scale": 0.7799999713897705,
+      "roughness_factor": 1
+    },
+    "Wet mortar hide": {
+      "BC": "T_hide_BC.jpg",
+      "MR": "T_hide_MR.png",
+      "N": "T_hide_N.png",
+      "base_color_factor": [
+        0.07000000029802322,
+        0.10199999809265137,
+        0.09200000017881393,
+        1
+      ],
+      "double_sided": true,
+      "metallic_factor": 1,
+      "normal_scale": 0.7799999713897705,
+      "roughness_factor": 1
+    }
+  }
+}
