@@ -1,0 +1,222 @@
+{
+  "source": "0e4b21da427bc4f4137c58048199395abbfe6886e5ba7f7bec4befee2c72730f",
+  "export": "a1864c9eab12b86b7e7527bb5c2640a2c3d2b55a87d7dd822955a8c965b231d2",
+  "checks": {
+    "Guild15": {
+      "count": 721,
+      "max_component_error": 0.0,
+      "duration": 15.0
+    },
+    "Start": {
+      "count": 49,
+      "max_component_error": 0.0,
+      "duration": 1.0
+    },
+    "Stride": {
+      "count": 61,
+      "max_component_error": 5.960464477539063e-08,
+      "duration": 1.25
+    },
+    "TurnLeft90": {
+      "count": 181,
+      "max_component_error": 1.1920928955078125e-07,
+      "duration": 3.75
+    },
+    "Approach": {
+      "count": 151,
+      "max_component_error": 1.7881393410412727e-07,
+      "duration": 3.125
+    },
+    "Brake": {
+      "count": 91,
+      "max_component_error": 1.2665987016158287e-07,
+      "duration": 1.875
+    }
+  },
+  "travel_m": 5.399991425316646,
+  "samples": 721,
+  "ranges": [
+    {
+      "support": "R",
+      "from_frame": 58.5,
+      "to_frame": 70.5,
+      "peak_lateral_mm": 40.37829861044769,
+      "swing_clearance_mm": 57.1427116394043
+    },
+    {
+      "support": "L",
+      "from_frame": 73.5,
+      "to_frame": 85.5,
+      "peak_lateral_mm": 43.99999976158346,
+      "swing_clearance_mm": 75.61965942382812
+    },
+    {
+      "support": "R",
+      "from_frame": 88.5,
+      "to_frame": 100.5,
+      "peak_lateral_mm": 43.99996250867436,
+      "swing_clearance_mm": 75.61964416503906
+    },
+    {
+      "support": "L",
+      "from_frame": 103.5,
+      "to_frame": 115.5,
+      "peak_lateral_mm": 44.00002583861351,
+      "swing_clearance_mm": 75.61968994140625
+    },
+    {
+      "support": "R",
+      "from_frame": 118.5,
+      "to_frame": 130.5,
+      "peak_lateral_mm": 43.999956105835736,
+      "swing_clearance_mm": 75.61973571777344
+    },
+    {
+      "support": "L",
+      "from_frame": 133.5,
+      "to_frame": 145.5,
+      "peak_lateral_mm": 44.000119902193546,
+      "swing_clearance_mm": 75.61969757080078
+    },
+    {
+      "support": "R",
+      "from_frame": 148.5,
+      "to_frame": 160.5,
+      "peak_lateral_mm": 43.999865651130676,
+      "swing_clearance_mm": 75.61971282958984
+    },
+    {
+      "support": "L",
+      "from_frame": 163.5,
+      "to_frame": 175.5,
+      "peak_lateral_mm": 44.000242836773396,
+      "swing_clearance_mm": 75.61969757080078
+    },
+    {
+      "support": "R",
+      "from_frame": 178.5,
+      "to_frame": 190.5,
+      "peak_lateral_mm": 43.99996115535032,
+      "swing_clearance_mm": 75.61962127685547
+    },
+    {
+      "support": "L",
+      "from_frame": 193.5,
+      "to_frame": 205.5,
+      "peak_lateral_mm": 43.99990662932396,
+      "swing_clearance_mm": 75.61958312988281
+    },
+    {
+      "support": "R",
+      "from_frame": 208.5,
+      "to_frame": 220.5,
+      "peak_lateral_mm": 43.99990662932396,
+      "swing_clearance_mm": 75.61964416503906
+    },
+    {
+      "support": "L",
+      "from_frame": 223.5,
+      "to_frame": 235.5,
+      "peak_lateral_mm": 43.99990662932396,
+      "swing_clearance_mm": 75.61965942382812
+    },
+    {
+      "support": "R",
+      "from_frame": 238.5,
+      "to_frame": 250.5,
+      "peak_lateral_mm": 43.99990662932396,
+      "swing_clearance_mm": 75.61964416503906
+    },
+    {
+      "support": "L",
+      "from_frame": 253.5,
+      "to_frame": 265.5,
+      "peak_lateral_mm": 43.99990662932396,
+      "swing_clearance_mm": 75.61965942382812
+    },
+    {
+      "support": "R",
+      "from_frame": 268.5,
+      "to_frame": 280.5,
+      "peak_lateral_mm": 43.99990662932396,
+      "swing_clearance_mm": 75.61964416503906
+    },
+    {
+      "support": "L",
+      "from_frame": 283.5,
+      "to_frame": 295.5,
+      "peak_lateral_mm": 40.20261391997337,
+      "swing_clearance_mm": 57.14266586303711
+    }
+  ],
+  "metrics": {
+    "knee_deg": [
+      9.80014325133647,
+      51.34418489676499
+    ],
+    "shoulder_deg": [
+      13.93614893531206,
+      25.17108441238372
+    ],
+    "ankle_err_mm": [
+      2.2351741790771484e-05,
+      0.0012171612892545544
+    ],
+    "knee_forward_mm": [
+      33.76497951012425,
+      180.79998530447483
+    ],
+    "drift_mm": [
+      0.0,
+      0.001966601237654686
+    ],
+    "peak_knee_deg_change_per_frame": 13.800106934971037,
+    "peak_shoulder_deg_change_per_frame": 1.7289411525309575,
+    "lateral_mm": [
+      13.596603646874428,
+      44.000242836773396
+    ],
+    "z_min_mm": [
+      -0.00041810364928096533,
+      -3.961055335821584e-05
+    ],
+    "pelvis_err_mm": [
+      5.9604644775390625e-05,
+      0.0005462855929083633
+    ],
+    "hits_Panno": [
+      0.0,
+      0.0
+    ],
+    "hits_Cuoio": [
+      243.0,
+      244.0
+    ]
+  },
+  "edge_ratios": {
+    "Panno": [
+      0.41687536239624023,
+      0.5532856583595276,
+      1.3988900184631348,
+      1.5299450159072876
+    ],
+    "Lino": [
+      0.848427414894104,
+      0.8863473534584045,
+      1.0955487489700317,
+      1.139072299003601
+    ],
+    "Cuoio": [
+      0.9391373991966248,
+      0.9581021666526794,
+      1.045601487159729,
+      1.0704901218414307
+    ],
+    "Spalle": [
+      0.7987548112869263,
+      0.8656495809555054,
+      1.0848029851913452,
+      1.1225694417953491
+    ]
+  }
+}

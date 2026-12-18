@@ -1,0 +1,4577 @@
+{
+ "skin_meshes": 17,
+ "other_meshes": 32,
+ "images": 63,
+ "clips": {
+  "Approach_Kael": [
+   0,
+   75
+  ],
+  "Brake_Kael": [
+   0,
+   45
+  ],
+  "Guild15_Kael": [
+   0,
+   360
+  ],
+  "Idle_Kael": [
+   1,
+   73
+  ],
+  "Start_Kael": [
+   0,
+   24
+  ],
+  "Stride_Kael": [
+   0,
+   30
+  ],
+  "TurnLeft90_Kael": [
+   0,
+   90
+  ],
+  "Walk_Kael": [
+   1,
+   25
+  ]
+ },
+ "markers": {
+  "Riposo": 0,
+  "Trasferimento": 48,
+  "Partenza": 57,
+  "Passo": 72,
+  "Svolta a sinistra": 115,
+  "Verso il banco": 188,
+  "Frenata": 282,
+  "Arresto": 297,
+  "Assestamento": 308
+ },
+ "camera_ray_count": 1805,
+ "rect": [
+  [
+   0.36563414335250854,
+   0.1677180677652359
+  ],
+  [
+   0.5025191307067871,
+   0.6539556384086609
+  ]
+ ],
+ "hand_z_rest_m": [
+  0.8946531414985657,
+  0.9016262888908386
+ ],
+ "cuff_z_rest_m": [
+  0.8983554840087891,
+  0.8983554840087891
+ ],
+ "max_boot_pairs": 0,
+ "max_other_leather": 0,
+ "min_support_out_of_5": 4,
+ "max_cam_error_mm": 0.0005331201499700045,
+ "min_capsule_margin_m": 0.20887609004974367,
+ "rows": [
+  {
+   "f": 0,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 1,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 2,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 3,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 4,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 5,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 6,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 7,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 8,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 9,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 10,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 11,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 12,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 13,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 14,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 15,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 16,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 17,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 18,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 19,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 20,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 21,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 22,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 23,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 24,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 25,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 26,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 27,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 28,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 29,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 30,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 31,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 32,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 33,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 34,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 35,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 36,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 37,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 38,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 39,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 40,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 41,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 42,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 43,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 44,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 45,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 46,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 47,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 48,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 49,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 50,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 51,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 52,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 53,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 54,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 55,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 56,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 57,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2222809958457947,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 58,
+   "boot_pairs_half": 0,
+   "margin_m": 0.22306557178497316,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 59,
+   "boot_pairs_half": 0,
+   "margin_m": 0.22542013406753542,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 60,
+   "boot_pairs_half": 0,
+   "margin_m": 0.229344801902771,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 61,
+   "boot_pairs_half": 0,
+   "margin_m": 0.23484094619750978,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 62,
+   "boot_pairs_half": 0,
+   "margin_m": 0.24190999746322633,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 63,
+   "boot_pairs_half": 0,
+   "margin_m": 0.25055374383926393,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 64,
+   "boot_pairs_half": 0,
+   "margin_m": 0.26077421188354494,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 65,
+   "boot_pairs_half": 0,
+   "margin_m": 0.27257354736328127,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 66,
+   "boot_pairs_half": 0,
+   "margin_m": 0.28595461130142213,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 67,
+   "boot_pairs_half": 0,
+   "margin_m": 0.30091937065124513,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 68,
+   "boot_pairs_half": 0,
+   "margin_m": 0.31747080564498903,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 69,
+   "boot_pairs_half": 0,
+   "margin_m": 0.33561100244522096,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 70,
+   "boot_pairs_half": 0,
+   "margin_m": 0.3553424048423767,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 71,
+   "boot_pairs_half": 0,
+   "margin_m": 0.3766674566268921,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 72,
+   "boot_pairs_half": 0,
+   "margin_m": 0.39958824396133424,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 73,
+   "boot_pairs_half": 0,
+   "margin_m": 0.42331536293029787,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 74,
+   "boot_pairs_half": 0,
+   "margin_m": 0.4470575022697449,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 75,
+   "boot_pairs_half": 0,
+   "margin_m": 0.470813410282135,
+   "offset_error_mm": 0.0002980232238769531,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 76,
+   "boot_pairs_half": 0,
+   "margin_m": 0.4945823121070862,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 77,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5183627772331239,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 78,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5421540904045106,
+   "offset_error_mm": 0.0002980232238769531,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 79,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5659557747840882,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 80,
+   "boot_pairs_half": 0,
+   "margin_m": 0.589766697883606,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 81,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6135862636566163,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 82,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6374140548706055,
+   "offset_error_mm": 0.0002980232238769531,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 83,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6612495946884156,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 84,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6850921678543092,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 85,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7089415359497071,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 86,
+   "boot_pairs_half": 0,
+   "margin_m": 0.732796745300293,
+   "offset_error_mm": 0.0002980232238769531,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 87,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7566582727432252,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 88,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7805250453948975,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 89,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8043973016738892,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 90,
+   "boot_pairs_half": 0,
+   "margin_m": 0.828274326324463,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 91,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8521557617187501,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 92,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8760418462753297,
+   "offset_error_mm": 0.0002980232238769531,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 93,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8999321031570435,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 94,
+   "boot_pairs_half": 0,
+   "margin_m": 0.9238260555267335,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 95,
+   "boot_pairs_half": 0,
+   "margin_m": 0.947723822593689,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 96,
+   "boot_pairs_half": 0,
+   "margin_m": 0.9716251659393311,
+   "offset_error_mm": 0.00017881393432617188,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 97,
+   "boot_pairs_half": 0,
+   "margin_m": 0.9955296087265015,
+   "offset_error_mm": 0.00017881393432617188,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 98,
+   "boot_pairs_half": 0,
+   "margin_m": 1.0194376277923585,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 99,
+   "boot_pairs_half": 0,
+   "margin_m": 1.043348388671875,
+   "offset_error_mm": 0.00017881393432617188,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 100,
+   "boot_pairs_half": 0,
+   "margin_m": 1.067262010574341,
+   "offset_error_mm": 0.00017881393432617188,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 101,
+   "boot_pairs_half": 0,
+   "margin_m": 1.091178493499756,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 102,
+   "boot_pairs_half": 0,
+   "margin_m": 1.1150974798202515,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 103,
+   "boot_pairs_half": 0,
+   "margin_m": 1.1390192079544068,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 104,
+   "boot_pairs_half": 0,
+   "margin_m": 1.1629429626464844,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 105,
+   "boot_pairs_half": 0,
+   "margin_m": 1.186869101524353,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 106,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2107975053787232,
+   "offset_error_mm": 0.00017881393432617188,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 107,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2347278165817261,
+   "offset_error_mm": 0.00017881393432617188,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 108,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2586603927612305,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 109,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2825946378707886,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 110,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3065307903289796,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 111,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3304686117172242,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 112,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3544081020355225,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 113,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3783494997024537,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 114,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4022920894622803,
+   "offset_error_mm": 5.9604644775390625e-05,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 115,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4262363481521607,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 116,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4501813220977784,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 117,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4741200971603394,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 118,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4980411100387574,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 119,
+   "boot_pairs_half": 0,
+   "margin_m": 1.521933274269104,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 120,
+   "boot_pairs_half": 0,
+   "margin_m": 1.5457846689224244,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 121,
+   "boot_pairs_half": 0,
+   "margin_m": 1.5695840883255006,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 122,
+   "boot_pairs_half": 0,
+   "margin_m": 1.5933202075958253,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 123,
+   "boot_pairs_half": 0,
+   "margin_m": 1.6169820594787598,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 124,
+   "boot_pairs_half": 0,
+   "margin_m": 1.6405576038360596,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 125,
+   "boot_pairs_half": 0,
+   "margin_m": 1.664035634994507,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 126,
+   "boot_pairs_half": 0,
+   "margin_m": 1.6874059009552003,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 127,
+   "boot_pairs_half": 0,
+   "margin_m": 1.7106555271148682,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 128,
+   "boot_pairs_half": 0,
+   "margin_m": 1.7337752151489259,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 129,
+   "boot_pairs_half": 0,
+   "margin_m": 1.756753044128418,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 130,
+   "boot_pairs_half": 0,
+   "margin_m": 1.779577569961548,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 131,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8022387790679932,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 132,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8247254657745362,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 133,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8470271396636964,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 134,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8691323566436768,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 135,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8910318183898926,
+   "offset_error_mm": 0.0004915124923727108,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 136,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9127136039733887,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 137,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9341686534881593,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 138,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9553857612609864,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 139,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9763556289672852,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 140,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9970675277709962,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 141,
+   "boot_pairs_half": 0,
+   "margin_m": 2.017511920928955,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 142,
+   "boot_pairs_half": 0,
+   "margin_m": 2.037679271697998,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 143,
+   "boot_pairs_half": 0,
+   "margin_m": 2.0575590896606446,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 144,
+   "boot_pairs_half": 0,
+   "margin_m": 2.077142791748047,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 145,
+   "boot_pairs_half": 0,
+   "margin_m": 2.096420841217041,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 146,
+   "boot_pairs_half": 0,
+   "margin_m": 2.115383462905884,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 147,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1340220737457276,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 148,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1523280906677247,
+   "offset_error_mm": 0.0004915124923727108,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 149,
+   "boot_pairs_half": 0,
+   "margin_m": 2.170292453765869,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 150,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1879063415527344,
+   "offset_error_mm": 0.00011920928955078125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 151,
+   "boot_pairs_half": 0,
+   "margin_m": 2.205161647796631,
+   "offset_error_mm": 0.00026656007498500225,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 152,
+   "boot_pairs_half": 0,
+   "margin_m": 2.22205002784729,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 153,
+   "boot_pairs_half": 0,
+   "margin_m": 2.2385636138916016,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 154,
+   "boot_pairs_half": 0,
+   "margin_m": 2.254694299697876,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 155,
+   "boot_pairs_half": 0,
+   "margin_m": 2.270434217453003,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 156,
+   "boot_pairs_half": 0,
+   "margin_m": 2.2857762145996094,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 157,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3007129001617432,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 158,
+   "boot_pairs_half": 0,
+   "margin_m": 2.315236644744873,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 159,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3293417263031007,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 160,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3430202770233155,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 161,
+   "boot_pairs_half": 0,
+   "margin_m": 2.356265859603882,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 162,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3690729904174805,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 163,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3814347553253175,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 164,
+   "boot_pairs_half": 0,
+   "margin_m": 2.393345193862915,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 165,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4047992992401124,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 166,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4157911109924317,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 167,
+   "boot_pairs_half": 0,
+   "margin_m": 2.426315622329712,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 168,
+   "boot_pairs_half": 0,
+   "margin_m": 2.436367588043213,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 169,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4459424781799317,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 170,
+   "boot_pairs_half": 0,
+   "margin_m": 2.455035047531128,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 243,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 171,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4636424350738526,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 172,
+   "boot_pairs_half": 0,
+   "margin_m": 2.471758918762207,
+   "offset_error_mm": 0.0005331201499700045,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 173,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4793816375732423,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 174,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4865065383911134,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 175,
+   "boot_pairs_half": 0,
+   "margin_m": 2.493130044937134,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 176,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4992495346069337,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 177,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5048616695404053,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 178,
+   "boot_pairs_half": 0,
+   "margin_m": 2.509963827133179,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 179,
+   "boot_pairs_half": 0,
+   "margin_m": 2.514553861618042,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 180,
+   "boot_pairs_half": 0,
+   "margin_m": 2.518629388809204,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 181,
+   "boot_pairs_half": 0,
+   "margin_m": 2.522188262939453,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 182,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5252290534973145,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 183,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5277500915527344,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 184,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5297509002685548,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 185,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5312293338775635,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 186,
+   "boot_pairs_half": 0,
+   "margin_m": 2.53218563079834,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 187,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5326188373565675,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 188,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5326469707489014,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 189,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5326469707489014,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 190,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5326469707489014,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    4
+   ]
+  },
+  {
+   "f": 191,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5326469707489014,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 192,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5326469707489014,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 193,
+   "boot_pairs_half": 0,
+   "margin_m": 2.524875955581665,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    4
+   ]
+  },
+  {
+   "f": 194,
+   "boot_pairs_half": 0,
+   "margin_m": 2.5008755493164063,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 195,
+   "boot_pairs_half": 0,
+   "margin_m": 2.476875858306885,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 196,
+   "boot_pairs_half": 0,
+   "margin_m": 2.452875690460205,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 197,
+   "boot_pairs_half": 0,
+   "margin_m": 2.4288757610321046,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 198,
+   "boot_pairs_half": 0,
+   "margin_m": 2.404875831604004,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 199,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3808756637573243,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 200,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3568757343292237,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 201,
+   "boot_pairs_half": 0,
+   "margin_m": 2.332875804901123,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 202,
+   "boot_pairs_half": 0,
+   "margin_m": 2.3088756370544434,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 203,
+   "boot_pairs_half": 0,
+   "margin_m": 2.284875707626343,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 204,
+   "boot_pairs_half": 0,
+   "margin_m": 2.2608757781982423,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 205,
+   "boot_pairs_half": 0,
+   "margin_m": 2.2368758487701417,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 206,
+   "boot_pairs_half": 0,
+   "margin_m": 2.212875680923462,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 207,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1888757514953614,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 208,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1648755836486817,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 209,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1408758926391602,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 210,
+   "boot_pairs_half": 0,
+   "margin_m": 2.1168757247924805,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 211,
+   "boot_pairs_half": 0,
+   "margin_m": 2.09287579536438,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 212,
+   "boot_pairs_half": 0,
+   "margin_m": 2.0688758659362794,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 213,
+   "boot_pairs_half": 0,
+   "margin_m": 2.0448756980895997,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 214,
+   "boot_pairs_half": 0,
+   "margin_m": 2.020875768661499,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 215,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9968758392333985,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 216,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9728756713867188,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 217,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9488759803771973,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 218,
+   "boot_pairs_half": 0,
+   "margin_m": 1.9248758125305176,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 219,
+   "boot_pairs_half": 0,
+   "margin_m": 1.900875644683838,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 220,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8768759536743165,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 221,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8528757858276368,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 222,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8288758563995362,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 223,
+   "boot_pairs_half": 0,
+   "margin_m": 1.8048756885528565,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 224,
+   "boot_pairs_half": 0,
+   "margin_m": 1.780875759124756,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 225,
+   "boot_pairs_half": 0,
+   "margin_m": 1.7568760681152344,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 226,
+   "boot_pairs_half": 0,
+   "margin_m": 1.7328759002685548,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 227,
+   "boot_pairs_half": 0,
+   "margin_m": 1.708875732421875,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 228,
+   "boot_pairs_half": 0,
+   "margin_m": 1.6848760414123536,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 229,
+   "boot_pairs_half": 0,
+   "margin_m": 1.660875873565674,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 230,
+   "boot_pairs_half": 0,
+   "margin_m": 1.6368761825561524,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 231,
+   "boot_pairs_half": 0,
+   "margin_m": 1.6128760147094727,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 232,
+   "boot_pairs_half": 0,
+   "margin_m": 1.588875846862793,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 233,
+   "boot_pairs_half": 0,
+   "margin_m": 1.564875798225403,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 234,
+   "boot_pairs_half": 0,
+   "margin_m": 1.5408758687973023,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 235,
+   "boot_pairs_half": 0,
+   "margin_m": 1.5168759393692017,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 236,
+   "boot_pairs_half": 0,
+   "margin_m": 1.492875771522522,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 237,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4688758420944215,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 238,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4448759126663209,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 239,
+   "boot_pairs_half": 0,
+   "margin_m": 1.4208759832382203,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 240,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3968760538101197,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 241,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3728761243820191,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 242,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3488757181167603,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 243,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3248757886886597,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 244,
+   "boot_pairs_half": 0,
+   "margin_m": 1.3008758592605592,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 245,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2768759298324586,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 246,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2528757619857789,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 247,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2288758325576783,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 248,
+   "boot_pairs_half": 0,
+   "margin_m": 1.2048759031295777,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 249,
+   "boot_pairs_half": 0,
+   "margin_m": 1.1808759737014771,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 250,
+   "boot_pairs_half": 0,
+   "margin_m": 1.1568760442733765,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 251,
+   "boot_pairs_half": 0,
+   "margin_m": 1.132876114845276,
+   "offset_error_mm": 0.000476837158203125,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 252,
+   "boot_pairs_half": 0,
+   "margin_m": 1.1088761854171754,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 253,
+   "boot_pairs_half": 0,
+   "margin_m": 1.0848757791519166,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 254,
+   "boot_pairs_half": 0,
+   "margin_m": 1.060875849723816,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 255,
+   "boot_pairs_half": 0,
+   "margin_m": 1.0368759202957154,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 256,
+   "boot_pairs_half": 0,
+   "margin_m": 1.0128757524490357,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 257,
+   "boot_pairs_half": 0,
+   "margin_m": 0.9888758230209351,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 258,
+   "boot_pairs_half": 0,
+   "margin_m": 0.9648758935928345,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 259,
+   "boot_pairs_half": 0,
+   "margin_m": 0.940875964164734,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 260,
+   "boot_pairs_half": 0,
+   "margin_m": 0.9168760347366334,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 243,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 261,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8928758668899537,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 262,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8688761758804322,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 263,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8448760080337525,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 264,
+   "boot_pairs_half": 0,
+   "margin_m": 0.8208758401870728,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 265,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7968761491775513,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 266,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7728757429122926,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 267,
+   "boot_pairs_half": 0,
+   "margin_m": 0.748875813484192,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 268,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7248758840560914,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 269,
+   "boot_pairs_half": 0,
+   "margin_m": 0.7008757162094117,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 270,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6768760251998902,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 271,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6528758573532105,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 272,
+   "boot_pairs_half": 0,
+   "margin_m": 0.628876166343689,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 273,
+   "boot_pairs_half": 0,
+   "margin_m": 0.6048759984970093,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 274,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5808758306503297,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 275,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5568761396408082,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 276,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5328757333755494,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 277,
+   "boot_pairs_half": 0,
+   "margin_m": 0.5088760423660279,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 278,
+   "boot_pairs_half": 0,
+   "margin_m": 0.48487587451934816,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 279,
+   "boot_pairs_half": 0,
+   "margin_m": 0.4608761835098267,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 280,
+   "boot_pairs_half": 0,
+   "margin_m": 0.436876015663147,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 281,
+   "boot_pairs_half": 0,
+   "margin_m": 0.4128758478164673,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 282,
+   "boot_pairs_half": 0,
+   "margin_m": 0.3888761568069458,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 283,
+   "boot_pairs_half": 0,
+   "margin_m": 0.365676121711731,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 284,
+   "boot_pairs_half": 0,
+   "margin_m": 0.3440761137008667,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 285,
+   "boot_pairs_half": 0,
+   "margin_m": 0.32407613277435304,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 286,
+   "boot_pairs_half": 0,
+   "margin_m": 0.30567617893218996,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 287,
+   "boot_pairs_half": 0,
+   "margin_m": 0.28887577533721925,
+   "offset_error_mm": 0.0,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 288,
+   "boot_pairs_half": 0,
+   "margin_m": 0.27367587566375734,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 289,
+   "boot_pairs_half": 0,
+   "margin_m": 0.260076003074646,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 290,
+   "boot_pairs_half": 0,
+   "margin_m": 0.24807591915130617,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 291,
+   "boot_pairs_half": 0,
+   "margin_m": 0.237676100730896,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 292,
+   "boot_pairs_half": 0,
+   "margin_m": 0.22887583255767824,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 293,
+   "boot_pairs_half": 0,
+   "margin_m": 0.22167582988739015,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 294,
+   "boot_pairs_half": 0,
+   "margin_m": 0.21607609272003175,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 295,
+   "boot_pairs_half": 0,
+   "margin_m": 0.21207614421844484,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5
+   ]
+  },
+  {
+   "f": 296,
+   "boot_pairs_half": 0,
+   "margin_m": 0.2096757459640503,
+   "offset_error_mm": 0.0002384185791015625,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 297,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 298,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 299,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 300,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 301,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 302,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 303,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 304,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 305,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 306,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 307,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 308,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 309,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 310,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 311,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 312,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 313,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 314,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 315,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 316,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 317,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 318,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 319,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 320,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 321,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 322,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 323,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 324,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 325,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 326,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 327,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 328,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 329,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 330,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 331,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 332,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 333,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 334,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 335,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 336,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 337,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 338,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 339,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 340,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 341,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 342,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 343,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 344,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 345,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 346,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 347,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 348,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 349,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 350,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 351,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 352,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 353,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 354,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 355,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 356,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 357,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 358,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 359,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  },
+  {
+   "f": 360,
+   "boot_pairs_half": 0,
+   "margin_m": 0.20887609004974367,
+   "offset_error_mm": 0.00033717478808715227,
+   "boot_pairs": 0,
+   "cuff_pairs": 244,
+   "outside_cuff": 0,
+   "supported_probes": [
+    5,
+    5
+   ]
+  }
+ ]
+}

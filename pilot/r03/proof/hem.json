@@ -1,0 +1,36 @@
+{
+  "Guild15": {
+    "triangles": [
+      3264,
+      1344,
+      1536
+    ],
+    "frames": 361,
+    "min_hits": [
+      244,
+      308
+    ],
+    "max_hits": [
+      244,
+      308
+    ],
+    "max_ankle_error_mm": 0.0012171612892545544
+  },
+  "Fit": {
+    "triangles": [
+      3264,
+      1344,
+      1536
+    ],
+    "frames": 361,
+    "min_hits": [
+      0,
+      0
+    ],
+    "max_hits": [
+      0,
+      0
+    ],
+    "max_ankle_error_mm": 0.0012171612892545544
+  }
+}

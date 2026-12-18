@@ -1,0 +1,16 @@
+{
+  "stream": {
+    "codec_name": "h264",
+    "width": 768,
+    "height": 432,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "24/1",
+    "duration": "15.000000",
+    "nb_read_frames": "360"
+  },
+  "sha256": "0c4b3aa1cf19542f528b4338e4d5c74a89f7dbf74f58fb8dd770385a6fce74c1",
+  "scene": "d69738e46e6985c23abcbf69918c1369688e94f3dfc385877debd183da420525",
+  "export": "a1864c9eab12b86b7e7527bb5c2640a2c3d2b55a87d7dd822955a8c965b231d2",
+  "timestamps": 360,
+  "camera_cut_count": 0
+}

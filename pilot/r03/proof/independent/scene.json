@@ -1,0 +1,11 @@
+{
+  "sha": "d69738e46e6985c23abcbf69918c1369688e94f3dfc385877debd183da420525",
+  "compared_frames": 361,
+  "reimport_sole_delta_max_m": 0.0,
+  "camera_lag_max_m": 4.616701722504989e-07,
+  "desk_clearance_min_m": 0.33762800693511963,
+  "min_support": 77,
+  "nsole_rays": 51410,
+  "unsupported": [],
+  "leg_overlaps": []
+}

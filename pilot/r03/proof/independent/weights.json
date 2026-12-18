@@ -1,0 +1,261 @@
+{
+  "sha": "a1864c9eab12b86b7e7527bb5c2640a2c3d2b55a87d7dd822955a8c965b231d2",
+  "R02": "0e4b21da427bc4f4137c58048199395abbfe6886e5ba7f7bec4befee2c72730f",
+  "retained": {
+    "nodes": true,
+    "skins": true,
+    "meshes": true,
+    "accessors": true,
+    "bufferViews": true,
+    "materials": true,
+    "animations": true,
+    "binary": true
+  },
+  "joints": [
+    "Root",
+    "Pelvis",
+    "Spine",
+    "Chest",
+    "Head",
+    "Arm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Arm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R"
+  ],
+  "rows": [
+    {
+      "mesh": "Ciocche.003",
+      "vertices": 92180,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Castano 0",
+      "vertices": 107162,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Castano 1",
+      "vertices": 183210,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Castano 2",
+      "vertices": 103620,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Castano 4",
+      "vertices": 97890,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Cornea",
+      "vertices": 8800,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Costa tinta",
+      "vertices": 14423,
+      "blend": 3472,
+      "maximum": 2,
+      "max_error": 2.9802322387695312e-08,
+      "active": [
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Arm.L",
+        "Forearm.L",
+        "Arm.R",
+        "Forearm.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Cuoio",
+      "vertices": 11905,
+      "blend": 2275,
+      "maximum": 3,
+      "max_error": 3.213062882423401e-08,
+      "active": [
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Forearm.L",
+        "Forearm.R",
+        "Shin.L",
+        "Foot.L",
+        "Shin.R",
+        "Foot.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Filo di lino",
+      "vertices": 20202,
+      "blend": 5148,
+      "maximum": 2,
+      "max_error": 2.9802322387695312e-08,
+      "active": [
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Arm.L",
+        "Forearm.L",
+        "Arm.R",
+        "Forearm.R",
+        "Foot.L",
+        "Foot.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Guardolo",
+      "vertices": 486,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Foot.L",
+        "Foot.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Lino",
+      "vertices": 7564,
+      "blend": 1458,
+      "maximum": 2,
+      "max_error": 2.9802322387695312e-08,
+      "active": [
+        "Pelvis",
+        "Chest",
+        "Arm.L",
+        "Forearm.L",
+        "Arm.R",
+        "Forearm.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Margine umido",
+      "vertices": 640,
+      "blend": 0,
+      "maximum": 1,
+      "max_error": 0.0,
+      "active": [
+        "Head"
+      ]
+    },
+    {
+      "mesh": "Kael | Oliva",
+      "vertices": 87478,
+      "blend": 4862,
+      "maximum": 2,
+      "max_error": 7.450580596923828e-08,
+      "active": [
+        "Chest",
+        "Head",
+        "Hand.L",
+        "Hand.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Ottone",
+      "vertices": 7708,
+      "blend": 352,
+      "maximum": 2,
+      "max_error": 2.9802322387695312e-08,
+      "active": [
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Arm.L",
+        "Forearm.L",
+        "Arm.R",
+        "Forearm.R",
+        "Shin.L",
+        "Shin.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Panno",
+      "vertices": 7547,
+      "blend": 2716,
+      "maximum": 2,
+      "max_error": 5.960464477539063e-08,
+      "active": [
+        "Pelvis",
+        "Chest",
+        "Thigh.L",
+        "Shin.L",
+        "Thigh.R",
+        "Shin.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Pelle ingrassata",
+      "vertices": 8255,
+      "blend": 2622,
+      "maximum": 2,
+      "max_error": 2.9802322387695312e-08,
+      "active": [
+        "Pelvis",
+        "Spine",
+        "Chest",
+        "Shin.L",
+        "Foot.L",
+        "Shin.R",
+        "Foot.R"
+      ]
+    },
+    {
+      "mesh": "Kael | Spalle",
+      "vertices": 79670,
+      "blend": 50321,
+      "maximum": 2,
+      "max_error": 7.450580596923828e-08,
+      "active": [
+        "Chest",
+        "Arm.L",
+        "Arm.R"
+      ]
+    }
+  ],
+  "vertices": 838740,
+  "blend": 73226,
+  "maximum": 3,
+  "max_error": 7.450580596923828e-08
+}

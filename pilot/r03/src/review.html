@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kael alla Gilda · Diario di animazione</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#141918;--line:#36403e;--gold:#e5bc7b;--green:#84c7b5;--ink:#f4efe4;--dim:#b3beb8}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.48 system-ui,sans-serif}
+main{width:min(1150px,94%);margin:24px auto}
+header,footer,.title,.controls,.data,.meters,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--gold)}
+h1,h2,.name{font:normal 40px/1.04 Georgia,serif;margin:0;letter-spacing:-.02em}
+h2{font-size:27px}
+.name{font-size:23px;letter-spacing:.16em}
+.small,.label,header,footer{font:12px/1.6 ui-monospace,monospace;letter-spacing:.05em}
+.label{text-transform:uppercase;letter-spacing:.11em}
+.dim,.small,footer,small{color:var(--dim)}
+.title{margin:26px 0 20px;align-items:end}
+.title .dim{max-width:380px;text-align:right;font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(255px,1fr);gap:30px}
+#stage{min-width:0}
+video{width:100%;display:block;background:#0a0c0b;aspect-ratio:16/9;cursor:pointer}
+.controls{margin:13px 0 0;justify-content:flex-start;flex-wrap:wrap;gap:6px}
+button,select{cursor:pointer;border:1px solid #485450;background:transparent;color:var(--ink);font:inherit;padding:6px 12px;border-radius:4px}
+option{background:var(--bg)}
+button:hover,select:hover{border-color:var(--gold)}
+#go{background:var(--gold);border-color:transparent;color:#1b211e;font-weight:600;min-width:92px}
+#tc{margin-left:auto;font:14px ui-monospace,monospace;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}
+nav button{font-size:13px;padding:5px 9px;border-color:transparent;color:var(--dim)}
+nav button[aria-current=true]{border-color:#5f665e;color:var(--gold);background:#292c27}
+aside{min-width:0}
+aside .label{color:var(--gold)}
+#event{margin:4px 0 8px}
+#focus{margin:0 0 12px;font-size:14px;min-height:63px;color:var(--dim)}
+.meters{padding:10px 0;border-block:1px solid var(--line);font-size:12px;color:var(--dim);gap:6px}
+b{display:block;color:var(--ink);font-weight:500;font-size:21px;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right;font-size:14px;margin:15px 0}
+td,th{padding:6px 0;border-bottom:1px solid var(--line);font-weight:400}
+th{font-size:12px}
+tr>:first-child{text-align:left;color:var(--dim)}
+th:nth-child(2),#l,#ls{color:var(--green)}
+th:nth-child(3),#r,#rs{color:var(--gold)}
+tr>td+td{width:24%}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}
+.tiles button{font:13px ui-monospace,monospace;padding:7px 3px}
+#lens{padding:6px 0;margin-top:12px;display:block;font-size:13px}
+.legend{margin-top:7px}
+.legend .small{font-size:11px}
+#scope{width:100%;position:relative;background:#0f1413;cursor:pointer;height:79px;margin-top:8px}
+#scope svg{width:100%;height:100%;display:block}
+#cursor{position:absolute;height:100%;width:2px;top:0;background:var(--ink);pointer-events:none}
+#scrub{appearance:none;display:block;width:100%;height:10px;background:transparent;margin:0;cursor:pointer;accent-color:var(--gold)}
+#scrub::-webkit-slider-thumb{appearance:none;background:var(--ink);width:10px;height:10px;border-radius:1px}
+#scrub::-moz-range-thumb{background:var(--ink);width:10px;height:10px;border-radius:1px}
+footer{padding:15px 0 0;border-top:1px solid var(--line);margin-top:17px;font-size:11px}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:10px}.title{align-items:flex-start;flex-direction:column}.title .dim{text-align:left}h1{font-size:34px}#focus{min-height:0}header,.label{font-size:11px}.name{font-size:19px}}
+@media(max-width:510px){.controls button,.controls select{font-size:12px;padding:7px}#go{min-width:70px}#tc{font-size:12px}.small{font-size:10px}.controls{gap:4px}header{font-size:9px}.legend{gap:6px}.legend .small{font-size:10px}.title{margin:16px 0 14px}footer{flex-direction:column;align-items:start}}
+
+details{border-top:1px solid var(--line);margin:15px 0;padding-top:12px}
+summary{cursor:pointer;font:22px Georgia,serif;padding:6px 0;color:var(--gold)}
+.fits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.fits img{display:block;width:100%;margin:8px 0}
+figure{margin:0}
+#obs{font-size:14px;color:var(--dim);margin-top:0}
+@media(max-width:670px){.fits{grid-template-columns:1fr}}
+</style>
+<main>
+<header><span class="name">EIDOLON</span><span>PRIMA DISCESA &nbsp; / &nbsp; 01.03</span></header>
+<div class="title"><h1>Kael alla Gilda</h1><div class="dim">Prova continua in Blender · 15 s a 24 fps<br>Camera di gioco simulata · Unreal non verificato</div></div>
+<div class="grid">
+<section id="stage">
+<video id="film" playsinline muted preload="auto" aria-label="Kael si avvia, svolta e si ferma di fronte al banco" src="data:video/mp4;base64,%%MEDIA%%"></video>
+<div class="controls">
+<button id="go">Riproduci</button>
+<button id="prev" title="Fotogramma precedente" aria-label="Fotogramma precedente">−1</button>
+<button id="next" title="Fotogramma successivo" aria-label="Fotogramma successivo">+1</button>
+<select id="speed" aria-label="Velocità di riproduzione"><option value="1">1 ×</option><option value=".5">½ ×</option><option value=".25">¼ ×</option></select>
+<span id="tc"></span>
+</div>
+<nav id="chapters" aria-label="Fasi della ripresa"></nav>
+<div class="legend"><span class="small">ALTEZZA SUOLA · 0–80 mm</span><span class="small"><span id="l">━ Sinistra</span> &nbsp;<span id="r">━ Destra</span></span></div>
+<div id="scope"><svg viewBox="0 0 1000 80" preserveAspectRatio="none" id="graph" aria-label="Andamento delle suole sui quindici secondi"></svg><div id="cursor"></div></div>
+<input id="scrub" type="range" min="0" max="359" step="1" value="0" aria-label="Fotogramma">
+<div class="legend"><span class="small">0 s</span><span class="small">5 s</span><span class="small">10 s</span><span class="small">15 s</span></div>
+</section>
+<aside>
+<div class="label" id="index">Fase</div><h2 id="event"></h2>
+<p id="focus"></p>
+<div class="meters"><div>Percorso<b id="dist"></b></div><div>Rotazione<b id="yaw"></b></div><div>Bacino¹<b id="load"></b></div></div>
+<table>
+<thead><tr><th>Campione</th><th>Sinistra</th><th>Destra</th></tr></thead>
+<tbody>
+<tr><td>Appoggio</td><td id="ls"></td><td id="rs"></td></tr>
+<tr><td>Suola</td><td id="lh"></td><td id="rh"></td></tr>
+<tr><td>Ginocchio</td><td id="lk"></td><td id="rk"></td></tr>
+<tr><td>Braccio²</td><td id="la"></td><td id="ra"></td></tr>
+</tbody>
+</table>
+<div class="label">Punti di controllo</div>
+<div class="tiles">
+<button data-f="64">064 · Avvio</button><button data-f="138">138 · Curva</button>
+<button data-f="168">168 · Curva</button><button data-f="291">291 · Freno</button>
+</div>
+<small id="lens">¹ Spostamento laterale verso il piede di sostegno, misurato solo in appoggio singolo. ² Angolo del braccio rispetto alla verticale. Le misure provengono dal GLB reimportato. Percorso e rotazione seguono la traiettoria di progetto.</small>
+</aside>
+</div>
+<details id="detail">
+<summary>Dettagli della svolta e variante Fit</summary>
+<nav aria-label="Controlli del confronto">
+<button data-time="138">F 138</button><button data-time="168">F 168</button>
+<button data-lens="0">Orlo</button><button data-lens="1">Distanza di gioco</button>
+<button data-lens="2">Spalle</button></nav>
+<p id="obs"></p>
+<div class="fits">
+<figure><figcaption class="label" id="aCaption"></figcaption><img id="aImg" alt="Ripresa principale"></figure>
+<figure><figcaption class="label" id="bCaption"></figcaption><img id="bImg" alt="Seconda vista"></figure>
+</div>
+</details>
+<footer><span>SPAZIO &nbsp; Riproduci o metti in pausa &nbsp; · &nbsp; ← → &nbsp; Un fotogramma</span><span>KAEL / GUILD15 &nbsp; · &nbsp; REVISIONE PRIVATA</span></footer>
+</main>
+<script>
+const data=%%ROWS%%;
+const $=id=>document.getElementById(id);
+const v=$('film'),scrub=$('scrub'),chapters=[
+ [0,'Riposo','Osserva il respiro, le spalle e la posizione delle due suole prima dello spostamento.'],
+ [48,'Partenza','Il bacino si sposta verso la gamba destra prima che il piede sinistro lasci il pavimento.'],
+ [72,'Camminata','Segui il contatto della suola con le fughe delle lastre e il movimento opposto delle braccia.'],
+ [115,'Svolta','La testa anticipa il cambio di direzione. Controlla il passaggio fra gli stivali e il gomito vicino alla cintura.'],
+ [188,'Al banco','La direzione si stabilizza. Osserva le pieghe dei pantaloni e il bordo degli spallacci da dietro.'],
+ [282,'Frenata','La falcata si accorcia. Entrambi i piedi tornano in appoggio mentre il busto si raddrizza.'],
+ [297,'Arresto','La radice è ferma. Il peso torna al centro e lo sguardo scende verso il banco.']
+];
+let f=0;
+const fmt=(n,d=1)=>Number(Math.abs(n)).toFixed(d).replace('.',',');
+function draw(n){
+ f=Math.min(359,Math.max(0,Math.floor(n)));
+ let row=data[f],phase=chapters.findLastIndex(c=>c[0]<=f);
+ for (const [i,el] of [...$('chapters').children].entries())el.setAttribute('aria-current',i===phase);
+ $('index').textContent='Fase '+(phase+1)+' / 7';
+ $('event').textContent=chapters[phase][1];$('focus').textContent=chapters[phase][2];
+ $('tc').textContent='F '+String(f).padStart(3,'0')+' · '+fmt(f/24,2)+' s';
+ for(const [j,key] of ['l','r'].entries()){
+  $(key+'s').textContent=row[j]?'Sì':'No';
+  $(key+'h').textContent=fmt(Math.max(0,row[2+j]))+' mm';
+  $(key+'k').textContent=fmt(row[4+j])+'°';
+  $(key+'a').textContent=fmt(row[6+j])+'°';
+ }
+ $('dist').textContent=fmt(row[8],2)+' m';$('yaw').textContent=fmt(row[9],0)+'°';
+ $('load').textContent=row[10]?fmt(row[10],0)+' mm':'—';
+ scrub.value=f;$('cursor').style.left=(f/359*100)+'%';
+}
+function seek(n){v.pause();draw(n);v.currentTime=(f+.1)/24;}
+function toggle(){if(v.paused){if(f===359)v.currentTime=0;v.play()}else v.pause()}
+for(let [n,label] of chapters){
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>seek(n);$('chapters').append(b)
+}
+for (const el of document.querySelectorAll('[data-f]'))el.onclick=()=>seek(+el.dataset.f);
+$('graph').innerHTML=[20,40,60,78].map(y=>'<path stroke="#354341" d="M0 '+y+'h1000"/>').join('')+
+[2,3].map(k=>'<polyline vector-effect="non-scaling-stroke" fill="none" stroke="'+(k===2?'#84c7b5':'#e5bc7b')+'" stroke-width="2" points="'+data.map((r,i)=>(1000*i/359).toFixed(2)+','+(78-r[k]*.94).toFixed(2)).join(' ')+'"/>').join('');
+$('scope').onclick=e=>{let b=$('scope').getBoundingClientRect();seek(Math.round((e.clientX-b.left)/b.width*359))};
+$('speed').onchange=e=>v.playbackRate=Number(e.target.value);
+$('prev').onclick=()=>seek(f-1);$('next').onclick=()=>seek(f+1);scrub.oninput=()=>seek(+scrub.value);
+$('go').onclick=v.onclick=toggle;
+v.onplay=()=>{$('go').textContent='Pausa';tick()};
+v.onpause=()=>{$('go').textContent='Riproduci'};
+v.onended=()=>draw(359);
+function tick(){if(!v.paused){draw(v.currentTime*24+.0001);requestAnimationFrame(tick)}}
+document.onkeydown=e=>{
+ if(e.target.matches('select,input')||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.code==='ArrowRight'||e.code==='ArrowLeft'){e.preventDefault();seek(f+(e.code==='ArrowRight'?1:-1))}
+};
+const pics=%%PICTURES%%;
+let inspect=138,lens=0;
+function compare(){
+ const frame=' · F '+inspect;
+ const close=lens===0;
+ const shoulder=lens===2;
+ $('obs').textContent=shoulder?'Segui le pieghe sul bordo dello spallaccio e il movimento della cinghia. Entrambe le immagini usano la versione del filmato.':'Confronto a ottica, luce e posa uguali. Il GLB del filmato conserva la mesh R02. Nella variante Fit le brache restano dentro il gambale. Le clip sono identiche.';
+ $('aCaption').textContent=shoulder?'Spalle · F 138':'A · Modello del video'+frame;
+ $('bCaption').textContent=shoulder?'Spalle · F 168':'B · Variante Fit'+frame;
+ $('aImg').src=pics[shoulder?'Spalle-138':(close?'Gambe-':'f0')+inspect];
+ $('bImg').src=pics[shoulder?'Spalle-168':(close?'Gambe-':'Gioco-')+inspect+'-Fit'];
+ document.querySelectorAll('[data-lens]').forEach(b=>b.setAttribute('aria-current',lens===+b.dataset.lens));
+ document.querySelectorAll('[data-time]').forEach(b=>{b.hidden=shoulder;b.setAttribute('aria-current',inspect===+b.dataset.time)});
+}
+$('detail').ontoggle=()=>{if($('detail').open){v.pause();compare()}};
+document.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>{inspect=+b.dataset.time;seek(inspect);compare()});
+document.querySelectorAll('[data-lens]').forEach(b=>b.onclick=()=>{lens=+b.dataset.lens;compare()});
+draw(0);
+</script>
+</html>

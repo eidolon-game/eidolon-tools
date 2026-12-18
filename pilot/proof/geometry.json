@@ -1,0 +1,751 @@
+{
+  "Banco": {
+    "sha256": "fae17cc78434b4e9f1355f61b823b6a6a96dbf0d351677207ff6941c8ab95a59",
+    "images": {
+      "Rovere_N": [
+        1536,
+        1024
+      ],
+      "Rovere_BC": [
+        1536,
+        1024
+      ],
+      "Rovere_ORM": [
+        1536,
+        1024
+      ],
+      "Ferro_N": [
+        512,
+        512
+      ],
+      "Ferro_BC": [
+        512,
+        512
+      ],
+      "Ferro_ORM": [
+        512,
+        512
+      ],
+      "Ottone_N": [
+        512,
+        512
+      ],
+      "Ottone_BC": [
+        512,
+        512
+      ],
+      "Ottone_ORM": [
+        512,
+        512
+      ],
+      "Piano_N": [
+        3072,
+        1024
+      ],
+      "Piano_BC": [
+        3072,
+        1024
+      ],
+      "Piano_ORM": [
+        3072,
+        1024
+      ],
+      "Cuoio_N": [
+        1024,
+        1024
+      ],
+      "Cuoio_BC": [
+        1024,
+        1024
+      ],
+      "Cuoio_ORM": [
+        1024,
+        1024
+      ],
+      "Registro_N": [
+        1024,
+        768
+      ],
+      "Registro_BC": [
+        1024,
+        768
+      ],
+      "Registro_ORM": [
+        1024,
+        768
+      ]
+    },
+    "primitives": [
+      {
+        "material": "Rovere",
+        "triangles": 12164,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ferro",
+        "triangles": 972,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Bronzo lucidato",
+        "triangles": 7600,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ottone",
+        "triangles": 6652,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Piano",
+        "triangles": 432,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Cuoio",
+        "triangles": 292,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Taglio carta",
+        "triangles": 1296,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Registro",
+        "triangles": 1800,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ceralacca",
+        "triangles": 80,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Inchiostro",
+        "triangles": 284,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Cera",
+        "triangles": 3452,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ebano",
+        "triangles": 28,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Fiamma",
+        "triangles": 108,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      }
+    ],
+    "animations": []
+  },
+  "Kael": {
+    "sha256": "0e4b21da427bc4f4137c58048199395abbfe6886e5ba7f7bec4befee2c72730f",
+    "images": {
+      "Cornea_N": [
+        1024,
+        1024
+      ],
+      "Cornea_BC": [
+        1024,
+        1024
+      ],
+      "Cornea_ORM": [
+        1024,
+        1024
+      ],
+      "Cuoio_N": [
+        1024,
+        1024
+      ],
+      "Cuoio_BC": [
+        1024,
+        1024
+      ],
+      "Cuoio_ORM": [
+        1024,
+        1024
+      ],
+      "Lino_N": [
+        512,
+        512
+      ],
+      "Lino_BC": [
+        512,
+        512
+      ],
+      "Lino_ORM": [
+        512,
+        512
+      ],
+      "Oliva_N": [
+        2048,
+        2048
+      ],
+      "Oliva_BC": [
+        2048,
+        2048
+      ],
+      "Oliva_ORM": [
+        2048,
+        2048
+      ],
+      "Ottone_N": [
+        512,
+        512
+      ],
+      "Ottone_BC": [
+        512,
+        512
+      ],
+      "Ottone_ORM": [
+        512,
+        512
+      ],
+      "Panno_N": [
+        512,
+        512
+      ],
+      "Panno_BC": [
+        512,
+        512
+      ],
+      "Panno_ORM": [
+        512,
+        512
+      ],
+      "Spalle_N": [
+        2048,
+        1024
+      ],
+      "Spalle_BC": [
+        2048,
+        1024
+      ],
+      "Spalle_ORM": [
+        2048,
+        1024
+      ]
+    },
+    "primitives": [
+      {
+        "material": "Castano 3",
+        "triangles": 73744,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Castano 0",
+        "triangles": 88512,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Castano 1",
+        "triangles": 146568,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Castano 2",
+        "triangles": 82896,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Castano 4",
+        "triangles": 78312,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Cornea",
+        "triangles": 16960,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Costa tinta",
+        "triangles": 24092,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Cuoio",
+        "triangles": 20832,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Filo di lino",
+        "triangles": 16076,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Guardolo",
+        "triangles": 568,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Lino",
+        "triangles": 13184,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Margine umido",
+        "triangles": 1048,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Oliva",
+        "triangles": 171168,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ottone",
+        "triangles": 10196,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Panno",
+        "triangles": 13436,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Pelle ingrassata",
+        "triangles": 11688,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Spalle",
+        "triangles": 156672,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      }
+    ],
+    "animations": [
+      "Idle",
+      "Walk"
+    ]
+  },
+  "Gilda": {
+    "sha256": "60d00cec5231d408333f8a40b01accaf3c2e0f66d30763da159aaf1aeec0a7b0",
+    "images": {
+      "Calcare_N": [
+        1024,
+        1024
+      ],
+      "Calcare_BC": [
+        1024,
+        1024
+      ],
+      "Calcare_ORM": [
+        1024,
+        1024
+      ],
+      "Rovere_N": [
+        1536,
+        1024
+      ],
+      "Rovere_BC": [
+        1536,
+        1024
+      ],
+      "Rovere_ORM": [
+        1536,
+        1024
+      ],
+      "Ferro_N": [
+        512,
+        512
+      ],
+      "Ferro_BC": [
+        512,
+        512
+      ],
+      "Ferro_ORM": [
+        512,
+        512
+      ],
+      "Ottone_N": [
+        512,
+        512
+      ],
+      "Ottone_BC": [
+        512,
+        512
+      ],
+      "Ottone_ORM": [
+        512,
+        512
+      ],
+      "Bandiera_N": [
+        512,
+        512
+      ],
+      "Bandiera_BC": [
+        512,
+        512
+      ],
+      "Bandiera_ORM": [
+        512,
+        512
+      ],
+      "Cuoio_N": [
+        1024,
+        1024
+      ],
+      "Cuoio_BC": [
+        1024,
+        1024
+      ],
+      "Cuoio_ORM": [
+        1024,
+        1024
+      ],
+      "Panno_N": [
+        512,
+        512
+      ],
+      "Panno_BC": [
+        512,
+        512
+      ],
+      "Panno_ORM": [
+        512,
+        512
+      ],
+      "Registro_N": [
+        1024,
+        768
+      ],
+      "Registro_BC": [
+        1024,
+        768
+      ],
+      "Registro_ORM": [
+        1024,
+        768
+      ]
+    },
+    "primitives": [
+      {
+        "material": "Giunto di malta",
+        "triangles": 96,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Calcare",
+        "triangles": 78084,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Rovere",
+        "triangles": 4644,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Alabastro",
+        "triangles": 216,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ferro",
+        "triangles": 5852,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ocra",
+        "triangles": 432,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ottone",
+        "triangles": 28848,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Bandiera",
+        "triangles": 6020,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Gallone",
+        "triangles": 15736,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Bronzo lucidato",
+        "triangles": 1468,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Taglio carta",
+        "triangles": 5412,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Cuoio",
+        "triangles": 2484,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Panno",
+        "triangles": 2160,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Ebano",
+        "triangles": 1352,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Cera",
+        "triangles": 992,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Fiamma",
+        "triangles": 216,
+        "tex": false,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      },
+      {
+        "material": "Registro",
+        "triangles": 20,
+        "tex": true,
+        "collapsed": 0,
+        "flat_uv": 0,
+        "bad_normals": 0,
+        "bad_tangents": 0,
+        "opposed": 0
+      }
+    ],
+    "animations": []
+  }
+}

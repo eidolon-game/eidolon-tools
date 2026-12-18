@@ -1,0 +1,9 @@
+{
+  "compared": 360,
+  "sha256": "0c4b3aa1cf19542f528b4338e4d5c74a89f7dbf74f58fb8dd770385a6fce74c1",
+  "mean_abs_rgb_8bit": 2.1806448114479737,
+  "worst_mae_frame": [
+    287,
+    2.7024789818029835
+  ]
+}

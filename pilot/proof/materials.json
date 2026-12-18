@@ -1,0 +1,502 @@
+{
+  "Banco": {
+    "Rovere": {
+      "BC": {
+        "dimension": [
+          1024,
+          1536
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1536
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1536
+        ],
+        "max_delta": 0
+      }
+    },
+    "Ferro": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Ottone": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Piano": {
+      "BC": {
+        "dimension": [
+          1024,
+          3072
+        ],
+        "max_delta": 0
+      },
+      "board_hashes": [
+        "bd00d3894f2bf4db44c01124ca1dff861cc37a8ba5ad462924df64fb7c823942",
+        "b36fca4abaf1ce3b20a5485b861b061676de26750b63b75d0507a8b8ffeddd33",
+        "4221d16e99de3f092755f1b19cba08cd07a9739a955b63576117f18d3f1728a8",
+        "946de092cf25c3a8c9f4fc18232d99921f600e94f8a9e3f2bd5e2244a5e017d3"
+      ],
+      "N": {
+        "dimension": [
+          1024,
+          3072
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          3072
+        ],
+        "max_delta": 0
+      },
+      "roughness": {
+        "left": 0.25133403361344536,
+        "right": 0.256359418767507,
+        "control": 0.5253177521008402
+      }
+    },
+    "Cuoio": {
+      "BC": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      }
+    },
+    "Registro": {
+      "BC": {
+        "dimension": [
+          768,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          768,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          768,
+          1024
+        ],
+        "max_delta": 0
+      }
+    }
+  },
+  "Gilda": {
+    "Calcare": {
+      "BC": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      }
+    },
+    "Rovere": {
+      "BC": {
+        "dimension": [
+          1024,
+          1536
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1536
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1536
+        ],
+        "max_delta": 0
+      }
+    },
+    "Ferro": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Ottone": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Bandiera": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Cuoio": {
+      "BC": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      }
+    },
+    "Panno": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Registro": {
+      "BC": {
+        "dimension": [
+          768,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          768,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          768,
+          1024
+        ],
+        "max_delta": 0
+      }
+    }
+  },
+  "Kael": {
+    "Cornea": {
+      "BC": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      }
+    },
+    "Cuoio": {
+      "BC": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          1024
+        ],
+        "max_delta": 0
+      }
+    },
+    "Lino": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Oliva": {
+      "BC": {
+        "dimension": [
+          2048,
+          2048
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          2048,
+          2048
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          2048,
+          2048
+        ],
+        "max_delta": 0
+      }
+    },
+    "Ottone": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Panno": {
+      "BC": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          512,
+          512
+        ],
+        "max_delta": 0
+      }
+    },
+    "Spalle": {
+      "BC": {
+        "dimension": [
+          1024,
+          2048
+        ],
+        "max_delta": 0
+      },
+      "N": {
+        "dimension": [
+          1024,
+          2048
+        ],
+        "max_delta": 0
+      },
+      "ORM": {
+        "dimension": [
+          1024,
+          2048
+        ],
+        "max_delta": 0
+      }
+    }
+  }
+}

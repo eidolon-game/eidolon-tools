@@ -1,0 +1,116 @@
+{
+  "source": "0e4b21da427bc4f4137c58048199395abbfe6886e5ba7f7bec4befee2c72730f",
+  "export": "a1864c9eab12b86b7e7527bb5c2640a2c3d2b55a87d7dd822955a8c965b231d2",
+  "binary_r02": "0258e561595014f1377fd02100c6e647c41d6c71d22d6f1fed551c09fa2bedd8",
+  "unchanged_bytes": 104578156,
+  "unchanged_skin": [
+    16,
+    15,
+    8,
+    7,
+    0,
+    3,
+    2,
+    1,
+    6,
+    5,
+    4,
+    11,
+    10,
+    9,
+    14,
+    13,
+    12
+  ],
+  "joint_names": [
+    "Root",
+    "Pelvis",
+    "Spine",
+    "Chest",
+    "Head",
+    "Arm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Arm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R"
+  ],
+  "original_clips": [
+    "Idle",
+    "Walk"
+  ],
+  "new_clips": [
+    {
+      "name": "Guild15",
+      "start": 0.0,
+      "end": 15.0,
+      "root_xyz_blender_m": [
+        3.552124040525614,
+        -2.3200000000000003,
+        0.0
+      ],
+      "yaw_deg": 90.0
+    },
+    {
+      "name": "Start",
+      "start": 2.0,
+      "end": 3.0,
+      "root_xyz_blender_m": [
+        0.0,
+        -0.18000000000000002,
+        0.0
+      ],
+      "yaw_deg": 0.0
+    },
+    {
+      "name": "Stride",
+      "start": 3.0,
+      "end": 4.25,
+      "root_xyz_blender_m": [
+        0.0,
+        -0.7200000000000001,
+        0.0
+      ],
+      "yaw_deg": 0.0
+    },
+    {
+      "name": "TurnLeft90",
+      "start": 4.25,
+      "end": 8.0,
+      "root_xyz_blender_m": [
+        1.212124040525614,
+        -1.4200000000000002,
+        0.0
+      ],
+      "yaw_deg": 90.0
+    },
+    {
+      "name": "Approach",
+      "start": 8.0,
+      "end": 11.125,
+      "root_xyz_blender_m": [
+        3.9968028886505636e-16,
+        -1.8,
+        0.0
+      ],
+      "yaw_deg": 0.0
+    },
+    {
+      "name": "Brake",
+      "start": 11.125,
+      "end": 13.0,
+      "root_xyz_blender_m": [
+        1.1990408665951691e-16,
+        -0.54,
+        0.0
+      ],
+      "yaw_deg": 0.0
+    }
+  ]
+}
